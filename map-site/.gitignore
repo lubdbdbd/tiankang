@@ -1,0 +1,10 @@
+.python-deps/
+dist/
+__pycache__/
+*.pyc
+data/.write.lock
+.accounts/
+.qa-characters/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm

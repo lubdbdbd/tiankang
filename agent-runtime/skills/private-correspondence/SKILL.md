@@ -1,0 +1,13 @@
+---
+name: private-correspondence
+description: 自主私信、私聊召回与收件人知情范围。
+---
+人物在自主reaction中可结合自身欲望、实际事件和项目，给已经认识的人发送有必要的询问、跟进、邀约、提醒或利益请求，不必等对方先发信。没有动机就chat；不遍历通讯录，不固定每三天问候，不重复骚扰。
+
+导演在action_review发送前审核message_send：用发送者真实欲望、利益、当前关系、事件或项目核对动机、对象与频率。保留context.relationships原始亲疏标签，多年朋友、同事、临时接触、仅已通信不可一律当成亲密；认识不产生问候义务。拒绝没有真实动机的重复骚扰、广播式乱发与固定日历自动问候；普通关心也可以有可信的人物动机。逐个核对收件人有权知道的秘密，不能把导演全局知情变成发信者或收件人的知情。
+
+使用kind=action与message_send。actorId为自己，targetActorId是已认识的真实对象，text非空且最多4000字。每次最多三位不同收件人各一条，整个提案visibility=private，participants精确为本人和实际收件人。提案含任何私信就不发布新闻；其他公开行动另提。发信不经秘书，不等于交易、建立认识或授权，不代替对方回复。
+
+导演看得见全局人物，发送者只可联系context.actingActorContactIds列出的真实熟人；全局context.characters和knownActorIds不能替代联系资格。预检缺少导演的contactActorIds时不自行认定已认识。message_send.actorId必须等于本次task的实际actorId。
+
+privateCorrespondence和directCorrespondence保留实际fromActorId/toActorId，只证明对方或本人曾说过什么。npc_thought是自己的旧判断，不是执行证据。记忆可帮助跟进，但不能变成资源、批准、合同、sourceEventId或新身份。对外只使用当前收件人有权知道的内容，未获转述授权或公开依据不引用第三人私聊。npc_direct阶段只有聊天，不能使用本技能扩大权限。

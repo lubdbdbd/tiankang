@@ -1,0 +1,1810 @@
+{
+  "schemaVersion": 1,
+  "source": "https://app.notion.com/p/3f6afa1249398063b8d7c124bd8fd464",
+  "sourceLastEditedAt": "2026-10-19T15:01:21.783Z",
+  "sourceSha256": "5965251bb8fdbdaebd1de418a6302780541bd1bd80b3215ff137cfd3c583fce7",
+  "importedAt": "2026-10-19T15:19:27.863113+00:00",
+  "counts": {
+    "entries": 115,
+    "kinds": {
+      "region": 4,
+      "area": 15,
+      "building": 84,
+      "district": 12
+    },
+    "imageBlocks": 131,
+    "uniqueImageReferences": 131,
+    "photos": 115,
+    "originalMaps": 15,
+    "additionalReferenceImages": 1,
+    "verifiedLocalCopies": 114,
+    "downloaded": 17,
+    "missing": 0,
+    "detailsBlocks": 2
+  },
+  "images": [
+    {
+      "entryId": null,
+      "role": "reference-map",
+      "reference": "notion-file-block://3f9afa12-4939-805d-bcb0-eab3b1543f42/bb2458c1-4013-451b-85f2-cc6af15bf3b7?space_id=211afa12-4939-81e0-9206-00038833ffef&name=%E5%9C%B0%E5%9B%BE-%E6%97%A0%E8%A1%8C%E6%94%BF%E5%8C%BA.png",
+      "originalName": "地图-无行政区.png",
+      "path": "/photos/notion-3f9afa12-4939-805d-bcb0-eab3b1543f42.png",
+      "status": "downloaded",
+      "sha256": "610cf654787a952c30ce1f1867df6e65c0ab3a78b8df2e6f294454d64de578f9",
+      "bytes": 3989021,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-001",
+      "role": "photo",
+      "reference": "notion-file-block://8472b32b-47e9-4a02-89eb-cb38182a1a1a/3d5cf1ab-508b-410d-9392-4b3a217aaea5?space_id=211afa12-4939-81e0-9206-00038833ffef&name=%E5%86%85%E5%9F%8E.png",
+      "originalName": "内城.png",
+      "path": "/photos/001-current.png",
+      "status": "downloaded",
+      "sha256": "709fa2d60fd1045c555a135508e338c9321d5afcc8100c04369c186b27291628",
+      "bytes": 3336574,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-001",
+      "role": "reference-map",
+      "reference": "notion-file-block://3f9afa12-4939-8068-b5b0-e948ddba3921/13555638-22f9-41b9-a280-68a889c7d62e?space_id=211afa12-4939-81e0-9206-00038833ffef&name=3d44c4c8c9fb8d83c05d6dfbaeafd01f.png",
+      "originalName": "3d44c4c8c9fb8d83c05d6dfbaeafd01f.png",
+      "path": "/photos/notion-3f9afa12-4939-8068-b5b0-e948ddba3921.png",
+      "status": "downloaded",
+      "sha256": "db01c6a0cd6da35ae6cf676c2b6a909f7d1d67ebf5e8f1ceefc8b1aaee8ba401",
+      "bytes": 422491,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-002",
+      "role": "photo",
+      "reference": "notion-file-block://68246f2d-cd68-4b00-95c5-3958a4eafb02/cb71f433-d483-41c1-a5b6-5037c3a8a31a?space_id=211afa12-4939-81e0-9206-00038833ffef&name=002.png",
+      "originalName": "002.png",
+      "path": "/photos/002.png",
+      "status": "verified-local-copy",
+      "sha256": "abd12ab04ed665eb808636c5c7cbb41e28d5fab28b15e03afbe74acf1ebf1122",
+      "bytes": 3328067,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-003",
+      "role": "photo",
+      "reference": "notion-file-block://790afd2d-c4fa-466d-ae44-efe0a95984f5/097dcea3-4f21-4964-a098-1b49238926b9?space_id=211afa12-4939-81e0-9206-00038833ffef&name=003.png",
+      "originalName": "003.png",
+      "path": "/photos/003.png",
+      "status": "verified-local-copy",
+      "sha256": "16917217a870d760ec715ce56cfce71cfecfc836a7e36c2ad583a62a697db766",
+      "bytes": 3056589,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-004",
+      "role": "photo",
+      "reference": "notion-file-block://e3aaa5bf-3baa-4a49-a815-8ea49f0d20d5/30d7702f-5dcc-4b18-ae5a-2a8823100bed?space_id=211afa12-4939-81e0-9206-00038833ffef&name=004.png",
+      "originalName": "004.png",
+      "path": "/photos/004.png",
+      "status": "verified-local-copy",
+      "sha256": "5d7efbb5ca4a38c9512d976fc24fc5cdbeb12a279248175105f911113b7705c2",
+      "bytes": 3181070,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-005",
+      "role": "photo",
+      "reference": "notion-file-block://1d31ebd8-b14b-43f7-a5cb-d0d890aad693/ef655c67-3c27-4696-94c5-a3d296400f9e?space_id=211afa12-4939-81e0-9206-00038833ffef&name=005.png",
+      "originalName": "005.png",
+      "path": "/photos/005.png",
+      "status": "verified-local-copy",
+      "sha256": "8abfa3603535f572b2b95bb030fd3bd3c647105c91af4d03fdce6f010ca00e40",
+      "bytes": 3343880,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-006",
+      "role": "photo",
+      "reference": "notion-file-block://1c7e0483-74d5-4686-b96f-8a113b3916c0/f520ace2-9dc0-4f71-8a88-771e097cefef?space_id=211afa12-4939-81e0-9206-00038833ffef&name=006.png",
+      "originalName": "006.png",
+      "path": "/photos/006.png",
+      "status": "verified-local-copy",
+      "sha256": "1f674bda0a4eebab00bfe70125d07bf766af66c1f44e80036486a830bae3d1c5",
+      "bytes": 2486340,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-007",
+      "role": "photo",
+      "reference": "notion-file-block://942be9f8-cd31-4cdc-acee-045b4c4e5f03/ad261f1d-5be2-43eb-b01d-676b8ae2922b?space_id=211afa12-4939-81e0-9206-00038833ffef&name=007.png",
+      "originalName": "007.png",
+      "path": "/photos/007.png",
+      "status": "verified-local-copy",
+      "sha256": "161fdd543191954f64f25dabb2bc57deef190607f787077cee03e1cc812b4043",
+      "bytes": 2525529,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-008",
+      "role": "photo",
+      "reference": "notion-file-block://98a46e50-90f7-4ad8-ad35-fa245fa0e413/655e11ce-31b2-41e0-a5ee-dbc24ae211a0?space_id=211afa12-4939-81e0-9206-00038833ffef&name=008.png",
+      "originalName": "008.png",
+      "path": "/photos/008.png",
+      "status": "verified-local-copy",
+      "sha256": "d3b41844cdc2d4658db4f8d7c671eb4eb91339059e4e07339467cba22687c605",
+      "bytes": 2912172,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-009",
+      "role": "photo",
+      "reference": "notion-file-block://722c43eb-955d-4fba-9314-99087755519c/f3fc72f4-0156-445a-9c70-3ce9c21ba8c7?space_id=211afa12-4939-81e0-9206-00038833ffef&name=009.png",
+      "originalName": "009.png",
+      "path": "/photos/009.png",
+      "status": "verified-local-copy",
+      "sha256": "173385fa269817e63243c6baaab143080aa2b94f01ef0d335d19b84ad3334c3f",
+      "bytes": 2995266,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-010",
+      "role": "photo",
+      "reference": "notion-file-block://b2a68577-6bdc-4501-b96f-f14eeefeaff8/940c2d9e-ee80-4115-858b-7ab41244a68b?space_id=211afa12-4939-81e0-9206-00038833ffef&name=010.png",
+      "originalName": "010.png",
+      "path": "/photos/010.png",
+      "status": "verified-local-copy",
+      "sha256": "39a5579654c37345fdd6897c84ecb326290bab4ec9d63b63094a6f27486734db",
+      "bytes": 2567945,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-011",
+      "role": "photo",
+      "reference": "notion-file-block://d5a18098-a5fc-4149-a382-980a6edff757/cf37a8de-8198-4a57-880a-f8e1ad9a5b09?space_id=211afa12-4939-81e0-9206-00038833ffef&name=011.png",
+      "originalName": "011.png",
+      "path": "/photos/011.png",
+      "status": "verified-local-copy",
+      "sha256": "7502a142347644a48a809510c20aba3ffcf8fd60ed47a53d9572a773e7865fe2",
+      "bytes": 3100225,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-012",
+      "role": "photo",
+      "reference": "notion-file-block://06709a43-bc2e-459e-8e8a-978a71995b8a/bb45112e-41a5-4c88-bbaf-80d6f05e0802?space_id=211afa12-4939-81e0-9206-00038833ffef&name=012.png",
+      "originalName": "012.png",
+      "path": "/photos/012.png",
+      "status": "verified-local-copy",
+      "sha256": "57f30d58dad679f3b2b62338c79f58369e94922084f3a791adab69ea2564032a",
+      "bytes": 2560859,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-013",
+      "role": "photo",
+      "reference": "notion-file-block://6089ed52-c72e-45b0-96c5-1909ac716020/fba34f70-17e6-4094-b42f-3b4a65087605?space_id=211afa12-4939-81e0-9206-00038833ffef&name=013.png",
+      "originalName": "013.png",
+      "path": "/photos/013.png",
+      "status": "verified-local-copy",
+      "sha256": "9b6685bc670bf83fc02e3bb4735bae41c66a7ec6e2892b3a3360a40925c3496c",
+      "bytes": 2612286,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-014",
+      "role": "photo",
+      "reference": "notion-file-block://d0b4b443-bb01-4e5d-97c3-090e39ca905a/4f315441-7a59-489d-907a-62de52087c4f?space_id=211afa12-4939-81e0-9206-00038833ffef&name=014.png",
+      "originalName": "014.png",
+      "path": "/photos/014.png",
+      "status": "verified-local-copy",
+      "sha256": "35cd62b4da949ac1b23ec60c22f83dcb40615736cb03bab45736d633689e617f",
+      "bytes": 2403689,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-015",
+      "role": "photo",
+      "reference": "notion-file-block://662099ef-d3c7-45ee-9416-e598cf00a927/8a86c0d3-5980-4969-9f8b-c07e789c7acb?space_id=211afa12-4939-81e0-9206-00038833ffef&name=015.png",
+      "originalName": "015.png",
+      "path": "/photos/015.png",
+      "status": "verified-local-copy",
+      "sha256": "c988b1170bc6051be096d8ea3ccdf4b8c56ffa3e0b05525ade14597c29e4f735",
+      "bytes": 3036864,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-016",
+      "role": "photo",
+      "reference": "notion-file-block://c1aa45e4-c1b4-4412-8124-77510cd78cf9/74785390-4e16-4807-9c74-c197a717d30f?space_id=211afa12-4939-81e0-9206-00038833ffef&name=016.png",
+      "originalName": "016.png",
+      "path": "/photos/016.png",
+      "status": "verified-local-copy",
+      "sha256": "1d9e7456adc0b2535b01d1b5815f7b11d11d9ccb3523c1b40c1bdec16f56dacd",
+      "bytes": 2821793,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-017",
+      "role": "photo",
+      "reference": "notion-file-block://03dc8ba2-af7b-4ba1-8263-73fd8ac1c452/8d8789d2-0846-44ea-8876-0b271911e096?space_id=211afa12-4939-81e0-9206-00038833ffef&name=017.png",
+      "originalName": "017.png",
+      "path": "/photos/017.png",
+      "status": "verified-local-copy",
+      "sha256": "13f5f876581c3924f18c60cb10d051297bde25655968eef149df64f656692297",
+      "bytes": 2558084,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-018",
+      "role": "photo",
+      "reference": "notion-file-block://9587d1b0-e205-43f9-a458-9ee15c8bd8ad/530b7663-be34-4b03-94a9-9d28de6374cf?space_id=211afa12-4939-81e0-9206-00038833ffef&name=018.png",
+      "originalName": "018.png",
+      "path": "/photos/018.png",
+      "status": "verified-local-copy",
+      "sha256": "18a982381be49fcc09a29bca6da2b8a6c65bbfdd0690df3d594973aaeeb64d91",
+      "bytes": 2407644,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-019",
+      "role": "photo",
+      "reference": "notion-file-block://ef8acdfa-f48c-4634-b12e-3f2731e55dbc/d7364cc6-c1e5-4801-9236-143c96e1ff2d?space_id=211afa12-4939-81e0-9206-00038833ffef&name=019.png",
+      "originalName": "019.png",
+      "path": "/photos/019.png",
+      "status": "verified-local-copy",
+      "sha256": "33c5aa9d6bd12910df55b9d9e0c1d74c84729800b5d79afaaeecdf43f1c5c54b",
+      "bytes": 3051782,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-020",
+      "role": "photo",
+      "reference": "notion-file-block://97c5b8b4-a596-46d1-a6b8-52dce445770d/a1c808d1-676e-4fda-824d-743c4bed1041?space_id=211afa12-4939-81e0-9206-00038833ffef&name=020.png",
+      "originalName": "020.png",
+      "path": "/photos/020.png",
+      "status": "verified-local-copy",
+      "sha256": "b705b3e74f40495b26b9f31259818cdb498400d4d81e35d15d63275a0cd1270b",
+      "bytes": 3191433,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-021",
+      "role": "photo",
+      "reference": "notion-file-block://5656cd84-fc8e-46bb-9278-ee72400fbc94/63bc583e-5c8d-44de-ab16-cff2ed456dc2?space_id=211afa12-4939-81e0-9206-00038833ffef&name=021.png",
+      "originalName": "021.png",
+      "path": "/photos/021.png",
+      "status": "verified-local-copy",
+      "sha256": "e3669b6468cff6d60d0c6ac9e07d02ebc8a115c56cd55bb23a0371acef9fac1a",
+      "bytes": 2785058,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-022",
+      "role": "photo",
+      "reference": "notion-file-block://d7f085ed-28eb-43b4-94e9-126779c4427d/055a1ac0-42e3-4282-b2e3-89c3c3d24a54?space_id=211afa12-4939-81e0-9206-00038833ffef&name=022.png",
+      "originalName": "022.png",
+      "path": "/photos/022.png",
+      "status": "verified-local-copy",
+      "sha256": "03ff20aba90b37e5e6009d6ad7a1186e07cf455b5e035e8bf4581c52792c15e4",
+      "bytes": 3096269,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-023",
+      "role": "photo",
+      "reference": "notion-file-block://0d2bbc26-7d03-4bac-bfc7-3d6054b80198/bb8c3bd4-186f-4bd3-b410-7317759ec3d8?space_id=211afa12-4939-81e0-9206-00038833ffef&name=023.png",
+      "originalName": "023.png",
+      "path": "/photos/023.png",
+      "status": "verified-local-copy",
+      "sha256": "953d06b514bd1d91c804bc600627b7bcdbb7f53923ebc350da31fc7f2f075195",
+      "bytes": 2699481,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-024",
+      "role": "photo",
+      "reference": "notion-file-block://c80ce339-4c0a-4f77-b927-e434d526999f/12ddbe4d-12f8-4035-84ed-c1cc95c5be70?space_id=211afa12-4939-81e0-9206-00038833ffef&name=024.png",
+      "originalName": "024.png",
+      "path": "/photos/024.png",
+      "status": "verified-local-copy",
+      "sha256": "6ed57cb0a7e3995592b49056ab863480a76f76ce1ce521b6cd34e0cab28fc636",
+      "bytes": 3312376,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-025",
+      "role": "photo",
+      "reference": "notion-file-block://c899428f-8bd3-43de-9d86-404ddeada553/d6f0171b-70b5-49a7-9a4b-956bf1a0a7d0?space_id=211afa12-4939-81e0-9206-00038833ffef&name=025.png",
+      "originalName": "025.png",
+      "path": "/photos/025.png",
+      "status": "verified-local-copy",
+      "sha256": "bf4db82234db7d70fc35e8f161c07308ff3d0527469203d23787cb96a6f17075",
+      "bytes": 2899864,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-026",
+      "role": "photo",
+      "reference": "notion-file-block://16350ebc-9be0-4be0-98e2-c07e93dac5d4/87f94d30-851c-460b-bf64-f62fb4e2099b?space_id=211afa12-4939-81e0-9206-00038833ffef&name=026.png",
+      "originalName": "026.png",
+      "path": "/photos/026.png",
+      "status": "verified-local-copy",
+      "sha256": "060cbb935062e2fcb0e0475d4d7422bb7051c5cfd0024579279c6156abc85e18",
+      "bytes": 2737652,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-027",
+      "role": "photo",
+      "reference": "notion-file-block://a002d26b-4be7-493f-827b-dc650eea8d6d/c8290965-52e3-45b0-a4e7-96c44ca48da1?space_id=211afa12-4939-81e0-9206-00038833ffef&name=027.png",
+      "originalName": "027.png",
+      "path": "/photos/027.png",
+      "status": "verified-local-copy",
+      "sha256": "d08f2764c25e34d35e1443f7ca5373c56fe59effe287bab669916ef4443a882c",
+      "bytes": 2955649,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-028",
+      "role": "photo",
+      "reference": "notion-file-block://b13c65d3-b326-41e4-93ac-a955d1bb0d14/c8da5ea4-2de3-4ba0-9815-637249040d9e?space_id=211afa12-4939-81e0-9206-00038833ffef&name=028.png",
+      "originalName": "028.png",
+      "path": "/photos/028.png",
+      "status": "verified-local-copy",
+      "sha256": "22ebab1c40afa45f260e7d7ab841e6f04fec68c15886fc8439b1343628e5ee65",
+      "bytes": 2923165,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-029",
+      "role": "photo",
+      "reference": "notion-file-block://557dee6d-b758-4331-a8fb-4fce642352cb/bce478c9-8cd7-4ef1-a3ac-ec02818bad24?space_id=211afa12-4939-81e0-9206-00038833ffef&name=029.png",
+      "originalName": "029.png",
+      "path": "/photos/029.png",
+      "status": "verified-local-copy",
+      "sha256": "98b12d1b1dbd03fdc472921c8992074379cbb516a7fea5abfbacfa4fe54af9bf",
+      "bytes": 3078552,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-030",
+      "role": "photo",
+      "reference": "notion-file-block://31b5b2dc-92ea-496f-89f9-d56f18d56a41/4002e36c-f3ca-4290-956d-12c8460dd476?space_id=211afa12-4939-81e0-9206-00038833ffef&name=030.png",
+      "originalName": "030.png",
+      "path": "/photos/030.png",
+      "status": "verified-local-copy",
+      "sha256": "63c6dd8844cb502918b8d5e6021aaf964794da4cd0e49506aaa69830cc0c8588",
+      "bytes": 2988242,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-031",
+      "role": "photo",
+      "reference": "notion-file-block://3d571e5e-1c09-406a-9390-db1587afcdb9/33cfdfea-06e2-41fb-ab1f-d08370de43a0?space_id=211afa12-4939-81e0-9206-00038833ffef&name=031.png",
+      "originalName": "031.png",
+      "path": "/photos/031.png",
+      "status": "verified-local-copy",
+      "sha256": "5322f9a511b91b0d2dd1d8af6cde436ba93eb0f0bc4cd44076bb6ea8ddffc571",
+      "bytes": 2387849,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-032",
+      "role": "photo",
+      "reference": "notion-file-block://78d1de42-597e-4ff6-9d35-7642337f2c23/a7c993f1-3c6e-4937-b12d-e4765a54070f?space_id=211afa12-4939-81e0-9206-00038833ffef&name=032.png",
+      "originalName": "032.png",
+      "path": "/photos/032.png",
+      "status": "verified-local-copy",
+      "sha256": "f36951f72aeaaa6ed3777aa98f9f43084a0ed72e927dd2c46b3f8b0fb7546b47",
+      "bytes": 2458138,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-033",
+      "role": "photo",
+      "reference": "notion-file-block://2edac8b2-bd89-458a-a5c0-12e3c3e8df24/11bfc513-e5d9-4941-99dc-77053271f8eb?space_id=211afa12-4939-81e0-9206-00038833ffef&name=033.png",
+      "originalName": "033.png",
+      "path": "/photos/033.png",
+      "status": "verified-local-copy",
+      "sha256": "b86fe24556dced80b0bd2fd67527fcf8540ef58566cfcbf191ae7b963ac9d0cc",
+      "bytes": 2858620,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-034",
+      "role": "photo",
+      "reference": "notion-file-block://ac99d8af-8a29-4cf4-a3f0-4fa2d97aedd8/5c537793-5cbe-4b25-918a-50bf6fbd6185?space_id=211afa12-4939-81e0-9206-00038833ffef&name=034.png",
+      "originalName": "034.png",
+      "path": "/photos/034.png",
+      "status": "verified-local-copy",
+      "sha256": "56fd2df8f34b0bee1c5ce1f5699cce52945efe9ff2dbb4219b524e12d8df28ac",
+      "bytes": 3144589,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-035",
+      "role": "photo",
+      "reference": "notion-file-block://e6058dcd-3e63-430b-9a2a-386efe79f208/f4f12dd6-738a-45fe-9ff0-13ac1df16ce8?space_id=211afa12-4939-81e0-9206-00038833ffef&name=035.png",
+      "originalName": "035.png",
+      "path": "/photos/035.png",
+      "status": "verified-local-copy",
+      "sha256": "d03158ed604b8948ebfe6e1468dcd747fd9c55139cb22545290f2429b274b738",
+      "bytes": 3337623,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-035",
+      "role": "reference-map",
+      "reference": "notion-file-block://3f9afa12-4939-8028-8654-df3639ac25d5/d6f44d5c-f14b-4d4f-aa6b-2ed56c0453ed?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3f9afa12-4939-8028-8654-df3639ac25d5.png",
+      "status": "downloaded",
+      "sha256": "0d1b18553565b59ea8aad336e2c3a5b917041af7d42d57fbdb7785ab889a37be",
+      "bytes": 349008,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-036",
+      "role": "photo",
+      "reference": "notion-file-block://0a8d5d25-d7cd-4192-8912-8bd3e9e9c1af/246e5a4a-d535-494d-a185-3ede0acaee02?space_id=211afa12-4939-81e0-9206-00038833ffef&name=036.png",
+      "originalName": "036.png",
+      "path": "/photos/036.png",
+      "status": "verified-local-copy",
+      "sha256": "64d2df90dcda9e82180b98688c8c4d125d97456c70089b59fe7e0a24d917d0c0",
+      "bytes": 2783083,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-036",
+      "role": "reference-map",
+      "reference": "notion-file-block://3f9afa12-4939-807d-8c02-d33612191366/03762437-c195-40ce-9d91-b3e856a3968a?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3f9afa12-4939-807d-8c02-d33612191366.png",
+      "status": "downloaded",
+      "sha256": "d071cbe8b2657da3452825e49c849202e9ec96c8159a0cace91770e56d48d739",
+      "bytes": 165654,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-037",
+      "role": "photo",
+      "reference": "notion-file-block://d4237e6a-d789-4b76-b0e7-96f50669e7e1/fb782450-38f3-4952-b30f-b930ad29c517?space_id=211afa12-4939-81e0-9206-00038833ffef&name=037.png",
+      "originalName": "037.png",
+      "path": "/photos/037.png",
+      "status": "verified-local-copy",
+      "sha256": "a8064da18762d82e8e6535b7bcf44a9eab05c9c568e1e9f3253d2696e1f8ebcb",
+      "bytes": 2800034,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-038",
+      "role": "photo",
+      "reference": "notion-file-block://cfbadce1-3e8f-4dd8-807c-e17cde23927d/22ccd9ed-86c1-40da-a326-8c4f887384d9?space_id=211afa12-4939-81e0-9206-00038833ffef&name=038.png",
+      "originalName": "038.png",
+      "path": "/photos/038.png",
+      "status": "verified-local-copy",
+      "sha256": "1b6754f86fab530257b5d5d20f8c88c01fc7a8070961afc43dd0fed8d0158763",
+      "bytes": 3133305,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-039",
+      "role": "photo",
+      "reference": "notion-file-block://c11a1a40-6c5c-4673-97e2-33b4ba8b4e05/cb93390a-f49f-4982-a628-d0401a7d201b?space_id=211afa12-4939-81e0-9206-00038833ffef&name=039.png",
+      "originalName": "039.png",
+      "path": "/photos/039.png",
+      "status": "verified-local-copy",
+      "sha256": "2fbb9fac5fbe3587d6a382e488a5bf12b18238ce5b4edc434a8f4b2a94797622",
+      "bytes": 2715379,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-040",
+      "role": "photo",
+      "reference": "notion-file-block://2d5a5b6d-5d42-437e-8725-182b1576da61/7ab43bd8-f1a2-4bdd-bc32-c735b66bfc2c?space_id=211afa12-4939-81e0-9206-00038833ffef&name=040.png",
+      "originalName": "040.png",
+      "path": "/photos/040.png",
+      "status": "verified-local-copy",
+      "sha256": "daf10223008f90c0ee05db1bab0fc1cb7019f2a73dad2efce3d6fc550b1684ce",
+      "bytes": 2790033,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-041",
+      "role": "photo",
+      "reference": "notion-file-block://5d3f01f7-4251-46dc-910e-e0dc96630247/857c3362-b5de-4e08-9dc5-01ae9907a443?space_id=211afa12-4939-81e0-9206-00038833ffef&name=041.png",
+      "originalName": "041.png",
+      "path": "/photos/041.png",
+      "status": "verified-local-copy",
+      "sha256": "150a7893a0709fb137eaee620120a050fd94d8caee113b0cd71b0b142d19cecb",
+      "bytes": 2640187,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-042",
+      "role": "photo",
+      "reference": "notion-file-block://bce1d1b0-cb6b-4ad9-91fd-52c53613a661/88f61dae-b9ae-41a3-b0fc-a434d48b6245?space_id=211afa12-4939-81e0-9206-00038833ffef&name=042.png",
+      "originalName": "042.png",
+      "path": "/photos/042.png",
+      "status": "verified-local-copy",
+      "sha256": "1f0cffdd31680cda2c6c8f1315203c8ebc77becae783929a67b8a8b8d805a1c0",
+      "bytes": 2693331,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-043",
+      "role": "photo",
+      "reference": "notion-file-block://ac439ea2-731b-4774-9e33-fc39c38f6484/536962d5-2ebb-4dfa-a235-b5577610f6a5?space_id=211afa12-4939-81e0-9206-00038833ffef&name=043.png",
+      "originalName": "043.png",
+      "path": "/photos/043.png",
+      "status": "verified-local-copy",
+      "sha256": "fa2913fd1041348c3b2f91d50278096e57d6472c6134e417d86b4ddcd996b7a7",
+      "bytes": 2756790,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-044",
+      "role": "photo",
+      "reference": "notion-file-block://5081eaf5-21c7-4f1e-b6fa-74bef712c269/7b770468-3571-4626-89be-06825e4f86a9?space_id=211afa12-4939-81e0-9206-00038833ffef&name=044.png",
+      "originalName": "044.png",
+      "path": "/photos/044.png",
+      "status": "verified-local-copy",
+      "sha256": "ea9f3796b78911b231c799851769d8563ef6dabc4d506764e8a2b35c0496d688",
+      "bytes": 2664013,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-045",
+      "role": "photo",
+      "reference": "notion-file-block://a6f6acbe-e085-4567-a7c5-a06f4899f92a/3217d613-f05a-40ee-800e-a83dcbdb06de?space_id=211afa12-4939-81e0-9206-00038833ffef&name=045.png",
+      "originalName": "045.png",
+      "path": "/photos/045.png",
+      "status": "verified-local-copy",
+      "sha256": "7bdf7b6ef4fa17ec4ffcea30beddccb65ee2bf5a56325582470bed91c4a201c4",
+      "bytes": 2755863,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-046",
+      "role": "photo",
+      "reference": "notion-file-block://58fb41e5-30f7-4927-8646-575ebfa17419/73aa53a4-4546-4a58-9772-0213d1294ef6?space_id=211afa12-4939-81e0-9206-00038833ffef&name=046.png",
+      "originalName": "046.png",
+      "path": "/photos/046.png",
+      "status": "verified-local-copy",
+      "sha256": "b6251ae2c2d6fc95549d1343d8507da5cecd5aac084bc821924d5ef35860d083",
+      "bytes": 2758078,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-047",
+      "role": "photo",
+      "reference": "notion-file-block://76a31756-27cc-4d5d-9cf5-368ca7134292/7887bc51-5cfb-418f-8d45-a6df8b06ed41?space_id=211afa12-4939-81e0-9206-00038833ffef&name=047.png",
+      "originalName": "047.png",
+      "path": "/photos/047.png",
+      "status": "verified-local-copy",
+      "sha256": "2d2d02d120006ce63e5b1365155d6ce85ff8034b12826a4f931aefc8945e129f",
+      "bytes": 2749907,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-048",
+      "role": "photo",
+      "reference": "notion-file-block://fb0fff5e-d904-427a-808e-9115260692b5/7e09ff43-8c1b-4d42-a050-9639ab8240b2?space_id=211afa12-4939-81e0-9206-00038833ffef&name=048.png",
+      "originalName": "048.png",
+      "path": "/photos/048.png",
+      "status": "verified-local-copy",
+      "sha256": "15a1749eb86f9b55169cb167a360cb276c00e5156121b716b6165596da3a4f9f",
+      "bytes": 3005330,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-048",
+      "role": "reference-map",
+      "reference": "notion-file-block://3fbafa12-4939-8075-a068-f5e41dac571a/30df938e-8b2f-48ac-84ec-262facc43a85?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3fbafa12-4939-8075-a068-f5e41dac571a.png",
+      "status": "downloaded",
+      "sha256": "7357e916e22a7a29b1e0641ed6efcb81ac9ed536d05ad5d1c06e4669afee20df",
+      "bytes": 89825,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-049",
+      "role": "photo",
+      "reference": "notion-file-block://ab8ab859-2bc5-45dc-afce-d90ac531353a/aa479910-7265-4b1c-bbb3-7e04971a188f?space_id=211afa12-4939-81e0-9206-00038833ffef&name=049.png",
+      "originalName": "049.png",
+      "path": "/photos/049.png",
+      "status": "verified-local-copy",
+      "sha256": "d55695f841a0a6483ad1af75d2bc26bca96be0f25ead605b4876f4ab75710e00",
+      "bytes": 3121182,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-050",
+      "role": "photo",
+      "reference": "notion-file-block://df1ecedf-9c24-4c80-84f8-1d848c21054f/af08cac4-26ff-4674-8d32-a6ebba219ae2?space_id=211afa12-4939-81e0-9206-00038833ffef&name=050.png",
+      "originalName": "050.png",
+      "path": "/photos/050.png",
+      "status": "verified-local-copy",
+      "sha256": "f50b382c8f0b0abf063b11ae57b70023739a362ad9bb19843f2a165bb6722b10",
+      "bytes": 3266750,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-051",
+      "role": "photo",
+      "reference": "notion-file-block://a668ed9c-63c0-4227-a1a5-7e56f37c3662/c8419639-7842-46a3-a639-d1350c7d5d70?space_id=211afa12-4939-81e0-9206-00038833ffef&name=051.png",
+      "originalName": "051.png",
+      "path": "/photos/051.png",
+      "status": "verified-local-copy",
+      "sha256": "d941c16bbed8d2ae3ab87ba9fbdb67d3b71060ed8689febe57f90bb21ea54e1b",
+      "bytes": 2940890,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-051",
+      "role": "reference-map",
+      "reference": "notion-file-block://3fbafa12-4939-808e-b6c1-e0f3fb4bd528/b3cecb4d-d8a7-4c46-b09f-ab95702252cd?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3fbafa12-4939-808e-b6c1-e0f3fb4bd528.png",
+      "status": "downloaded",
+      "sha256": "015f248420a0db843f28be86f31448231ff35c9cbbe5b713816566a52f95e538",
+      "bytes": 59754,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-052",
+      "role": "photo",
+      "reference": "notion-file-block://5f5764a0-09ee-4aa5-b399-0d34de501fb2/c4f258d8-6d3d-424e-a421-c75fbd03a40f?space_id=211afa12-4939-81e0-9206-00038833ffef&name=052.png",
+      "originalName": "052.png",
+      "path": "/photos/052.png",
+      "status": "verified-local-copy",
+      "sha256": "494b215fd1478eefb074da1e1564dadfff1ca62e2ae1727e63f29b8541b5417d",
+      "bytes": 2871672,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-053",
+      "role": "photo",
+      "reference": "notion-file-block://0e10dfe2-a51e-4807-800c-1bb8c9eac0a8/cfab945a-37f7-47f8-a001-89ff2abfbf29?space_id=211afa12-4939-81e0-9206-00038833ffef&name=053.png",
+      "originalName": "053.png",
+      "path": "/photos/053.png",
+      "status": "verified-local-copy",
+      "sha256": "c4c2f0d6999ef972dd4524f52130e0b2324381ac1f6dd2035475d1214891965c",
+      "bytes": 2979757,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-054",
+      "role": "photo",
+      "reference": "notion-file-block://c7cb073d-442e-4826-885c-bc7552edcef8/5909d91d-1f71-44f8-8a58-bc5873cf7158?space_id=211afa12-4939-81e0-9206-00038833ffef&name=054.png",
+      "originalName": "054.png",
+      "path": "/photos/054.png",
+      "status": "verified-local-copy",
+      "sha256": "82fc92e2b82118a72ad08ac23016b1857e029c168b5f4c8bf6eec337944487e7",
+      "bytes": 2873764,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-055",
+      "role": "photo",
+      "reference": "notion-file-block://b717255c-0f19-4db3-ad71-aa9cb76185ce/59ff9e48-b057-4b01-8904-a5b2c325dd9e?space_id=211afa12-4939-81e0-9206-00038833ffef&name=055.png",
+      "originalName": "055.png",
+      "path": "/photos/055.png",
+      "status": "verified-local-copy",
+      "sha256": "c2318f2defbbf74db8d1e5434d2f57e01ec14a5d957c41f337a185b091c05a54",
+      "bytes": 2848457,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-055",
+      "role": "reference-map",
+      "reference": "notion-file-block://3fbafa12-4939-8090-ba35-cc2886266868/0c685db4-6c31-47c6-a2aa-09c12c9f9873?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3fbafa12-4939-8090-ba35-cc2886266868.png",
+      "status": "downloaded",
+      "sha256": "b579716c7531b5cc2c07347ec5b9ad7e0bc16af84bb68b9f2ef959da3e1f0e5b",
+      "bytes": 72347,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-056",
+      "role": "photo",
+      "reference": "notion-file-block://a3f1df0c-04ab-4fc1-954a-be69e3cd1d5e/95a39fed-ce4c-4f16-a533-cfa26fa2dce4?space_id=211afa12-4939-81e0-9206-00038833ffef&name=056.png",
+      "originalName": "056.png",
+      "path": "/photos/056.png",
+      "status": "verified-local-copy",
+      "sha256": "a3bda78ed33f00e984245de7ea73ede18fb34592e2b9b7b2fd15f6ad42c2a786",
+      "bytes": 2917228,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-057",
+      "role": "photo",
+      "reference": "notion-file-block://f0740b8c-f6f3-4294-b103-e37b50fbdffd/7b046200-7024-433f-8219-d2898106582c?space_id=211afa12-4939-81e0-9206-00038833ffef&name=057.png",
+      "originalName": "057.png",
+      "path": "/photos/057.png",
+      "status": "verified-local-copy",
+      "sha256": "9fdd73dbfc5ac4c6dceb4c263196c08879fa9695346b4aea3e223b5f516c76e9",
+      "bytes": 2789269,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-058",
+      "role": "photo",
+      "reference": "notion-file-block://f57b274f-91eb-41d2-aae4-8936b7c0f6c4/edcb1da2-acf9-43d3-afc2-a727e64dac69?space_id=211afa12-4939-81e0-9206-00038833ffef&name=058.png",
+      "originalName": "058.png",
+      "path": "/photos/058.png",
+      "status": "verified-local-copy",
+      "sha256": "40633a448e4cfc9b45c6ec29390200792fdf1593370a066c498718ee91cf8634",
+      "bytes": 2859454,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-059",
+      "role": "photo",
+      "reference": "notion-file-block://90edff95-7bd4-46b0-8ca9-4bf0485b2ca5/3d43a6a9-a643-4497-9a91-790b270f26ab?space_id=211afa12-4939-81e0-9206-00038833ffef&name=059.png",
+      "originalName": "059.png",
+      "path": "/photos/059.png",
+      "status": "verified-local-copy",
+      "sha256": "d231b15a5a422116683d0c6b2a6dc20ef0cea078246d30d0fb8e6a8c65205ba5",
+      "bytes": 2505029,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-060",
+      "role": "photo",
+      "reference": "notion-file-block://cfb674d1-dd8d-4537-8d60-ce0ece3da24f/84c9bf1c-5765-4c66-9fdd-572f776b52a8?space_id=211afa12-4939-81e0-9206-00038833ffef&name=060.png",
+      "originalName": "060.png",
+      "path": "/photos/060.png",
+      "status": "verified-local-copy",
+      "sha256": "f984dd89ac231db67267adc4988bea65e50ada85784483785dbfa5915ca8591d",
+      "bytes": 2453212,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-061",
+      "role": "photo",
+      "reference": "notion-file-block://9d52176e-8de8-4adb-853a-7d5c23d5d6a8/13f54ee9-45b0-4aa0-bd91-f1613a828b2d?space_id=211afa12-4939-81e0-9206-00038833ffef&name=061.png",
+      "originalName": "061.png",
+      "path": "/photos/061.png",
+      "status": "verified-local-copy",
+      "sha256": "655167030cb6fd80c261f4696fe1acf883f1ea1631f845b555a65492638a0e2a",
+      "bytes": 2239862,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-062",
+      "role": "photo",
+      "reference": "notion-file-block://0eadf9a9-7f3d-434d-a596-6353bbc4b907/2fd278cf-ce84-4755-b12c-238980268c1c?space_id=211afa12-4939-81e0-9206-00038833ffef&name=062.png",
+      "originalName": "062.png",
+      "path": "/photos/062.png",
+      "status": "verified-local-copy",
+      "sha256": "7c95fd6e75fed11b66398d4b736af7dbc5f50926ea1f2cd191419f6d64aa0afc",
+      "bytes": 2767078,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-063",
+      "role": "photo",
+      "reference": "notion-file-block://5fee94d4-5673-4ac1-aa29-79c88d801c3e/5affcab6-1999-42b5-9ef1-efc39dae805e?space_id=211afa12-4939-81e0-9206-00038833ffef&name=063.png",
+      "originalName": "063.png",
+      "path": "/photos/063.png",
+      "status": "verified-local-copy",
+      "sha256": "498c44146611e8b4f33558331602b2e941cd6b56f9a34bb67cbf793396c5a4f6",
+      "bytes": 2590844,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-063",
+      "role": "reference-map",
+      "reference": "notion-file-block://3fdafa12-4939-8072-a62d-c4e71eea353b/d2d910f4-b847-4a5e-89e4-f0707a42c78c?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3fdafa12-4939-8072-a62d-c4e71eea353b.png",
+      "status": "downloaded",
+      "sha256": "c9946c3a559d50c5ea55c3273deae354d8961c828447b4c01db4464b81194333",
+      "bytes": 45886,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-064",
+      "role": "photo",
+      "reference": "notion-file-block://78d6e72f-39d3-4839-829a-dc3b62155633/365dd1fa-1874-49c5-98e8-8c00d539a832?space_id=211afa12-4939-81e0-9206-00038833ffef&name=064.png",
+      "originalName": "064.png",
+      "path": "/photos/064.png",
+      "status": "verified-local-copy",
+      "sha256": "eb440d48822780d51546d5a6d85442037b4ab75e5fb755f373becab6b9978118",
+      "bytes": 2480328,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-065",
+      "role": "photo",
+      "reference": "notion-file-block://978f47ad-3143-43a2-99d1-2d9607e661da/efe86329-1fec-45ff-b38c-7b8d9f55cda5?space_id=211afa12-4939-81e0-9206-00038833ffef&name=065.png",
+      "originalName": "065.png",
+      "path": "/photos/065.png",
+      "status": "verified-local-copy",
+      "sha256": "a71e90b241c3324ade25935c8c7dcea4253b1258ef42f0ac4ff6132c06b3bb5e",
+      "bytes": 2710225,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-066",
+      "role": "photo",
+      "reference": "notion-file-block://ef053a24-e1d9-4b5a-bdb2-879d15176006/0ae78ea4-9d36-4de1-ad2a-0daa27a5fe01?space_id=211afa12-4939-81e0-9206-00038833ffef&name=066.png",
+      "originalName": "066.png",
+      "path": "/photos/066.png",
+      "status": "verified-local-copy",
+      "sha256": "6596ad955d86fe815f11eed28286cd4da686ea5d7150e0a3f2f88077ad5a8d02",
+      "bytes": 2423404,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-067",
+      "role": "photo",
+      "reference": "notion-file-block://f9d98a78-3d2d-4446-8b8f-3df8680d5fac/3eb373e3-cffc-4cbb-987c-90ef1b93248f?space_id=211afa12-4939-81e0-9206-00038833ffef&name=067.png",
+      "originalName": "067.png",
+      "path": "/photos/067.png",
+      "status": "verified-local-copy",
+      "sha256": "3cf7b1d30f3cf6b46e8cbfe52e52207bfa51972c0115c59b588374819a592171",
+      "bytes": 2522134,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-068",
+      "role": "photo",
+      "reference": "notion-file-block://980cae6a-c535-4ea0-8d09-7eacb5497ac4/ef8e5dcb-c50a-433e-a6c9-feeb9632e575?space_id=211afa12-4939-81e0-9206-00038833ffef&name=068.png",
+      "originalName": "068.png",
+      "path": "/photos/068.png",
+      "status": "verified-local-copy",
+      "sha256": "fc634eb529d0477215fb9b61a41d550cc8c0be7bb611595d9f389c1f2d4203d8",
+      "bytes": 2530644,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-069",
+      "role": "photo",
+      "reference": "notion-file-block://658ebfc7-10bc-4ec1-8214-c460d556762d/7afee9ad-3aaf-4b12-ba5b-a5edc512fd50?space_id=211afa12-4939-81e0-9206-00038833ffef&name=069.png",
+      "originalName": "069.png",
+      "path": "/photos/069.png",
+      "status": "verified-local-copy",
+      "sha256": "828b2ab26a7f6e38bf008cb00cfba402555ecd1525d5fc4e8ebda03234471d1b",
+      "bytes": 2996701,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-069",
+      "role": "reference-map",
+      "reference": "notion-file-block://3fdafa12-4939-80d9-8d04-e5c9a9b589d5/50d1897b-32e3-4675-b48d-c02c03e176de?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3fdafa12-4939-80d9-8d04-e5c9a9b589d5.png",
+      "status": "downloaded",
+      "sha256": "3760377da3a34c9e21d69b7c0ce3f7d2acdf9ff685fc08bd64fbe0e3f23bea18",
+      "bytes": 82121,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-070",
+      "role": "photo",
+      "reference": "notion-file-block://1d273175-5649-49b2-83d0-ba18e9c474c2/1368123d-1f8d-4b6d-ae15-e5db3161ef59?space_id=211afa12-4939-81e0-9206-00038833ffef&name=070.png",
+      "originalName": "070.png",
+      "path": "/photos/070.png",
+      "status": "verified-local-copy",
+      "sha256": "70a5de788d4fb33903e0e3b2a02aec403b46e5cab391efb7f0532b1d8b15dc68",
+      "bytes": 2954359,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-071",
+      "role": "photo",
+      "reference": "notion-file-block://9b94fb71-d821-4313-8e44-3210b36a9f04/647247f8-3719-4680-8a9a-9b297de79d77?space_id=211afa12-4939-81e0-9206-00038833ffef&name=071.png",
+      "originalName": "071.png",
+      "path": "/photos/071.png",
+      "status": "verified-local-copy",
+      "sha256": "87f554d9a7319455f030460d6de9ea625b3154892fef26353371b31334901723",
+      "bytes": 2124808,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-072",
+      "role": "photo",
+      "reference": "notion-file-block://7d31f8f4-e710-4cfc-bdc4-1ba44b7f0916/01a0adc4-ef33-4f48-a1ed-7aab4f54aead?space_id=211afa12-4939-81e0-9206-00038833ffef&name=072.png",
+      "originalName": "072.png",
+      "path": "/photos/072.png",
+      "status": "verified-local-copy",
+      "sha256": "f7510a3a2aac98e0f3e0333d7926cd5a2e46eda739995db5f552e528b0b96bad",
+      "bytes": 3309644,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-072",
+      "role": "reference-map",
+      "reference": "notion-file-block://3fdafa12-4939-8070-bc45-e95c691edc25/212a1060-67e0-43e6-a0b0-1915fbdf8af0?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3fdafa12-4939-8070-bc45-e95c691edc25.png",
+      "status": "downloaded",
+      "sha256": "8b1279b721756fbb4f9d91a2b2ee2b5dc747d3e48c1483ae6437a3f113ff3ee6",
+      "bytes": 106144,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-073",
+      "role": "photo",
+      "reference": "notion-file-block://c17a9b91-3d58-4967-8171-291bdbe79d30/3c358508-36f2-43ca-bed7-3b55b05c1431?space_id=211afa12-4939-81e0-9206-00038833ffef&name=073.png",
+      "originalName": "073.png",
+      "path": "/photos/073.png",
+      "status": "verified-local-copy",
+      "sha256": "a1d8fb62f7c48f1ccdeb284928de2869a0a22985b6267035d2502cf7ce8c7460",
+      "bytes": 3253263,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-074",
+      "role": "photo",
+      "reference": "notion-file-block://fd05f9b0-e99b-4f35-8f6b-4b3da4c2e3a6/bf011157-67ac-42c5-8505-0fe23eb2e598?space_id=211afa12-4939-81e0-9206-00038833ffef&name=074.png",
+      "originalName": "074.png",
+      "path": "/photos/074.png",
+      "status": "verified-local-copy",
+      "sha256": "c47215e1c693d46305e2f2601ba517201ec643d6db7537c4f5939c3468e3ac22",
+      "bytes": 2288663,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-075",
+      "role": "photo",
+      "reference": "notion-file-block://5be9e6e8-82d0-45d9-9089-bedd3c3b8486/4c9cf72a-7742-4d80-a850-008c4d6ba910?space_id=211afa12-4939-81e0-9206-00038833ffef&name=075.png",
+      "originalName": "075.png",
+      "path": "/photos/075.png",
+      "status": "verified-local-copy",
+      "sha256": "e50b4f4005a2cff68e56b04d7b998b205385e5e22ee19a50b81add67f702b90e",
+      "bytes": 2839352,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-076",
+      "role": "photo",
+      "reference": "notion-file-block://c560345c-c8dd-40af-8518-52bc3d2fb726/137f49ca-052a-4977-a97f-8c457354c142?space_id=211afa12-4939-81e0-9206-00038833ffef&name=076.png",
+      "originalName": "076.png",
+      "path": "/photos/076.png",
+      "status": "verified-local-copy",
+      "sha256": "4ae41135053d1874502b3a7a2f94346fa7b9db5e3d1bea76be9e5afe3141d728",
+      "bytes": 3261842,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-076",
+      "role": "reference-map",
+      "reference": "notion-file-block://3fdafa12-4939-8086-bca1-fe49089d1b3a/f43e7b70-ed56-4290-88a9-0882f0b83ee2?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3fdafa12-4939-8086-bca1-fe49089d1b3a.png",
+      "status": "downloaded",
+      "sha256": "9c2bd0cb9cf364b591ef63ce50207ff17eb478563f24d157ca341e5e6d301922",
+      "bytes": 117642,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-077",
+      "role": "photo",
+      "reference": "notion-file-block://825c847c-42d5-45db-a767-551cd746192d/78c1b223-f498-4987-996f-885b57ccb9f3?space_id=211afa12-4939-81e0-9206-00038833ffef&name=077.png",
+      "originalName": "077.png",
+      "path": "/photos/077.png",
+      "status": "verified-local-copy",
+      "sha256": "1e965fa2f434697532de5d283ace8f1698f6ced15ae72f000fc88d410ee11568",
+      "bytes": 2871796,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-078",
+      "role": "photo",
+      "reference": "notion-file-block://5920c33a-b234-4c96-999e-84dc7d949c11/5e9067a6-7cea-4a56-9dc7-9f424d0e0b8f?space_id=211afa12-4939-81e0-9206-00038833ffef&name=078.png",
+      "originalName": "078.png",
+      "path": "/photos/078.png",
+      "status": "verified-local-copy",
+      "sha256": "06418320f0cc236f486d23a7cacc0f5c93a4ec7d87263915efff094a97056c48",
+      "bytes": 2773878,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-079",
+      "role": "photo",
+      "reference": "notion-file-block://cd66992d-8c07-46aa-9f53-3e082265bf97/53750439-0bf7-4270-8e38-9885124c8f46?space_id=211afa12-4939-81e0-9206-00038833ffef&name=079.png",
+      "originalName": "079.png",
+      "path": "/photos/079.png",
+      "status": "verified-local-copy",
+      "sha256": "31c411c1b16bac5c9f588d14e95c1208e4b14bd7e07aa2a06dbe50273e8f9201",
+      "bytes": 3546757,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-079",
+      "role": "reference-map",
+      "reference": "notion-file-block://3fdafa12-4939-8002-b85e-ce5732c6a839/8416a930-5009-4d11-b311-f946156c3b2e?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3fdafa12-4939-8002-b85e-ce5732c6a839.png",
+      "status": "downloaded",
+      "sha256": "9383ea425f8587376be3a38d6daf9e20788d40da08861a63affb3773e1319cfd",
+      "bytes": 50127,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-080",
+      "role": "photo",
+      "reference": "notion-file-block://a101d7b5-6ce7-4353-bb7d-dd712c7e4139/b667b553-c430-4402-8615-4fa1d02a540b?space_id=211afa12-4939-81e0-9206-00038833ffef&name=080.png",
+      "originalName": "080.png",
+      "path": "/photos/080.png",
+      "status": "verified-local-copy",
+      "sha256": "9331bb8f1e4b764bf1d7aaf92b25002637b0aa1c3ab32b2ecd421f5ec26fa37a",
+      "bytes": 2679978,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-081",
+      "role": "photo",
+      "reference": "notion-file-block://2a5cde23-afa4-4594-a9ef-a70efcd6035f/84ae4d94-76be-4e6f-9064-8cf6d479f4ae?space_id=211afa12-4939-81e0-9206-00038833ffef&name=081.png",
+      "originalName": "081.png",
+      "path": "/photos/081.png",
+      "status": "verified-local-copy",
+      "sha256": "29171223a0efa706a6d3b44dfd7dbfd343424a01866db406bc2b4fcf8cc37ece",
+      "bytes": 2907305,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-082",
+      "role": "photo",
+      "reference": "notion-file-block://d31f567b-5874-4c38-b51d-01e41fa0dc63/42fb1f18-2999-4e34-aa84-767986ea9c05?space_id=211afa12-4939-81e0-9206-00038833ffef&name=082.png",
+      "originalName": "082.png",
+      "path": "/photos/082.png",
+      "status": "verified-local-copy",
+      "sha256": "5796240424868af0af100c5a2ca5c2f7f979e2e4e80344fe891148a03c751eb8",
+      "bytes": 3213208,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-083",
+      "role": "photo",
+      "reference": "notion-file-block://edb4490c-ac4e-4867-9e9d-2e1ef89e5cdc/3f5ed25b-5df9-49cc-82d6-1fd2a65046e0?space_id=211afa12-4939-81e0-9206-00038833ffef&name=083.png",
+      "originalName": "083.png",
+      "path": "/photos/083.png",
+      "status": "verified-local-copy",
+      "sha256": "13fafbdd96004ddb18dd6668f3ef99f4193c4c8ffce5ab535f7278275bb109e6",
+      "bytes": 2981031,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-083",
+      "role": "reference-map",
+      "reference": "notion-file-block://3fdafa12-4939-8032-94a4-d2901cdcc223/7fd73cb9-4e4f-4eb3-83ec-b4296d7ffe07?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3fdafa12-4939-8032-94a4-d2901cdcc223.png",
+      "status": "downloaded",
+      "sha256": "7cf09245f2005e66fa6df379748f8fa8b12e49886a96886c66de9925f90e260d",
+      "bytes": 142165,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-084",
+      "role": "photo",
+      "reference": "notion-file-block://6420074f-360b-488b-b4ac-39409b151286/d331b64e-e079-4d66-88a2-1e3d1a6eac64?space_id=211afa12-4939-81e0-9206-00038833ffef&name=084.png",
+      "originalName": "084.png",
+      "path": "/photos/084.png",
+      "status": "verified-local-copy",
+      "sha256": "9074f0254706e442b0157a6aaf656501b087e8fefce0dd4ce945f3b756062515",
+      "bytes": 2750630,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-085",
+      "role": "photo",
+      "reference": "notion-file-block://ad932477-212c-46c5-98cb-16c55600e187/499c74e9-5d47-4188-a768-4d4482a79cd2?space_id=211afa12-4939-81e0-9206-00038833ffef&name=085.png",
+      "originalName": "085.png",
+      "path": "/photos/085.png",
+      "status": "verified-local-copy",
+      "sha256": "8f2986181137e2508419fa6388cd760222e3383bc498e61af69004eca1b26ee9",
+      "bytes": 2776537,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-086",
+      "role": "photo",
+      "reference": "notion-file-block://b13167cf-8dd2-4cf7-a200-4f6f911cc80b/8bdd5a76-bd8b-4d78-b983-fddae3119191?space_id=211afa12-4939-81e0-9206-00038833ffef&name=086.png",
+      "originalName": "086.png",
+      "path": "/photos/086.png",
+      "status": "verified-local-copy",
+      "sha256": "2e73617bf759d8d64c4f6f815cab0748dda5110be9c9b62bdbb952cf7ce6e7ce",
+      "bytes": 2300116,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-087",
+      "role": "photo",
+      "reference": "notion-file-block://611aabc9-cc88-4a53-b96f-23aa29fb23c6/cd9533dd-22e6-45ce-bdfc-2cbeb97c186d?space_id=211afa12-4939-81e0-9206-00038833ffef&name=087.png",
+      "originalName": "087.png",
+      "path": "/photos/087.png",
+      "status": "verified-local-copy",
+      "sha256": "a82f957e8e5bd85e8a4a6f18d3c36e04d2e3a3be0fc40d9ea5b35fea77f98d79",
+      "bytes": 2503855,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-088",
+      "role": "photo",
+      "reference": "notion-file-block://eabb8e2a-74b1-4ad1-b51a-a088f7fa6f70/6167befb-c2bc-4c55-8018-75ba785f6260?space_id=211afa12-4939-81e0-9206-00038833ffef&name=088.png",
+      "originalName": "088.png",
+      "path": "/photos/088.png",
+      "status": "verified-local-copy",
+      "sha256": "3194e19cf77ed811eb2ed5c728950a065e86f92ab96c1031009c27d68d5f6e44",
+      "bytes": 2198651,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-089",
+      "role": "photo",
+      "reference": "notion-file-block://a7c7a342-b917-4287-8813-45847d69eb87/14f1cebc-b24f-44e3-9754-44de6f98c8ae?space_id=211afa12-4939-81e0-9206-00038833ffef&name=089.png",
+      "originalName": "089.png",
+      "path": "/photos/089.png",
+      "status": "verified-local-copy",
+      "sha256": "41db21275d0fee35ab3903af876dc2dfd10388f02ca65dd453c919094229141f",
+      "bytes": 2762629,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-090",
+      "role": "photo",
+      "reference": "notion-file-block://6a95493f-cbbd-45d8-9197-4c3ec4baa2cb/94c22c6d-c5a7-41e2-806a-e9be5bf0a3ff?space_id=211afa12-4939-81e0-9206-00038833ffef&name=090.png",
+      "originalName": "090.png",
+      "path": "/photos/090.png",
+      "status": "verified-local-copy",
+      "sha256": "e8e963d1088911fcbfb1eab21d27e89514ec0a7f2bf49892ff85e1d99dc045b4",
+      "bytes": 2866979,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-091",
+      "role": "photo",
+      "reference": "notion-file-block://1bd09b4d-ea23-4dc1-b0bd-3b125d32ba7e/66e011d4-cffe-437a-882f-104431e22a53?space_id=211afa12-4939-81e0-9206-00038833ffef&name=091.png",
+      "originalName": "091.png",
+      "path": "/photos/091.png",
+      "status": "verified-local-copy",
+      "sha256": "8b086f516950e6122b1e7256b3dffdbbcfc0a3fb854a1c5490d29375829d49fa",
+      "bytes": 2507223,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-092",
+      "role": "photo",
+      "reference": "notion-file-block://cb74f362-52d6-4504-a2e4-1161b3bd0323/897527f5-73a9-497c-8af1-522efa254743?space_id=211afa12-4939-81e0-9206-00038833ffef&name=092.png",
+      "originalName": "092.png",
+      "path": "/photos/092.png",
+      "status": "verified-local-copy",
+      "sha256": "de42728823e360e7d5168efe0468fce19db6e4073131d2f31ea5689381ed2e66",
+      "bytes": 2844378,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-093",
+      "role": "photo",
+      "reference": "notion-file-block://6cb4e42d-ce70-47c5-8ee4-760d37c4165b/e7ec46ec-d823-4dd0-8c09-ff01a9302c0b?space_id=211afa12-4939-81e0-9206-00038833ffef&name=093.png",
+      "originalName": "093.png",
+      "path": "/photos/093.png",
+      "status": "verified-local-copy",
+      "sha256": "51d80398f0a792dfb3d18b39bcd0a7df5b849a21fd5aa0e5bb69ed2e1728d878",
+      "bytes": 3425158,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-094",
+      "role": "photo",
+      "reference": "notion-file-block://639f1a3d-c909-422e-b6f7-fde7c83c4f34/65fa18fd-a4c7-4e06-bc97-bd9b5afb75c0?space_id=211afa12-4939-81e0-9206-00038833ffef&name=094.png",
+      "originalName": "094.png",
+      "path": "/photos/094.png",
+      "status": "verified-local-copy",
+      "sha256": "165b37d21060077f5ee1f6e6aecf0accfd3b19a5228fbb60a1422784e7269d3c",
+      "bytes": 3103368,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-095",
+      "role": "photo",
+      "reference": "notion-file-block://72686f47-dd63-4d9e-8fa9-ecc1b993627b/2abbae21-72d4-4e53-99d8-0806a5b98508?space_id=211afa12-4939-81e0-9206-00038833ffef&name=095.png",
+      "originalName": "095.png",
+      "path": "/photos/095.png",
+      "status": "verified-local-copy",
+      "sha256": "ce3a5a78299a7100aca0bb2e8f61b64b70ff8953a1508eb080bbedff015550e3",
+      "bytes": 2969769,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-096",
+      "role": "photo",
+      "reference": "notion-file-block://1074f2be-72b5-4010-845a-f3bc15216641/6cec8267-1560-4445-8e33-cd3faf4b887e?space_id=211afa12-4939-81e0-9206-00038833ffef&name=096.png",
+      "originalName": "096.png",
+      "path": "/photos/096.png",
+      "status": "verified-local-copy",
+      "sha256": "24bd20c7bcd68a7a5e943a3c374f29b9ff25e9d72025c8cc75cf1a4b789064f8",
+      "bytes": 3037581,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-096",
+      "role": "reference-map",
+      "reference": "notion-file-block://3fdafa12-4939-80be-8f85-d9ef6ba1e969/e13a1be5-198b-4b2d-b6ef-93db00dc273e?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3fdafa12-4939-80be-8f85-d9ef6ba1e969.png",
+      "status": "downloaded",
+      "sha256": "15a6c4edda9c9994054a8a5579a9ac4782651cbb423dcbda189fd5d6f6da87eb",
+      "bytes": 52507,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-097",
+      "role": "photo",
+      "reference": "notion-file-block://0f21d734-7ced-45e3-8d06-01b2fdbb01e5/93b5a2b4-44bf-43e0-8a4e-bed16a15810b?space_id=211afa12-4939-81e0-9206-00038833ffef&name=097.png",
+      "originalName": "097.png",
+      "path": "/photos/097.png",
+      "status": "verified-local-copy",
+      "sha256": "8aef693eaa72fbca858d98286702491c5d6735d4aafa75e7e7ec2fcb3a540bc0",
+      "bytes": 2701172,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-098",
+      "role": "photo",
+      "reference": "notion-file-block://019dc21e-d13d-4c31-87ec-150ec59bd842/d8e7f9e5-fb95-4bfe-8a21-801fc40a843b?space_id=211afa12-4939-81e0-9206-00038833ffef&name=098.png",
+      "originalName": "098.png",
+      "path": "/photos/098.png",
+      "status": "verified-local-copy",
+      "sha256": "642742bc5daf0cc64f5b65b592e1521816c98f4ec4bee6f9eb63cf88bcd251c1",
+      "bytes": 3081671,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-099",
+      "role": "photo",
+      "reference": "notion-file-block://6fbc00f7-3b5c-4097-86d0-693b37f88896/4746371c-b246-483c-ae2b-43a8d80f6d64?space_id=211afa12-4939-81e0-9206-00038833ffef&name=099.png",
+      "originalName": "099.png",
+      "path": "/photos/099.png",
+      "status": "verified-local-copy",
+      "sha256": "e39b9b7a7d2e28a1fc8e32cd9b04a9bf450ebbfdbd75295ce09d86bb089f9d95",
+      "bytes": 2757899,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-100",
+      "role": "photo",
+      "reference": "notion-file-block://31d94113-2cca-4d4b-8896-68708984d0e4/650c0128-86a0-4393-8056-ddf93d583378?space_id=211afa12-4939-81e0-9206-00038833ffef&name=100.png",
+      "originalName": "100.png",
+      "path": "/photos/100.png",
+      "status": "verified-local-copy",
+      "sha256": "f3268735598a3534bf8421db5ff44f328334d22c38564925a8bb3fb2eb9ad6c6",
+      "bytes": 3077520,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-100",
+      "role": "reference-map",
+      "reference": "notion-file-block://3fdafa12-4939-805d-a4a9-c2822c378d26/542ff274-531b-4501-93be-deeb6390ea41?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3fdafa12-4939-805d-a4a9-c2822c378d26.png",
+      "status": "downloaded",
+      "sha256": "6cd52eb6b33163ec22771a9ba79d8ff42010131d98605305d7efbfea0607682b",
+      "bytes": 42634,
+      "evidence": []
+    },
+    {
+      "entryId": "tk-101",
+      "role": "photo",
+      "reference": "notion-file-block://9b0f0717-0cc0-4a98-88e6-57c5504a8e09/9446c420-772a-44ba-8896-5fa192694ccb?space_id=211afa12-4939-81e0-9206-00038833ffef&name=101.png",
+      "originalName": "101.png",
+      "path": "/photos/101.png",
+      "status": "verified-local-copy",
+      "sha256": "56434f71e5fe0b0c459bc762f3b2b8756608e7109b8d2a091a0085fe377ae11a",
+      "bytes": 2867679,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-102",
+      "role": "photo",
+      "reference": "notion-file-block://adb16c22-e257-4a97-949b-72c7b1036e38/fb450d6b-d57d-46c8-9355-3df005f9bfd7?space_id=211afa12-4939-81e0-9206-00038833ffef&name=102.png",
+      "originalName": "102.png",
+      "path": "/photos/102.png",
+      "status": "verified-local-copy",
+      "sha256": "6451a0280a2016e6fa14d421c8bd8a4d729b2a486a8e0a4629c0a90d0d340b5e",
+      "bytes": 3045714,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-103",
+      "role": "photo",
+      "reference": "notion-file-block://f6e0281f-c1b6-49be-8481-307b841edbfa/2597efc4-3262-4a35-ba3c-da63348a9c31?space_id=211afa12-4939-81e0-9206-00038833ffef&name=103.png",
+      "originalName": "103.png",
+      "path": "/photos/103.png",
+      "status": "verified-local-copy",
+      "sha256": "a7ca487b59c87e51df526088b2db1aa483cb4980cf9fec4bda45739cba2e147a",
+      "bytes": 3483652,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-104",
+      "role": "photo",
+      "reference": "notion-file-block://cc9da427-6ef3-4ce4-9864-cc21874320f8/aa94b6ae-87a3-420a-bc45-3a19824b12de?space_id=211afa12-4939-81e0-9206-00038833ffef&name=104.png",
+      "originalName": "104.png",
+      "path": "/photos/104.png",
+      "status": "verified-local-copy",
+      "sha256": "c8113ad63b1d7ea8e3eec27b720eb764e4794b43a2b1275beb545f7aa134d855",
+      "bytes": 2994300,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-105",
+      "role": "photo",
+      "reference": "notion-file-block://348c15cb-e8e0-4be0-b1b2-8d2bfdcce422/069ead88-e74d-49f4-a1b9-be1a5e35ebfe?space_id=211afa12-4939-81e0-9206-00038833ffef&name=105.png",
+      "originalName": "105.png",
+      "path": "/photos/105.png",
+      "status": "verified-local-copy",
+      "sha256": "c48fcbfb2f399b2e0ac3b535beb832c87a99470b17611ab3da31043a0af123d7",
+      "bytes": 3643302,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-106",
+      "role": "photo",
+      "reference": "notion-file-block://14f2cef6-ed46-4519-b89b-1072f09510d3/5ba17d68-b118-47c5-9fb5-e557ed4bd5a2?space_id=211afa12-4939-81e0-9206-00038833ffef&name=106.png",
+      "originalName": "106.png",
+      "path": "/photos/106.png",
+      "status": "verified-local-copy",
+      "sha256": "4e01797d24dba07379bc2a108fc58ce456cd989df62c9d3247ca8575dbaaf17b",
+      "bytes": 3528978,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-107",
+      "role": "photo",
+      "reference": "notion-file-block://5208f9ad-b219-489d-be9f-f4b8487b7dd3/eb50411b-22c7-43ef-8106-161b021b7ed7?space_id=211afa12-4939-81e0-9206-00038833ffef&name=107.png",
+      "originalName": "107.png",
+      "path": "/photos/107.png",
+      "status": "verified-local-copy",
+      "sha256": "5435c8187257dc01d3e0585a3a01d7d935a22afe2098d0fff20245db699e4b67",
+      "bytes": 3260043,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-108",
+      "role": "photo",
+      "reference": "notion-file-block://375caff1-37d3-48c5-8bdb-2f68bcd3d473/a58b2bbe-2bbb-48ba-b29b-1e1de5bf3c09?space_id=211afa12-4939-81e0-9206-00038833ffef&name=108.png",
+      "originalName": "108.png",
+      "path": "/photos/108.png",
+      "status": "verified-local-copy",
+      "sha256": "7fcc7243b00b758c0da133233e280a0731e15d9c3522b588e76b1929c7602ade",
+      "bytes": 3614173,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-109",
+      "role": "photo",
+      "reference": "notion-file-block://c0431eda-2571-4cf9-83c7-7f71467223f1/e05a51e0-df53-4d58-804e-134a8e20b63f?space_id=211afa12-4939-81e0-9206-00038833ffef&name=109.png",
+      "originalName": "109.png",
+      "path": "/photos/109.png",
+      "status": "verified-local-copy",
+      "sha256": "4acca0e97b91dd96b6d4345133d468f2b630891cdbc9f26ef7ed733668565b8a",
+      "bytes": 3859556,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-110",
+      "role": "photo",
+      "reference": "notion-file-block://b890be40-bdd1-4684-b5e2-446249d6e42d/647752a4-750a-43cf-ad7c-7f1248b6ee88?space_id=211afa12-4939-81e0-9206-00038833ffef&name=110.png",
+      "originalName": "110.png",
+      "path": "/photos/110.png",
+      "status": "verified-local-copy",
+      "sha256": "863e7f9a141322cb426597d01476c6c7309f2201b8330a642994b2dc6a4e7d9b",
+      "bytes": 2673918,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-111",
+      "role": "photo",
+      "reference": "notion-file-block://2db0c3b6-8cd7-4ecc-8844-f7bedc52eaf6/d0af6a89-ac19-4d99-9cc0-cb9ba008ea0a?space_id=211afa12-4939-81e0-9206-00038833ffef&name=111.png",
+      "originalName": "111.png",
+      "path": "/photos/111.png",
+      "status": "verified-local-copy",
+      "sha256": "4975791cca599f5490dc73c925937656496d290768562ef4e8a7ba8bf42aaccd",
+      "bytes": 3301349,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-112",
+      "role": "photo",
+      "reference": "notion-file-block://6dd518fa-7bd3-4979-9ec7-c9dddbf9d6be/52cf1e8e-3581-46b3-bffa-15f9fe4ba1ad?space_id=211afa12-4939-81e0-9206-00038833ffef&name=112.png",
+      "originalName": "112.png",
+      "path": "/photos/112.png",
+      "status": "verified-local-copy",
+      "sha256": "f99454b490ba87a37bbff992badeddf73beb9844843cb226f9b98786ccfc469f",
+      "bytes": 3013640,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-113",
+      "role": "photo",
+      "reference": "notion-file-block://9eefce64-d293-4092-8cd5-b9fe9c8f4f04/91f5ae2e-ada7-48a8-9e7c-6e102120a611?space_id=211afa12-4939-81e0-9206-00038833ffef&name=113.png",
+      "originalName": "113.png",
+      "path": "/photos/113.png",
+      "status": "verified-local-copy",
+      "sha256": "6d5d0929f776555789b53b3044606524dfd2aa49cfa75ca590ec19bdb4224e5e",
+      "bytes": 3802335,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-114",
+      "role": "photo",
+      "reference": "notion-file-block://38df3a52-0bd7-4e68-8bc7-f62b8f5438dc/c972bd15-abc3-4cfa-92c5-1183f01a4597?space_id=211afa12-4939-81e0-9206-00038833ffef&name=114.png",
+      "originalName": "114.png",
+      "path": "/photos/114.png",
+      "status": "verified-local-copy",
+      "sha256": "d42a995f630f92bc1359dfe3dc948cfc5ef7f2bee277af31d4ef0f0a24df2a3e",
+      "bytes": 3241911,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-115",
+      "role": "photo",
+      "reference": "notion-file-block://3ce2889c-b8b8-42e6-bb5b-054594a218b3/c7abfc15-c458-40f4-9cad-f75470a0dbfd?space_id=211afa12-4939-81e0-9206-00038833ffef&name=115.png",
+      "originalName": "115.png",
+      "path": "/photos/115.png",
+      "status": "verified-local-copy",
+      "sha256": "59b4c16ad0d0173f738025680017ae3b2d7b08645bd69e5eb0794d8a87bb5433",
+      "bytes": 3270379,
+      "evidence": [
+        "Exact stable URI occurs in .work/revision4/after-final.md",
+        ".work/image-inventory-final.json SHA-256 equals current local file"
+      ]
+    },
+    {
+      "entryId": "tk-115",
+      "role": "reference-image",
+      "reference": "notion-file-block://3feafa12-4939-8002-a749-dab2560b2a57/f0c967dd-77fa-4658-93fb-f5d4ad9f032a?space_id=211afa12-4939-81e0-9206-00038833ffef&name=image.png",
+      "originalName": "image.png",
+      "path": "/photos/notion-3feafa12-4939-8002-a749-dab2560b2a57.png",
+      "status": "downloaded",
+      "sha256": "f2ccbe0d77e52d1ffeb418f2f8bcd7b5efe22f69513438b94fcc6abf9a287524",
+      "bytes": 191686,
+      "evidence": []
+    }
+  ]
+}

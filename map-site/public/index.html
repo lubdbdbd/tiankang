@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="darkreader-lock">
+  <meta name="color-scheme" content="only light">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f1f3ed">
+  <title>游戏 · 徵羽经辞录·天康</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/play.css">
+  <link rel="stylesheet" href="/play-workbench.css">
+  <link rel="stylesheet" href="/workspace.css">
+  <script type="module" src="/play.js"></script>
+</head>
+<body class="app-page game-page">
+<aside class="app-navigation" aria-label="网站导航"><a class="app-brand" href="/" aria-label="徵羽经辞录·天康"><span>徵羽经辞录</span><strong>· 天康</strong></a><nav class="app-nav" aria-label="主导航"><a href="/" aria-current="page">游戏</a><a href="/map.html">设定集查看</a><a href="/characters.html">角色系统</a><button type="button" data-account-open>个人账号</button></nav>  <div class="account-entry" aria-label="用户账号">
+    <div id="account-guest">
+      <button id="account-login" class="text-button">登录</button>
+      <button id="account-register" class="primary-button">注册</button>
+    </div>
+    <button id="account-user" class="account-user" aria-label="管理账号" hidden>
+      <span id="account-avatar" class="account-avatar" aria-hidden="true"></span>
+      <span id="account-name"></span>
+    </button>
+  </div>
+</aside>
+<main id="game-root" class="game-shell" aria-busy="true" tabindex="-1">
+  <header class="game-heading"><div class="game-identity"><h1>游戏</h1><span id="player-name"></span><span id="game-lifecycle-status" role="status" hidden></span></div><div class="game-utilities"><button id="map-open" type="button" class="text-button" aria-haspopup="dialog" aria-controls="map-dialog">全屏地图</button><button id="contacts-open" type="button" class="text-button contacts-open" aria-haspopup="dialog" aria-controls="contacts-dialog" aria-expanded="false" disabled>通讯录<span id="contacts-unread" class="contacts-unread" hidden></span></button><a id="admin-open" href="/admin.html" class="text-button" hidden>管理</a></div></header>
+  <div id="game-error-bar" class="game-error-bar" hidden><p id="game-error" role="alert"></p><button id="game-refresh" type="button" class="text-button">重试</button></div>
+  <div id="game-stage" class="game-stage" data-state="loading">
+  <section id="join-panel" class="join-panel" hidden aria-labelledby="join-heading">
+    <form id="join-form" class="join-form">
+      <h2 id="join-heading" tabindex="-1">选择角色</h2>
+      <div class="join-tools"><label class="visually-hidden" for="join-search">搜索角色</label><input id="join-search" type="search" class="join-search" placeholder="搜索角色" maxlength="100" autocomplete="off" disabled><span id="join-count" role="status"></span></div>
+      <select id="join-character" aria-label="角色" tabindex="-1" hidden disabled><option value="">请选择</option></select>
+      <div id="join-characters" class="join-characters" role="radiogroup" aria-label="角色"></div>
+      <p id="join-no-match" class="empty-state" hidden>暂无符合条件的角色</p>
+      <p id="join-empty" class="empty-state" hidden>暂无可认领角色。<a href="/characters.html">进入角色系统</a></p>
+      <div class="join-actions"><span id="join-selected" role="status"></span><button id="join-submit" class="primary-button" type="submit" disabled>进入游戏</button></div>
+    </form>
+  </section>
+  <nav id="game-tabs" class="game-tabs" aria-label="游戏视图" hidden><button id="tab-news" type="button" data-view="news" aria-controls="news-panel" aria-pressed="false">新闻</button><button id="tab-map" type="button" data-view="map" aria-controls="game-inline-map" aria-pressed="true">地图</button><button id="tab-secretary" type="button" data-view="secretary" aria-controls="secretary-panel" aria-pressed="false">秘书</button></nav>
+  <div id="game-layout" class="game-layout" data-view="map" inert aria-hidden="true">
+    <section id="news-panel" class="game-panel news-panel" aria-labelledby="news-heading"><header class="panel-heading"><h2 id="news-heading">新闻</h2><span id="news-count"></span></header><nav id="news-filters" class="news-filters" aria-label="新闻分类"><button type="button" data-news-filter="all" aria-pressed="true">全部</button><button type="button" data-news-filter="recent" aria-pressed="false">最近</button><button type="button" data-news-filter="ongoing" aria-pressed="false">持续中</button><button type="button" data-news-filter="major" aria-pressed="false">重大影响</button></nav><div id="news-list" class="news-list"><p class="empty-state">暂无新闻</p></div></section>
+    <section id="game-inline-map" class="game-panel game-inline-map-panel" aria-label="游戏地图"><div id="game-map-slot" class="game-map-slot"><iframe id="game-map" title="天康城地图" data-src="/map.html?embed=1" referrerpolicy="same-origin"></iframe></div></section>
+    <section id="secretary-panel" class="game-panel secretary-panel" aria-labelledby="secretary-heading">
+      <header class="panel-heading secretary-heading"><span id="secretary-avatar" class="secretary-avatar" aria-hidden="true">秘</span><h2 id="secretary-heading">秘书</h2><button id="secretary-settings" type="button" class="text-button">设置秘书</button></header>
+      <div id="secretary-activity" class="secretary-activity" role="status" aria-live="polite" hidden><span class="activity-indicator" aria-hidden="true"></span><div><strong id="secretary-activity-title"></strong><p id="secretary-activity-detail"></p></div></div>
+      <div id="secretary-messages" class="secretary-messages" role="log" aria-live="polite" aria-relevant="additions text"><p class="empty-state">暂无消息</p></div>
+      <details id="task-panel" class="task-panel"><summary>任务 <span id="task-count">0</span></summary><div id="task-list"></div></details>
+      <form id="command-form" class="command-form"><label class="visually-hidden" for="command-text">指令</label><textarea id="command-text" rows="2" maxlength="4000" placeholder="输入指令" required disabled></textarea><div class="command-submit"><span id="command-status" role="status"></span><button id="command-send" type="submit" class="primary-button" disabled>发送</button></div></form>
+      
+    </section>
+  </div>
+  <section id="game-waiting" class="game-waiting" hidden><div class="game-waiting-brand" aria-hidden="true"><span>徵羽经辞录</span><small>· 天康</small></div><div class="game-waiting-content" role="dialog" aria-modal="false" aria-labelledby="game-waiting-title"><h2 id="game-waiting-title">游戏尚未开始</h2><a id="game-waiting-enter" class="primary-button" href="/characters.html">进入角色系统</a></div></section>
+  </div>
+</main>
+<dialog id="map-dialog" class="map-dialog" aria-labelledby="map-dialog-title"><header class="utility-dialog-heading"><h2 id="map-dialog-title">地图</h2><button id="map-close" type="button" class="icon-button" aria-label="关闭地图">×</button></header><section id="map-panel" class="game-panel game-map-panel" aria-label="地图"></section></dialog>
+<dialog id="secretary-dialog" class="secretary-dialog" aria-labelledby="secretary-dialog-title"><header class="utility-dialog-heading"><h2 id="secretary-dialog-title">设置秘书</h2><button id="secretary-close" type="button" class="icon-button" aria-label="关闭秘书设置">×</button></header><form id="secretary-form"><label for="secretary-persona">您想要一个什么样的秘书呢？</label><textarea id="secretary-persona" rows="7" maxlength="12000" required></textarea><div class="secretary-photo-row"><span id="secretary-photo-preview" class="secretary-photo-preview">秘</span><div><label id="secretary-photo-select" class="secondary-button photo-select" for="secretary-photo">上传照片</label><input id="secretary-photo" type="file" accept="image/png,image/jpeg,image/webp" hidden><button id="secretary-photo-remove" type="button" class="text-button" hidden>删除照片</button></div></div><p id="secretary-error" role="alert" hidden></p><footer class="secretary-form-actions"><button id="secretary-default" type="button" class="text-button">使用默认秘书</button><button id="secretary-save" type="submit" class="primary-button">保存并进入</button></footer></form></dialog>
+<dialog id="contacts-dialog" class="contacts-dialog" aria-labelledby="contacts-title">
+  <header class="contacts-dialog-top"><h2 id="contacts-title">通讯录</h2><button id="contacts-close" type="button" class="icon-button" aria-label="关闭通讯录">×</button></header>
+  <div id="contacts-workspace" class="contacts-workspace" data-view="list">
+    <aside class="contacts-directory" aria-label="联系人">
+      <div id="contacts-feedback" class="contacts-feedback" hidden><p id="contacts-status" role="status"></p><button id="contacts-retry" type="button" class="text-button" hidden>重试</button></div>
+      <div id="contacts-list" class="contacts-list"><p class="empty-state">暂无联系人</p></div>
+    </aside>
+    <section id="conversation-panel" class="conversation-panel" aria-labelledby="conversation-name" hidden>
+      <header class="conversation-heading"><button id="conversation-back" type="button" class="conversation-back icon-button" aria-label="返回通讯录">‹</button><span id="conversation-avatar"></span><h3 id="conversation-name" tabindex="-1"></h3><button id="conversation-map" type="button" class="text-button" disabled>地图</button></header>
+      <div id="conversation-history" class="conversation-history"><button id="conversation-older" type="button" class="text-button conversation-older" hidden>更早消息</button><div id="conversation-messages" class="conversation-messages" role="log" aria-label="对话消息" aria-live="polite" aria-relevant="additions text"><p class="empty-state">暂无消息</p></div></div>
+      <form id="direct-form" class="direct-form"><label class="visually-hidden" for="direct-text">消息</label><textarea id="direct-text" rows="2" maxlength="4000" placeholder="输入消息" required disabled></textarea><div class="direct-submit"><span id="direct-status" role="status"></span><button id="direct-retry" type="button" class="text-button direct-retry" aria-label="重试回复" hidden disabled>重试</button><button id="direct-send" type="submit" class="primary-button" disabled>发送</button></div></form>
+    </section>
+    <div id="contacts-empty" class="contacts-empty"><p>选择联系人</p></div>
+  </div>
+</dialog>
+<dialog id="account-dialog" class="account-dialog" aria-labelledby="account-title">
+  <div class="account-dialog-top">
+    <h2 id="account-title">注册账号</h2>
+    <button id="account-close" class="icon-button" aria-label="关闭账号窗口">×</button>
+  </div>
+  <form id="account-form">
+    <label class="account-field" for="account-username">用户名
+      <input id="account-username" name="username" autocomplete="username" minlength="2" maxlength="24" required autocapitalize="none" spellcheck="false" aria-describedby="username-hint">
+    </label>
+    <p id="username-hint" class="account-hint">2–24 个字，支持中文、字母、数字、下划线和短横线</p>
+    <label class="account-field" for="account-password">密码
+      <input id="account-password" name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" required aria-describedby="password-hint">
+    </label>
+    <p id="password-hint" class="account-hint">10–128 个字符</p>
+    <div id="account-registration">
+      <label class="account-field" for="account-confirm">确认密码
+        <input id="account-confirm" name="confirm" type="password" autocomplete="new-password" minlength="10" maxlength="128">
+      </label>
+      <div class="account-photo-field">
+        <span id="register-avatar" class="account-avatar account-avatar-large" aria-hidden="true"></span>
+        <div>
+          <span class="account-photo-title">头像 <span class="account-hint">（可选）</span></span>
+          <label class="account-upload text-button">选择图片<input id="register-photo" type="file" accept="image/png,image/jpeg,image/webp" aria-label="选择注册头像"></label>
+          <button id="register-photo-remove" class="text-button" type="button" hidden>移除</button>
+        </div>
+      </div>
+    </div>
+    <p id="account-error" class="account-message" role="alert" hidden></p>
+    <button id="account-submit" type="submit" class="primary-button account-submit">注册并登录</button>
+    <div class="account-switch"><span id="account-switch-label">已有账号？</span><button id="account-switch" type="button" class="text-button">登录</button></div>
+  </form>
+  <section id="account-profile" hidden>
+    <div class="account-photo-field">
+      <span id="profile-avatar" class="account-avatar account-avatar-large" aria-hidden="true"></span>
+      <div class="account-profile-name"><strong id="profile-name"></strong>
+        <div><label class="account-upload text-button">更换头像<input id="profile-photo" type="file" accept="image/png,image/jpeg,image/webp" aria-label="更换头像"></label><button id="profile-photo-remove" type="button" class="text-button" hidden>移除头像</button></div>
+      </div>
+    </div>
+    <p id="profile-error" class="account-message" role="alert" hidden></p>
+    <button id="profile-save" class="primary-button account-submit" hidden>保存头像</button>
+    <button id="account-logout" class="secondary-button account-submit">退出登录</button>
+  </section>
+  <button id="account-browse" class="text-button account-browse">返回</button>
+</dialog>
+<noscript>游戏需要启用 JavaScript。</noscript>
+</body>
+</html>
+

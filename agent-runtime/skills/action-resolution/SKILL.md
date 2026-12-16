@@ -1,0 +1,25 @@
+---
+name: action-resolution
+description: 行动意图、结果、成本与部分成功裁定。
+---
+直接使用已提供的相关事实、位置与版本，只有影响结论的来源缺失才补查。普通移动或状态调整可用原有mutations；结果尚不确定的调查、谈判、招募或工作，在Proposal附intent，保留目标、方法、对象与本人明确限制。不要在目标中预写成功。
+
+导演审核带intent的提案时保持原proposal完整不变，另返回resolution。outcome为success/partial/failure，summary只写本次裁定确实产生的结果，durationMinutes为实际消耗，basisEventIds只列本次可核对的已有事件。新costs固定[]，mutations只写实际结果；原提案中的建议mutations不另执行。按难度和事实说明时间、劳动、资源、风险或人情负担，不造报价、余额、数字扣款或resource_transfer。旧costs/转账格式只供历史兼容，不设游戏预算或资源点数门槛。
+
+intent.targetIds为最多12个不重复ID，每个最多100字；constraints为最多8个字符串，每项最多4000字。durationMinutes是0至525600的整数；basisEventIds最多12个不重复既有事件ID，每个最多100字。costs最多30项，每项精确{actorId:string,resource:string,amount:有限正number,expectedRevision:非负整数}，actorId最多100字、resource最多64字；完整嵌套类型见resolution.fields。
+
+移动、状态与计划在同一事务内可组合，同字段互相矛盾不可提交。财力、材料、能力、人脉和风险由总导演按事实定性裁定，未知或不足的数字余额不阻断行动。knowledge/memory只用已发生来源事件，不能为当前新行动预造eventId。已给合同和事实足够时直接提交；确有字段或权限疑问才用check_action，修正具体diagnostics；canSubmit不等于导演批准。普通业务缺事实或条件时由导演裁定部分成功、失败或具体待补项，不自动交管理员。
+
+新提案的expectedRevision取本次context.worldRevision；人物版本取对应人物记录，不能混用。查询及预检也返回currentWorldRevision。导演保留服务端原审核proposal；只有预检severity=error才阻断，认证原提案的旧全局版本info提示无需改写或交管理员，人物与来源事实的依赖仍须有效。旧资源账本版本不构成新行动门槛。
+
+带intent的action_review完整输出为原六字段加resolution；approved=false时resolution=null。批准时resolution必须完整。未带intent沿用原六字段。正文、消息与状态只用人物称谓，不描述提案、模型或审核过程。
+
+task.adjudicationPolicyVersion=1时，导演的上述输出额外增加adjudication；批准填完整对象，拒绝为null。adjudication精确字段为taskType,difficulty,burden,costKinds,rationale,basisEventIds,referenceIds,adjustments，嵌套字段按adjudication合同。任务类型沿用全局分类；相同难度比较具体成本与负担，默认四级难度对应四级负担。跨人物的adjudications均可作为裁定先例，同类同难度最新一案必须引用；核对其actualCost与rationale，而非只复制难度标签。真实能力、人脉、资源、风险、规模或方法差异使用adjustments={kind,reason,evidenceIds}记录；evidenceIds取当前adjudicationEvidence中的原始事实，不能用私聊承诺替代。没有统一货币价格的任务可承担时间、努力、风险或人情负担，不使用数值价格门槛。time/money/resources均可按定性事实说明，不要求数字账本、扣款或正数时长。普通即时状态变更可直接完成，不为填写数字耗时制造intent；已有intent的实际时间仍由durationMinutes结算。
+
+未确定的承办方、文稿、接触途径等若正是委托内容，属于已授权准备。普通拜访、一次广告等短期不明显影响其他人物的事务，应在一个resolution中尽量裁定合理准备、执行和结果；不要求先有完成结果、认识关系或报价才批准。仅在真实阻碍或实际时间触发使本次无法完成时给partial及具体后续。不能仅靠无进展摘要反复续办，不把新授权、重大额外承诺或新目标塞入原委托。
+
+当前actionFeedbackVersion=1时，目标完成才可feedback=null。partial/failure结果必须给出本人可知的具体原因与可行办法：原授权内有实际后续用continue，需本人决定用clarify，真实不可行用blocked；这些实际结果只有本步提交后才转达或续办。
+
+task.workOrderVersion=1时，一次接洽和裁定应覆盖原目标内的日常准备及落实。partial已有可交付结果且无待办时用complete，nextSteps=[]，说明与原目标的实质差异；需要本人选择用clarify。continue必须同时保存等待真实外部触发的plan/commitment/project，不能把日常准备拆成即时续办审批。intent.conversation只放向targetId实际说的message，不包含玩家私下目的、方法、限制或秘书人设。
+
+私下委托可以产生公开发表结果。原proposal.visibility保持不变；resolution含已实际发表的publication时，引擎把本次实际结果作为公开事件提交。resolution.summary只写已公开的发表事实，不带入私下委托、磋商、记忆或未发表内容；没有publication的普通私下行动继续私密。实际发表与私人发信分为独立步骤。

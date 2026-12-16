@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 1,
+  "id": "tiankang-psd-map",
+  "title": "天康城全圖",
+  "width": 10240,
+  "height": 10240,
+  "tileSize": 512,
+  "format": "png",
+  "overlap": 0,
+  "minLevel": 0,
+  "maxLevel": 14,
+  "tileUrl": "/tiles/{level}/{x}_{y}.png",
+  "preview": "/map-preview-display.png",
+  "levels": [
+    {
+      "level": 0,
+      "width": 1,
+      "height": 1,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "level": 1,
+      "width": 2,
+      "height": 2,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "level": 2,
+      "width": 3,
+      "height": 3,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "level": 3,
+      "width": 5,
+      "height": 5,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "level": 4,
+      "width": 10,
+      "height": 10,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "level": 5,
+      "width": 20,
+      "height": 20,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "level": 6,
+      "width": 40,
+      "height": 40,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "level": 7,
+      "width": 80,
+      "height": 80,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "level": 8,
+      "width": 160,
+      "height": 160,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "level": 9,
+      "width": 320,
+      "height": 320,
+      "columns": 1,
+      "rows": 1
+    },
+    {
+      "level": 10,
+      "width": 640,
+      "height": 640,
+      "columns": 2,
+      "rows": 2
+    },
+    {
+      "level": 11,
+      "width": 1280,
+      "height": 1280,
+      "columns": 3,
+      "rows": 3
+    },
+    {
+      "level": 12,
+      "width": 2560,
+      "height": 2560,
+      "columns": 5,
+      "rows": 5
+    },
+    {
+      "level": 13,
+      "width": 5120,
+      "height": 5120,
+      "columns": 10,
+      "rows": 10
+    },
+    {
+      "level": 14,
+      "width": 10240,
+      "height": 10240,
+      "columns": 20,
+      "rows": 20
+    }
+  ],
+  "source": {
+    "file": "地图.psd",
+    "sha256": "8ecd9de8fd0b4b193bf731ac29536a55d4b40261c506e3f0489542fecd2f55cb",
+    "modifiedAt": "2026-10-11T17:37:08.727402+00:00",
+    "bytes": 38823635,
+    "psdVersion": 1,
+    "channels": 3,
+    "bitDepth": 8,
+    "colorMode": "RGB",
+    "iccProfile": "sRGB IEC61966-2.1"
+  },
+  "sourceSha256": "8ecd9de8fd0b4b193bf731ac29536a55d4b40261c506e3f0489542fecd2f55cb",
+  "generatedAt": "2026-10-19T15:15:51.638556+00:00",
+  "rendering": {
+    "source": "Photoshop embedded merged composite",
+    "nativeResolutionLossless": true,
+    "nativeTilesPixelVerified": 400,
+    "lowerLevelsResampling": "Lanczos",
+    "sourceLabelsEmbedded": true,
+    "editableOverlayCoordinates": "PSD document pixels, top-left origin",
+    "originalPsdPreserved": true
+  },
+  "tileCount": 548,
+  "presentation": {
+    "schemaVersion": 1,
+    "headerTitle": "天康城全圖",
+    "headerCredits": [
+      "徵羽出版社地圖部製 行政院監製",
+      "全圖橫縱五十一公里"
+    ],
+    "removedSourceLabels": [
+      {
+        "layerId": 96,
+        "text": "徵羽出版社地圖部製 行政院監製\n全圖橫縱五十一公里",
+        "bounds": [
+          9682,
+          8734,
+          9899,
+          10175
+        ],
+        "backgroundRGB": [
+          235,
+          235,
+          235
+        ]
+      },
+      {
+        "layerId": 98,
+        "text": "天康城全圖",
+        "bounds": [
+          9978,
+          8967,
+          10175,
+          9940
+        ],
+        "backgroundRGB": [
+          235,
+          235,
+          235
+        ]
+      }
+    ],
+    "tileOverrides": {
+      "1/0_0": "/presentation/tiles/1/0_0.png",
+      "2/0_0": "/presentation/tiles/2/0_0.png",
+      "3/0_0": "/presentation/tiles/3/0_0.png",
+      "4/0_0": "/presentation/tiles/4/0_0.png",
+      "5/0_0": "/presentation/tiles/5/0_0.png",
+      "6/0_0": "/presentation/tiles/6/0_0.png",
+      "7/0_0": "/presentation/tiles/7/0_0.png",
+      "8/0_0": "/presentation/tiles/8/0_0.png",
+      "9/0_0": "/presentation/tiles/9/0_0.png",
+      "10/1_1": "/presentation/tiles/10/1_1.png",
+      "11/2_2": "/presentation/tiles/11/2_2.png",
+      "12/4_4": "/presentation/tiles/12/4_4.png",
+      "13/9_8": "/presentation/tiles/13/9_8.png",
+      "13/9_9": "/presentation/tiles/13/9_9.png",
+      "14/18_17": "/presentation/tiles/14/18_17.png",
+      "14/19_17": "/presentation/tiles/14/19_17.png",
+      "14/18_18": "/presentation/tiles/14/18_18.png",
+      "14/19_18": "/presentation/tiles/14/19_18.png",
+      "14/18_19": "/presentation/tiles/14/18_19.png",
+      "14/19_19": "/presentation/tiles/14/19_19.png"
+    },
+    "originalPreview": "/map-preview.png",
+    "originalTilesPreserved": true,
+    "originalPsdPreserved": true,
+    "pixelsOutsideRemovedLabelsUnchanged": true
+  }
+}

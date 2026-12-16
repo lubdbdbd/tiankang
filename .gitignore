@@ -1,0 +1,9 @@
+node_modules/
+.manage.lock
+*.log
+.private/
+.env
+.env.*
+*.secret.json
+map-site/deploy/releases/
+map-site/history/

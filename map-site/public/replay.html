@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="darkreader-lock"><meta name="color-scheme" content="only light"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f1f3ed"><title>复盘 · 徵羽经辞录·天康</title><link rel="icon" href="/favicon.ico"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/replay.css"><link rel="stylesheet" href="/workspace.css">
+  <script type="module" src="/replay.js"></script></head>
+<body class="app-page replay-page">
+<aside class="app-navigation" aria-label="网站导航"><a class="app-brand" href="/" aria-label="徵羽经辞录·天康"><span>徵羽经辞录</span><strong>· 天康</strong></a><nav class="app-nav" aria-label="主导航"><a href="/">游戏</a><a href="/map.html">设定集查看</a><a href="/characters.html">角色系统</a><button type="button" data-account-open>个人账号</button><a href="/replay.html" data-replay-entry="1" aria-current="page">复盘</a></nav><div class="account-entry" aria-label="用户账号"><div id="account-guest"><button id="account-login" class="text-button">登录</button><button id="account-register" class="primary-button">注册</button></div><button id="account-user" class="account-user" aria-label="管理账号" hidden><span id="account-avatar" class="account-avatar" aria-hidden="true"></span><span id="account-name"></span></button></div></aside>
+<main id="replay-main" class="replay-main" aria-busy="true">
+  <header class="replay-heading"><h1>复盘</h1><button id="replay-refresh" class="replay-button" type="button">刷新</button></header>
+  <p id="replay-error" class="replay-error" role="alert" hidden></p>
+  <p id="replay-loading" class="replay-loading" role="status">正在加载…</p>
+  <p id="replay-empty" class="replay-empty" hidden>暂无已结束的游戏。<a href="/">返回游戏</a></p>
+  <div id="replay-workspace" class="replay-workspace" hidden>
+    <aside class="replay-rounds" aria-label="游戏轮次"><h2>游戏轮次</h2><div id="replay-session-list" class="replay-session-list"></div><select id="replay-session-select" class="replay-session-select" aria-label="游戏轮次" disabled></select></aside>
+    <section id="replay-content" class="replay-detail" aria-labelledby="replay-round-title" hidden>
+      <header class="replay-round-heading"><div><h2 id="replay-round-title"></h2><p id="replay-period"></p></div><a id="replay-download" class="replay-button" download hidden>下载日志</a></header>
+      <div id="replay-counts" class="replay-counts"></div>
+      <nav class="replay-tabs" aria-label="复盘内容"><button type="button" data-replay-tab="timeline" aria-pressed="true">时间线</button><button type="button" data-replay-tab="characters" aria-pressed="false">人物档案</button><button type="button" data-replay-tab="news" aria-pressed="false">新闻</button><button type="button" data-replay-tab="conversation" aria-pressed="false">Agent 对话</button></nav>
+      <div class="replay-filters"><input id="replay-search" type="search" placeholder="查找复盘内容" aria-label="查找复盘内容"><select id="replay-type" aria-label="记录类型"><option value="">全部记录</option><option value="event">事件</option><option value="news">新闻</option><option value="conversation">对话</option><option value="task">任务</option><option value="audit">操作</option></select><select id="replay-actor" aria-label="人物"><option value="">全部人物</option></select></div>
+      <span id="replay-result-count" role="status"></span><div id="replay-timeline" class="replay-timeline"></div><div id="replay-character-list" class="replay-character-list" hidden></div><button id="replay-more" class="replay-button" type="button" hidden>加载更多</button>
+    </section>
+  </div>
+</main>
+<dialog id="account-dialog" class="account-dialog" aria-labelledby="account-title">
+  <div class="account-dialog-top">
+    <h2 id="account-title">注册账号</h2>
+    <button id="account-close" class="icon-button" aria-label="关闭账号窗口">×</button>
+  </div>
+  <form id="account-form">
+    <label class="account-field" for="account-username">用户名
+      <input id="account-username" name="username" autocomplete="username" minlength="2" maxlength="24" required autocapitalize="none" spellcheck="false" aria-describedby="username-hint">
+    </label>
+    <p id="username-hint" class="account-hint">2–24 个字，支持中文、字母、数字、下划线和短横线</p>
+    <label class="account-field" for="account-password">密码
+      <input id="account-password" name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" required aria-describedby="password-hint">
+    </label>
+    <p id="password-hint" class="account-hint">10–128 个字符</p>
+    <div id="account-registration">
+      <label class="account-field" for="account-confirm">确认密码
+        <input id="account-confirm" name="confirm" type="password" autocomplete="new-password" minlength="10" maxlength="128">
+      </label>
+      <div class="account-photo-field">
+        <span id="register-avatar" class="account-avatar account-avatar-large" aria-hidden="true"></span>
+        <div>
+          <span class="account-photo-title">头像 <span class="account-hint">（可选）</span></span>
+          <label class="account-upload text-button">选择图片<input id="register-photo" type="file" accept="image/png,image/jpeg,image/webp" aria-label="选择注册头像"></label>
+          <button id="register-photo-remove" class="text-button" type="button" hidden>移除</button>
+        </div>
+      </div>
+    </div>
+    <p id="account-error" class="account-message" role="alert" hidden></p>
+    <button id="account-submit" type="submit" class="primary-button account-submit">注册并登录</button>
+    <div class="account-switch"><span id="account-switch-label">已有账号？</span><button id="account-switch" type="button" class="text-button">登录</button></div>
+  </form>
+  <section id="account-profile" hidden>
+    <div class="account-photo-field">
+      <span id="profile-avatar" class="account-avatar account-avatar-large" aria-hidden="true"></span>
+      <div class="account-profile-name"><strong id="profile-name"></strong>
+        <div><label class="account-upload text-button">更换头像<input id="profile-photo" type="file" accept="image/png,image/jpeg,image/webp" aria-label="更换头像"></label><button id="profile-photo-remove" type="button" class="text-button" hidden>移除头像</button></div>
+      </div>
+    </div>
+    <p id="profile-error" class="account-message" role="alert" hidden></p>
+    <button id="profile-save" class="primary-button account-submit" hidden>保存头像</button>
+    <button id="account-logout" class="secondary-button account-submit">退出登录</button>
+  </section>
+  <button id="account-browse" class="text-button account-browse">返回</button>
+</dialog>
+<noscript>复盘需要启用 JavaScript。</noscript></body></html>

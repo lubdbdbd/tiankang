@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="darkreader-lock">
+  <meta name="color-scheme" content="only light">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f3f0e7">
+  <title>角色系统 · 徵羽经辞录·天康</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/characters.css">
+  <link rel="stylesheet" href="/workspace.css">
+  <script type="module" src="/characters.js"></script>
+</head>
+<body class="app-page character-page">
+<aside class="app-navigation" aria-label="网站导航"><a class="app-brand" href="/" aria-label="徵羽经辞录·天康"><span>徵羽经辞录</span><strong>· 天康</strong></a><nav class="app-nav" aria-label="主导航"><a href="/">游戏</a><a href="/map.html">设定集查看</a><a href="/characters.html" aria-current="page">角色系统</a><button type="button" data-account-open>个人账号</button></nav>  <div class="account-entry" aria-label="用户账号">
+    <div id="account-guest">
+      <button id="account-login" class="text-button">登录</button>
+      <button id="account-register" class="primary-button">注册</button>
+    </div>
+    <button id="account-user" class="account-user" aria-label="管理账号" hidden>
+      <span id="account-avatar" class="account-avatar" aria-hidden="true"></span>
+      <span id="account-name"></span>
+    </button>
+  </div>
+</aside><div class="app-content">
+<main class="characters-main">
+  <div class="characters-heading">
+    <div><h1>角色系统</h1><p id="character-count" class="character-count" aria-live="polite">正在加载…</p></div>
+    <button id="character-create" class="primary-button character-create-primary" type="button"><span aria-hidden="true">＋</span>自行创建角色</button>
+  </div>
+  <div class="characters-layout">
+    <aside class="characters-introduction" aria-label="角色说明">
+      <ol class="character-guidance-grid">
+        <li class="character-guidance-card"><p>所有人都可以定制自己的角色，以下是一些设定中明确表示的可玩角色</p></li>
+        <li class="character-guidance-card"><p>在游戏开始时选择任意一名角色开始游玩</p></li>
+        <li class="character-guidance-card"><p>玩家书写的角色会在需要联系时优先利用</p></li>
+        <li class="character-guidance-card"><p>玩家之间不知道谁是真人</p></li>
+      </ol>
+      <p class="characters-reference">写角色请参照设定集：<a href="/map.html">设定集链接</a></p>
+    </aside>
+    <section class="characters-catalogue" aria-label="角色列表">
+  <div class="characters-tools">
+    <input id="character-search" class="character-search" type="search" placeholder="查找角色" aria-label="查找角色">
+    <div id="character-filters" class="character-filters" aria-label="角色筛选">
+      <button data-filter="all" type="button" aria-pressed="true">全部</button>
+      <button data-filter="mine" type="button" aria-pressed="false">我写的</button>
+    </div>
+  </div>
+  <p id="character-page-error" class="character-error" role="alert" hidden></p>
+  <button id="character-retry" type="button" class="text-button" hidden>重新加载</button>
+  <div id="character-list" aria-live="polite"></div>
+    </section>
+  </div>
+</main></div>
+<dialog id="character-dialog" class="character-dialog" aria-labelledby="character-title">
+  <div class="character-dialog-top"><h2 id="character-title"></h2><button id="character-close" type="button" class="icon-button" aria-label="关闭角色窗口">×</button></div>
+  <div class="character-dialog-body">
+    <p id="character-hint" class="character-hint" hidden></p>
+    <section id="character-read">
+      <div class="character-detail-actions"><button id="character-write" class="primary-button" type="button">写作这个角色</button><span id="character-profile-count" class="character-profile-count"></span><button id="character-delete" class="character-delete-button" type="button" hidden>删除角色</button></div>
+      <div id="character-linked-places" class="character-linked-places" hidden></div>
+      <div id="character-profiles" class="character-profiles"></div>
+    </section>
+    <form id="character-editor" hidden>
+      <label id="character-name-field" class="character-name-field" for="character-name" hidden>角色标题
+        <input id="character-name" name="name" type="text" maxlength="64" autocomplete="off" placeholder="输入角色标题">
+      </label>
+      <label id="character-profile-title-field" class="character-name-field" for="character-profile-title">档案标题
+        <input id="character-profile-title" name="title" type="text" maxlength="64" autocomplete="off" placeholder="输入档案标题">
+      </label>
+      <div class="character-writing-layout">
+        <textarea id="character-text" maxlength="16000" required aria-label="角色描述" placeholder="请尽量涵盖角色的年龄，性别，外貌，性格，能力，经历"></textarea>
+        <div class="character-photo-box">
+          <img id="character-photo-preview" alt="角色照片预览" hidden>
+          <label>上传照片<input id="character-photo" type="file" accept="image/png,image/jpeg,image/webp" aria-label="上传角色照片"></label>
+          <button id="character-photo-remove" type="button" class="text-button" hidden>移除照片</button>
+          <p>照片可选</p>
+        </div>
+      </div>
+      <details id="character-place-picker" class="character-place-picker">
+        <summary>关联地点 <span id="character-place-count"></span></summary>
+        <div class="character-place-picker-body">
+          <div id="character-place-selection" class="character-place-selection"></div>
+          <input id="character-place-search" class="character-place-search" type="search" placeholder="查找地点" aria-label="查找关联地点">
+          <p id="character-place-error" class="character-error" role="alert" hidden></p>
+          <button id="character-place-retry" class="text-button" type="button" hidden>重新加载地点</button>
+          <div id="character-place-options" class="character-place-options" role="group" aria-label="选择关联地点"></div>
+        </div>
+      </details>
+      <p id="character-editor-error" class="character-error" role="alert" hidden></p>
+      <div class="character-editor-actions"><button id="character-editor-delete" type="button" class="character-delete-button" hidden>删除角色</button><button id="character-editor-cancel" type="button" class="text-button">取消</button><button id="character-save" class="primary-button" type="submit">保存档案</button></div>
+    </form>
+    <section id="character-delete-confirm" class="character-delete-confirm" aria-labelledby="character-delete-prompt" hidden>
+      <p id="character-delete-prompt"></p>
+      <p id="character-delete-error" class="character-error" role="alert" hidden></p>
+      <div class="character-editor-actions"><button id="character-delete-cancel" class="text-button" type="button">取消</button><button id="character-delete-submit" class="character-delete-button" type="button">确认删除</button></div>
+    </section>
+    <p id="character-detail-error" class="character-error" role="alert" hidden></p>
+  </div>
+</dialog>
+<dialog id="account-dialog" class="account-dialog" aria-labelledby="account-title">
+  <div class="account-dialog-top">
+    <h2 id="account-title">注册账号</h2>
+    <button id="account-close" class="icon-button" aria-label="关闭账号窗口">×</button>
+  </div>
+  <form id="account-form">
+    <label class="account-field" for="account-username">用户名
+      <input id="account-username" name="username" autocomplete="username" minlength="2" maxlength="24" required autocapitalize="none" spellcheck="false" aria-describedby="username-hint">
+    </label>
+    <p id="username-hint" class="account-hint">2–24 个字，支持中文、字母、数字、下划线和短横线</p>
+    <label class="account-field" for="account-password">密码
+      <input id="account-password" name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" required aria-describedby="password-hint">
+    </label>
+    <p id="password-hint" class="account-hint">10–128 个字符</p>
+    <div id="account-registration">
+      <label class="account-field" for="account-confirm">确认密码
+        <input id="account-confirm" name="confirm" type="password" autocomplete="new-password" minlength="10" maxlength="128">
+      </label>
+      <div class="account-photo-field">
+        <span id="register-avatar" class="account-avatar account-avatar-large" aria-hidden="true"></span>
+        <div>
+          <span class="account-photo-title">头像 <span class="account-hint">（可选）</span></span>
+          <label class="account-upload text-button">选择图片<input id="register-photo" type="file" accept="image/png,image/jpeg,image/webp" aria-label="选择注册头像"></label>
+          <button id="register-photo-remove" class="text-button" type="button" hidden>移除</button>
+        </div>
+      </div>
+    </div>
+    <p id="account-error" class="account-message" role="alert" hidden></p>
+    <button id="account-submit" type="submit" class="primary-button account-submit">注册并登录</button>
+    <div class="account-switch"><span id="account-switch-label">已有账号？</span><button id="account-switch" type="button" class="text-button">登录</button></div>
+  </form>
+  <section id="account-profile" hidden>
+    <div class="account-photo-field">
+      <span id="profile-avatar" class="account-avatar account-avatar-large" aria-hidden="true"></span>
+      <div class="account-profile-name"><strong id="profile-name"></strong>
+        <div><label class="account-upload text-button">更换头像<input id="profile-photo" type="file" accept="image/png,image/jpeg,image/webp" aria-label="更换头像"></label><button id="profile-photo-remove" type="button" class="text-button" hidden>移除头像</button></div>
+      </div>
+    </div>
+    <p id="profile-error" class="account-message" role="alert" hidden></p>
+    <button id="profile-save" class="primary-button account-submit" hidden>保存头像</button>
+    <button id="account-logout" class="secondary-button account-submit">退出登录</button>
+  </section>
+  <button id="account-browse" class="text-button account-browse">返回</button>
+</dialog>
+<noscript>角色写作需要启用 JavaScript。</noscript>
+</body>
+</html>
+

@@ -1,0 +1,2065 @@
+{
+  "version": 2,
+  "limits": {
+    "maxMutations": 30,
+    "statusChars": 160,
+    "textChars": 4000,
+    "summaryChars": 4000,
+    "maxIntroductions": 2,
+    "maxMessageRecipients": 3,
+    "maxRepairAttempts": 1,
+    "maxModelRequests": 3,
+    "maxArchiveResultChars": 20000,
+    "maxAgenda": 8,
+    "maxFollowups": 4,
+    "maxSourceEvents": 12,
+    "maxWorkflowRevisions": 3,
+    "maxWorkflowSteps": 8,
+    "maxPublicationChars": 10000
+  },
+  "proposal": {
+    "required": [
+      "summary",
+      "visibility",
+      "participants",
+      "relatedActorIds",
+      "expectedRevision",
+      "mutations",
+      "requiresAdmin"
+    ],
+    "optional": [
+      "intent"
+    ],
+    "fields": {
+      "summary": {
+        "type": "string",
+        "maxChars": 4000
+      },
+      "visibility": {
+        "enum": [
+          "public",
+          "private"
+        ]
+      },
+      "participants": {
+        "type": "array",
+        "minItems": 0,
+        "maxItems": 30,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 256
+        }
+      },
+      "relatedActorIds": {
+        "type": "array",
+        "minItems": 0,
+        "maxItems": 30,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 256
+        }
+      },
+      "expectedRevision": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+      },
+      "mutations": {
+        "type": "array",
+        "maxItems": 30
+      },
+      "requiresAdmin": {
+        "type": "boolean"
+      }
+    }
+  },
+  "playerTask": {
+    "type": "object",
+    "required": [
+      "id",
+      "title",
+      "needsInput"
+    ],
+    "optional": [],
+    "fields": {
+      "id": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "maxChars": 100
+      },
+      "title": {
+        "type": "string",
+        "maxChars": 240
+      },
+      "needsInput": {
+        "type": "boolean"
+      }
+    }
+  },
+  "mutations": {
+    "publication": {
+      "required": [
+        "type",
+        "actorId",
+        "kind",
+        "outlet",
+        "title",
+        "body"
+      ],
+      "optional": [],
+      "fields": {
+        "kind": {
+          "enum": [
+            "advertisement",
+            "announcement"
+          ]
+        },
+        "outlet": {
+          "type": "string",
+          "maxChars": 160
+        },
+        "title": {
+          "type": "string",
+          "maxChars": 200
+        },
+        "body": {
+          "type": "string",
+          "maxChars": 4000
+        }
+      }
+    },
+    "resource_transfer": {
+      "required": [
+        "type",
+        "fromActorId",
+        "toActorId",
+        "resource",
+        "amount",
+        "expectedFromRevision",
+        "expectedToRevision"
+      ],
+      "optional": []
+    },
+    "location": {
+      "required": [
+        "type",
+        "actorId",
+        "locationId",
+        "expectedRevision"
+      ],
+      "optional": []
+    },
+    "status": {
+      "required": [
+        "type",
+        "actorId",
+        "status",
+        "expectedRevision"
+      ],
+      "optional": []
+    },
+    "knowledge": {
+      "required": [
+        "type",
+        "actorId",
+        "text",
+        "sourceEventId"
+      ],
+      "optional": []
+    },
+    "memory": {
+      "required": [
+        "type",
+        "actorId",
+        "text",
+        "sourceEventId"
+      ],
+      "optional": []
+    },
+    "plan": {
+      "required": [
+        "type",
+        "actorId",
+        "text",
+        "trigger",
+        "expectedRevision"
+      ],
+      "optional": [],
+      "fields": {
+        "trigger": {
+          "enum": [
+            "event",
+            "manual"
+          ]
+        },
+        "expectedRevision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "plan_update": {
+      "required": [
+        "type",
+        "planId",
+        "actorId",
+        "state",
+        "expectedRevision"
+      ],
+      "optional": [
+        "text"
+      ],
+      "fields": {
+        "state": {
+          "enum": [
+            "active",
+            "completed",
+            "cancelled"
+          ]
+        },
+        "expectedRevision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "npc_create": {
+      "required": [
+        "type",
+        "name",
+        "description",
+        "locationId",
+        "source",
+        "relatedActorIds",
+        "requiresAdmin"
+      ],
+      "optional": [],
+      "source": {
+        "required": [
+          "kind",
+          "id"
+        ],
+        "optional": [],
+        "kinds": [
+          "player_request",
+          "event"
+        ],
+        "idChars": 100
+      }
+    },
+    "npc_awaken": {
+      "required": [
+        "type",
+        "characterId",
+        "source",
+        "reason"
+      ],
+      "optional": [],
+      "source": {
+        "required": [
+          "kind",
+          "id"
+        ],
+        "optional": [],
+        "kinds": [
+          "player_request",
+          "event",
+          "profile"
+        ],
+        "idChars": 100
+      }
+    },
+    "acquaintance": {
+      "required": [
+        "type",
+        "actorId",
+        "targetActorId",
+        "sourceEventId"
+      ],
+      "optional": []
+    },
+    "message_send": {
+      "required": [
+        "type",
+        "actorId",
+        "targetActorId",
+        "text"
+      ],
+      "optional": []
+    },
+    "project": {
+      "required": [
+        "type",
+        "op",
+        "actorId"
+      ],
+      "optional": [
+        "id",
+        "expectedRevision",
+        "title",
+        "goal",
+        "stage",
+        "dependencies",
+        "nextCheckTick",
+        "conditions",
+        "authority",
+        "sourceEventId",
+        "visibility",
+        "participantActorIds",
+        "reason"
+      ],
+      "createRequired": [
+        "title",
+        "goal",
+        "stage",
+        "dependencies",
+        "nextCheckTick",
+        "conditions",
+        "authority"
+      ],
+      "updateFields": [
+        "title",
+        "goal",
+        "stage",
+        "dependencies",
+        "nextCheckTick",
+        "conditions",
+        "authority",
+        "sourceEventId",
+        "visibility",
+        "participantActorIds"
+      ],
+      "fields": {
+        "op": {
+          "enum": [
+            "create",
+            "update",
+            "complete",
+            "cancel"
+          ]
+        },
+        "nextCheckTick": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 9007199254740991,
+          "unit": "logical milliseconds"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private"
+          ]
+        },
+        "dependencies": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 12,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "maxChars": 256
+          }
+        },
+        "participantActorIds": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 12,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "maxChars": 256
+          }
+        },
+        "conditions": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "discriminator": "kind",
+            "variants": {
+              "event_actor": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "actorId"
+                ],
+                "optional": [],
+                "fields": {
+                  "kind": {
+                    "enum": [
+                      "event_actor"
+                    ]
+                  },
+                  "actorId": {
+                    "type": "string",
+                    "maxChars": 256
+                  }
+                }
+              },
+              "event_place": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "placeId"
+                ],
+                "optional": [],
+                "fields": {
+                  "kind": {
+                    "enum": [
+                      "event_place"
+                    ]
+                  },
+                  "placeId": {
+                    "type": "string",
+                    "maxChars": 256
+                  }
+                }
+              },
+              "event_keyword": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "query"
+                ],
+                "optional": [],
+                "fields": {
+                  "kind": {
+                    "enum": [
+                      "event_keyword"
+                    ]
+                  },
+                  "query": {
+                    "type": "string",
+                    "maxChars": 300
+                  }
+                }
+              },
+              "resource_at_least": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "actorId",
+                  "resource",
+                  "amount"
+                ],
+                "optional": [],
+                "fields": {
+                  "kind": {
+                    "enum": [
+                      "resource_at_least"
+                    ]
+                  },
+                  "actorId": {
+                    "type": "string",
+                    "maxChars": 256
+                  },
+                  "resource": {
+                    "type": "string",
+                    "maxChars": 256
+                  },
+                  "amount": {
+                    "type": "number",
+                    "finite": true,
+                    "minimum": 0
+                  }
+                }
+              },
+              "project_state": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "projectId",
+                  "state"
+                ],
+                "optional": [],
+                "fields": {
+                  "kind": {
+                    "enum": [
+                      "project_state"
+                    ]
+                  },
+                  "projectId": {
+                    "type": "string",
+                    "maxChars": 256
+                  },
+                  "state": {
+                    "enum": [
+                      "active",
+                      "completed",
+                      "cancelled"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "operationShapes": {
+        "create": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "title",
+            "goal",
+            "stage",
+            "dependencies",
+            "nextCheckTick",
+            "conditions",
+            "authority"
+          ],
+          "optional": [
+            "sourceEventId",
+            "visibility",
+            "participantActorIds",
+            "reason"
+          ],
+          "forbidden": [
+            "id",
+            "expectedRevision"
+          ]
+        },
+        "update": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "id",
+            "expectedRevision"
+          ],
+          "optional": [
+            "title",
+            "goal",
+            "stage",
+            "dependencies",
+            "nextCheckTick",
+            "conditions",
+            "authority",
+            "sourceEventId",
+            "visibility",
+            "participantActorIds"
+          ],
+          "atLeastOne": [
+            "title",
+            "goal",
+            "stage",
+            "dependencies",
+            "nextCheckTick",
+            "conditions",
+            "authority",
+            "sourceEventId",
+            "visibility",
+            "participantActorIds"
+          ]
+        },
+        "complete": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "id",
+            "expectedRevision"
+          ],
+          "optional": [
+            "reason"
+          ]
+        },
+        "cancel": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "id",
+            "expectedRevision"
+          ],
+          "optional": [
+            "reason"
+          ]
+        }
+      }
+    },
+    "commitment": {
+      "required": [
+        "type",
+        "op",
+        "actorId"
+      ],
+      "optional": [
+        "id",
+        "expectedRevision",
+        "title",
+        "text",
+        "counterpartyActorIds",
+        "sourceMessageId",
+        "nextCheckTick",
+        "conditions",
+        "authority",
+        "sourceEventId",
+        "reason"
+      ],
+      "createRequired": [
+        "title",
+        "text",
+        "counterpartyActorIds"
+      ],
+      "updateFields": [
+        "title",
+        "text",
+        "counterpartyActorIds",
+        "nextCheckTick",
+        "conditions",
+        "authority",
+        "sourceEventId",
+        "sourceMessageId"
+      ],
+      "fields": {
+        "op": {
+          "enum": [
+            "create",
+            "update",
+            "complete",
+            "cancel"
+          ]
+        },
+        "nextCheckTick": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 9007199254740991,
+          "unit": "logical milliseconds"
+        },
+        "counterpartyActorIds": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "maxChars": 256
+          }
+        },
+        "sourceMessageId": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "string",
+              "pattern": "^[1-9]\\d{0,15}$"
+            }
+          ]
+        },
+        "conditions": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "discriminator": "kind",
+            "variants": {
+              "event_actor": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "actorId"
+                ],
+                "optional": [],
+                "fields": {
+                  "kind": {
+                    "enum": [
+                      "event_actor"
+                    ]
+                  },
+                  "actorId": {
+                    "type": "string",
+                    "maxChars": 256
+                  }
+                }
+              },
+              "event_place": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "placeId"
+                ],
+                "optional": [],
+                "fields": {
+                  "kind": {
+                    "enum": [
+                      "event_place"
+                    ]
+                  },
+                  "placeId": {
+                    "type": "string",
+                    "maxChars": 256
+                  }
+                }
+              },
+              "event_keyword": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "query"
+                ],
+                "optional": [],
+                "fields": {
+                  "kind": {
+                    "enum": [
+                      "event_keyword"
+                    ]
+                  },
+                  "query": {
+                    "type": "string",
+                    "maxChars": 300
+                  }
+                }
+              },
+              "resource_at_least": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "actorId",
+                  "resource",
+                  "amount"
+                ],
+                "optional": [],
+                "fields": {
+                  "kind": {
+                    "enum": [
+                      "resource_at_least"
+                    ]
+                  },
+                  "actorId": {
+                    "type": "string",
+                    "maxChars": 256
+                  },
+                  "resource": {
+                    "type": "string",
+                    "maxChars": 256
+                  },
+                  "amount": {
+                    "type": "number",
+                    "finite": true,
+                    "minimum": 0
+                  }
+                }
+              },
+              "project_state": {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "projectId",
+                  "state"
+                ],
+                "optional": [],
+                "fields": {
+                  "kind": {
+                    "enum": [
+                      "project_state"
+                    ]
+                  },
+                  "projectId": {
+                    "type": "string",
+                    "maxChars": 256
+                  },
+                  "state": {
+                    "enum": [
+                      "active",
+                      "completed",
+                      "cancelled"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "operationShapes": {
+        "create": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "title",
+            "text",
+            "counterpartyActorIds"
+          ],
+          "optional": [
+            "sourceMessageId",
+            "nextCheckTick",
+            "conditions",
+            "authority",
+            "sourceEventId",
+            "reason"
+          ],
+          "forbidden": [
+            "id",
+            "expectedRevision"
+          ]
+        },
+        "update": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "id",
+            "expectedRevision"
+          ],
+          "optional": [
+            "title",
+            "text",
+            "counterpartyActorIds",
+            "nextCheckTick",
+            "conditions",
+            "authority",
+            "sourceEventId",
+            "sourceMessageId"
+          ],
+          "atLeastOne": [
+            "title",
+            "text",
+            "counterpartyActorIds",
+            "nextCheckTick",
+            "conditions",
+            "authority",
+            "sourceEventId",
+            "sourceMessageId"
+          ]
+        },
+        "complete": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "id",
+            "expectedRevision"
+          ],
+          "optional": [
+            "reason"
+          ]
+        },
+        "cancel": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "id",
+            "expectedRevision"
+          ],
+          "optional": [
+            "reason"
+          ]
+        }
+      }
+    },
+    "institution": {
+      "required": [
+        "type",
+        "op",
+        "actorId"
+      ],
+      "optional": [
+        "id",
+        "expectedRevision",
+        "name",
+        "authority",
+        "memberCount",
+        "resourceClaims",
+        "representativeActorIds",
+        "sourceEventId",
+        "visibility",
+        "reason"
+      ],
+      "createRequired": [
+        "name",
+        "authority",
+        "memberCount",
+        "resourceClaims",
+        "representativeActorIds"
+      ],
+      "updateFields": [
+        "name",
+        "authority",
+        "memberCount",
+        "resourceClaims",
+        "representativeActorIds",
+        "sourceEventId",
+        "visibility"
+      ],
+      "fields": {
+        "op": {
+          "enum": [
+            "create",
+            "update",
+            "complete",
+            "cancel"
+          ]
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "private"
+          ]
+        },
+        "representativeActorIds": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "maxChars": 256
+          }
+        },
+        "memberCount": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000000
+        },
+        "resourceClaims": {
+          "type": "array",
+          "maxItems": 30,
+          "items": {
+            "type": "object",
+            "required": [
+              "actorId",
+              "resource",
+              "amount"
+            ],
+            "optional": [],
+            "fields": {
+              "actorId": {
+                "type": "string",
+                "maxChars": 256
+              },
+              "resource": {
+                "type": "string",
+                "maxChars": 256
+              },
+              "amount": {
+                "type": "number",
+                "finite": true,
+                "minimum": 0
+              }
+            }
+          }
+        }
+      },
+      "operationShapes": {
+        "create": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "name",
+            "authority",
+            "memberCount",
+            "resourceClaims",
+            "representativeActorIds"
+          ],
+          "optional": [
+            "sourceEventId",
+            "visibility",
+            "reason"
+          ],
+          "forbidden": [
+            "id",
+            "expectedRevision"
+          ]
+        },
+        "update": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "id",
+            "expectedRevision"
+          ],
+          "optional": [
+            "name",
+            "authority",
+            "memberCount",
+            "resourceClaims",
+            "representativeActorIds",
+            "sourceEventId",
+            "visibility"
+          ],
+          "atLeastOne": [
+            "name",
+            "authority",
+            "memberCount",
+            "resourceClaims",
+            "representativeActorIds",
+            "sourceEventId",
+            "visibility"
+          ]
+        },
+        "complete": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "id",
+            "expectedRevision"
+          ],
+          "optional": [
+            "reason"
+          ]
+        },
+        "cancel": {
+          "required": [
+            "type",
+            "op",
+            "actorId",
+            "id",
+            "expectedRevision"
+          ],
+          "optional": [
+            "reason"
+          ]
+        }
+      }
+    }
+  },
+  "intent": {
+    "required": [
+      "goal",
+      "method",
+      "targetIds",
+      "constraints"
+    ],
+    "optional": [
+      "conversation"
+    ],
+    "fields": {
+      "conversation": {
+        "type": "object",
+        "required": [
+          "targetId",
+          "message"
+        ],
+        "optional": [],
+        "fields": {
+          "targetId": {
+            "type": "string",
+            "maxChars": 100
+          },
+          "message": {
+            "type": "string",
+            "minChars": 1,
+            "maxChars": 2000
+          }
+        }
+      },
+      "goal": {
+        "type": "string",
+        "maxChars": 4000
+      },
+      "method": {
+        "type": "string",
+        "maxChars": 4000
+      },
+      "targetIds": {
+        "type": "array",
+        "minItems": 0,
+        "maxItems": 12,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 100
+        }
+      },
+      "constraints": {
+        "type": "array",
+        "maxItems": 8,
+        "items": {
+          "type": "string",
+          "maxChars": 4000
+        }
+      }
+    }
+  },
+  "resolution": {
+    "required": [
+      "outcome",
+      "summary",
+      "durationMinutes",
+      "costs",
+      "basisEventIds",
+      "mutations"
+    ],
+    "optional": [],
+    "outcomes": [
+      "success",
+      "partial",
+      "failure"
+    ],
+    "costRequired": [
+      "actorId",
+      "resource",
+      "amount",
+      "expectedRevision"
+    ],
+    "costFields": {
+      "actorId": {
+        "type": "string",
+        "maxChars": 100
+      },
+      "resource": {
+        "type": "string",
+        "maxChars": 64
+      },
+      "amount": {
+        "type": "number",
+        "finite": true,
+        "exclusiveMinimum": 0
+      },
+      "expectedRevision": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+      }
+    },
+    "fields": {
+      "outcome": {
+        "enum": [
+          "success",
+          "partial",
+          "failure"
+        ]
+      },
+      "summary": {
+        "type": "string",
+        "maxChars": 4000
+      },
+      "durationMinutes": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 525600
+      },
+      "costs": {
+        "type": "array",
+        "maxItems": 30,
+        "items": {
+          "type": "object",
+          "required": [
+            "actorId",
+            "resource",
+            "amount",
+            "expectedRevision"
+          ],
+          "optional": [],
+          "fields": {
+            "actorId": {
+              "type": "string",
+              "maxChars": 100
+            },
+            "resource": {
+              "type": "string",
+              "maxChars": 64
+            },
+            "amount": {
+              "type": "number",
+              "finite": true,
+              "exclusiveMinimum": 0
+            },
+            "expectedRevision": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            }
+          }
+        }
+      },
+      "basisEventIds": {
+        "type": "array",
+        "minItems": 0,
+        "maxItems": 12,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 100
+        }
+      },
+      "mutations": {
+        "type": "array",
+        "maxItems": 30
+      }
+    }
+  },
+  "planning": {
+    "phases": [
+      "director_planning",
+      "planning"
+    ],
+    "required": [
+      "agenda",
+      "followups",
+      "nextReviewTick"
+    ],
+    "agendaRequired": [
+      "summary",
+      "sourceEventIds",
+      "actorIds",
+      "status"
+    ],
+    "agendaOptional": [
+      "id",
+      "nextCheckTick"
+    ],
+    "followupRequired": [
+      "actorId",
+      "reason",
+      "sourceEventIds"
+    ],
+    "followupOptional": [
+      "projectId"
+    ],
+    "agendaStatuses": [
+      "open",
+      "closed"
+    ],
+    "agendaFields": {
+      "id": {
+        "type": "string",
+        "maxChars": 256
+      },
+      "summary": {
+        "type": "string",
+        "maxChars": 4000
+      },
+      "sourceEventIds": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 6,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 256
+        }
+      },
+      "actorIds": {
+        "type": "array",
+        "minItems": 0,
+        "maxItems": 8,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 256
+        }
+      },
+      "status": {
+        "enum": [
+          "open",
+          "closed"
+        ]
+      },
+      "nextCheckTick": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 9007199254740991,
+        "unit": "logical milliseconds"
+      }
+    },
+    "followupFields": {
+      "actorId": {
+        "type": "string",
+        "maxChars": 256
+      },
+      "reason": {
+        "type": "string",
+        "maxChars": 4000
+      },
+      "sourceEventIds": {
+        "type": "array",
+        "minItems": 1,
+        "maxItems": 6,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 256
+        }
+      },
+      "projectId": {
+        "type": "string",
+        "maxChars": 256
+      }
+    },
+    "fields": {
+      "agenda": {
+        "type": "array",
+        "maxItems": 8,
+        "items": {
+          "type": "object",
+          "required": [
+            "summary",
+            "sourceEventIds",
+            "actorIds",
+            "status"
+          ],
+          "optional": [
+            "id",
+            "nextCheckTick"
+          ],
+          "fields": {
+            "id": {
+              "type": "string",
+              "maxChars": 256
+            },
+            "summary": {
+              "type": "string",
+              "maxChars": 4000
+            },
+            "sourceEventIds": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 6,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "maxChars": 256
+              }
+            },
+            "actorIds": {
+              "type": "array",
+              "minItems": 0,
+              "maxItems": 8,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "maxChars": 256
+              }
+            },
+            "status": {
+              "enum": [
+                "open",
+                "closed"
+              ]
+            },
+            "nextCheckTick": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 9007199254740991,
+              "unit": "logical milliseconds"
+            }
+          }
+        }
+      },
+      "followups": {
+        "type": "array",
+        "maxItems": 4,
+        "items": {
+          "type": "object",
+          "required": [
+            "actorId",
+            "reason",
+            "sourceEventIds"
+          ],
+          "optional": [
+            "projectId"
+          ],
+          "fields": {
+            "actorId": {
+              "type": "string",
+              "maxChars": 256
+            },
+            "reason": {
+              "type": "string",
+              "maxChars": 4000
+            },
+            "sourceEventIds": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 6,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "maxChars": 256
+              }
+            },
+            "projectId": {
+              "type": "string",
+              "maxChars": 256
+            }
+          }
+        }
+      },
+      "nextReviewTick": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 9007199254740991,
+        "unit": "logical milliseconds"
+      }
+    },
+    "example": {
+      "agenda": [
+        {
+          "summary": "本局已有事件留下的未决问题",
+          "sourceEventIds": [
+            "替换为本局真实事件ID"
+          ],
+          "actorIds": [
+            "替换为已知参与者ID"
+          ],
+          "status": "open",
+          "nextCheckTick": null
+        }
+      ],
+      "followups": [],
+      "nextReviewTick": null
+    }
+  },
+  "progression": {
+    "operations": [
+      "create",
+      "update",
+      "complete",
+      "cancel"
+    ],
+    "planStates": [
+      "active",
+      "completed",
+      "cancelled"
+    ],
+    "conditionKinds": [
+      "event_actor",
+      "event_place",
+      "event_keyword",
+      "resource_at_least",
+      "project_state"
+    ],
+    "lifecycle": {
+      "create": {
+        "required": [
+          "type",
+          "op",
+          "actorId"
+        ],
+        "forbidden": [
+          "id",
+          "expectedRevision"
+        ],
+        "additionalRequiredFrom": "mutation.createRequired"
+      },
+      "update": {
+        "required": [
+          "type",
+          "op",
+          "actorId",
+          "id",
+          "expectedRevision"
+        ],
+        "changeFields": "至少一个mutation.updateFields；不带reason或其他字段"
+      },
+      "complete": {
+        "required": [
+          "type",
+          "op",
+          "actorId",
+          "id",
+          "expectedRevision"
+        ],
+        "optional": [
+          "reason"
+        ]
+      },
+      "cancel": {
+        "required": [
+          "type",
+          "op",
+          "actorId",
+          "id",
+          "expectedRevision"
+        ],
+        "optional": [
+          "reason"
+        ]
+      }
+    },
+    "conditionVariants": {
+      "event_actor": {
+        "type": "object",
+        "required": [
+          "kind",
+          "actorId"
+        ],
+        "optional": [],
+        "fields": {
+          "kind": {
+            "enum": [
+              "event_actor"
+            ]
+          },
+          "actorId": {
+            "type": "string",
+            "maxChars": 256
+          }
+        }
+      },
+      "event_place": {
+        "type": "object",
+        "required": [
+          "kind",
+          "placeId"
+        ],
+        "optional": [],
+        "fields": {
+          "kind": {
+            "enum": [
+              "event_place"
+            ]
+          },
+          "placeId": {
+            "type": "string",
+            "maxChars": 256
+          }
+        }
+      },
+      "event_keyword": {
+        "type": "object",
+        "required": [
+          "kind",
+          "query"
+        ],
+        "optional": [],
+        "fields": {
+          "kind": {
+            "enum": [
+              "event_keyword"
+            ]
+          },
+          "query": {
+            "type": "string",
+            "maxChars": 300
+          }
+        }
+      },
+      "resource_at_least": {
+        "type": "object",
+        "required": [
+          "kind",
+          "actorId",
+          "resource",
+          "amount"
+        ],
+        "optional": [],
+        "fields": {
+          "kind": {
+            "enum": [
+              "resource_at_least"
+            ]
+          },
+          "actorId": {
+            "type": "string",
+            "maxChars": 256
+          },
+          "resource": {
+            "type": "string",
+            "maxChars": 256
+          },
+          "amount": {
+            "type": "number",
+            "finite": true,
+            "minimum": 0
+          }
+        }
+      },
+      "project_state": {
+        "type": "object",
+        "required": [
+          "kind",
+          "projectId",
+          "state"
+        ],
+        "optional": [],
+        "fields": {
+          "kind": {
+            "enum": [
+              "project_state"
+            ]
+          },
+          "projectId": {
+            "type": "string",
+            "maxChars": 256
+          },
+          "state": {
+            "enum": [
+              "active",
+              "completed",
+              "cancelled"
+            ]
+          }
+        }
+      }
+    },
+    "fields": {
+      "op": {
+        "enum": [
+          "create",
+          "update",
+          "complete",
+          "cancel"
+        ]
+      },
+      "nextCheckTick": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 9007199254740991,
+        "unit": "logical milliseconds"
+      },
+      "visibility": {
+        "enum": [
+          "public",
+          "private"
+        ]
+      },
+      "dependencies": {
+        "type": "array",
+        "minItems": 0,
+        "maxItems": 12,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 256
+        }
+      },
+      "participantActorIds": {
+        "type": "array",
+        "minItems": 0,
+        "maxItems": 12,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 256
+        }
+      },
+      "counterpartyActorIds": {
+        "type": "array",
+        "minItems": 0,
+        "maxItems": 3,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 256
+        }
+      },
+      "representativeActorIds": {
+        "type": "array",
+        "minItems": 0,
+        "maxItems": 8,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 256
+        }
+      },
+      "sourceMessageId": {
+        "anyOf": [
+          {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9007199254740991
+          },
+          {
+            "type": "string",
+            "pattern": "^[1-9]\\d{0,15}$"
+          }
+        ]
+      },
+      "conditions": {
+        "type": "array",
+        "maxItems": 8,
+        "items": {
+          "type": "object",
+          "discriminator": "kind",
+          "variants": {
+            "event_actor": {
+              "type": "object",
+              "required": [
+                "kind",
+                "actorId"
+              ],
+              "optional": [],
+              "fields": {
+                "kind": {
+                  "enum": [
+                    "event_actor"
+                  ]
+                },
+                "actorId": {
+                  "type": "string",
+                  "maxChars": 256
+                }
+              }
+            },
+            "event_place": {
+              "type": "object",
+              "required": [
+                "kind",
+                "placeId"
+              ],
+              "optional": [],
+              "fields": {
+                "kind": {
+                  "enum": [
+                    "event_place"
+                  ]
+                },
+                "placeId": {
+                  "type": "string",
+                  "maxChars": 256
+                }
+              }
+            },
+            "event_keyword": {
+              "type": "object",
+              "required": [
+                "kind",
+                "query"
+              ],
+              "optional": [],
+              "fields": {
+                "kind": {
+                  "enum": [
+                    "event_keyword"
+                  ]
+                },
+                "query": {
+                  "type": "string",
+                  "maxChars": 300
+                }
+              }
+            },
+            "resource_at_least": {
+              "type": "object",
+              "required": [
+                "kind",
+                "actorId",
+                "resource",
+                "amount"
+              ],
+              "optional": [],
+              "fields": {
+                "kind": {
+                  "enum": [
+                    "resource_at_least"
+                  ]
+                },
+                "actorId": {
+                  "type": "string",
+                  "maxChars": 256
+                },
+                "resource": {
+                  "type": "string",
+                  "maxChars": 256
+                },
+                "amount": {
+                  "type": "number",
+                  "finite": true,
+                  "minimum": 0
+                }
+              }
+            },
+            "project_state": {
+              "type": "object",
+              "required": [
+                "kind",
+                "projectId",
+                "state"
+              ],
+              "optional": [],
+              "fields": {
+                "kind": {
+                  "enum": [
+                    "project_state"
+                  ]
+                },
+                "projectId": {
+                  "type": "string",
+                  "maxChars": 256
+                },
+                "state": {
+                  "enum": [
+                    "active",
+                    "completed",
+                    "cancelled"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "memberCount": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 1000000000
+      },
+      "resourceClaims": {
+        "type": "array",
+        "maxItems": 30,
+        "items": {
+          "type": "object",
+          "required": [
+            "actorId",
+            "resource",
+            "amount"
+          ],
+          "optional": [],
+          "fields": {
+            "actorId": {
+              "type": "string",
+              "maxChars": 256
+            },
+            "resource": {
+              "type": "string",
+              "maxChars": 256
+            },
+            "amount": {
+              "type": "number",
+              "finite": true,
+              "minimum": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "adjudication": {
+    "type": "object",
+    "required": [
+      "taskType",
+      "difficulty",
+      "burden",
+      "costKinds",
+      "rationale",
+      "basisEventIds",
+      "referenceIds",
+      "adjustments"
+    ],
+    "optional": [],
+    "fields": {
+      "taskType": {
+        "enum": [
+          "movement",
+          "information",
+          "investigation",
+          "negotiation",
+          "trade",
+          "recruitment",
+          "production",
+          "administration",
+          "social",
+          "other"
+        ]
+      },
+      "difficulty": {
+        "enum": [
+          "routine",
+          "standard",
+          "demanding",
+          "exceptional"
+        ]
+      },
+      "burden": {
+        "enum": [
+          "light",
+          "moderate",
+          "heavy",
+          "extreme"
+        ]
+      },
+      "costKinds": {
+        "type": "array",
+        "maxItems": 6,
+        "uniqueItems": true,
+        "items": {
+          "enum": [
+            "time",
+            "money",
+            "resources",
+            "effort",
+            "risk",
+            "relationships"
+          ]
+        }
+      },
+      "rationale": {
+        "type": "string",
+        "maxChars": 2000
+      },
+      "basisEventIds": {
+        "type": "array",
+        "maxItems": 12,
+        "minItems": 0,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 100
+        }
+      },
+      "referenceIds": {
+        "type": "array",
+        "maxItems": 8,
+        "minItems": 0,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 100
+        }
+      },
+      "adjustments": {
+        "type": "array",
+        "maxItems": 8,
+        "items": {
+          "type": "object",
+          "required": [
+            "kind",
+            "reason",
+            "evidenceIds"
+          ],
+          "optional": [],
+          "fields": {
+            "kind": {
+              "enum": [
+                "ability",
+                "relationship",
+                "resource",
+                "risk",
+                "scope",
+                "method"
+              ]
+            },
+            "reason": {
+              "type": "string",
+              "maxChars": 1000
+            },
+            "evidenceIds": {
+              "type": "array",
+              "maxItems": 6,
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "maxChars": 100
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "actionFeedback": {
+    "required": [
+      "disposition",
+      "reason",
+      "nextSteps",
+      "basisEventIds"
+    ],
+    "fields": {
+      "disposition": {
+        "enum": [
+          "revise",
+          "clarify",
+          "blocked",
+          "continue",
+          "complete"
+        ]
+      },
+      "reason": {
+        "type": "string",
+        "minChars": 1,
+        "maxChars": 1500
+      },
+      "nextSteps": {
+        "type": "array",
+        "minItems": 0,
+        "maxItems": 4,
+        "items": {
+          "type": "string",
+          "minChars": 1,
+          "maxChars": 1500
+        }
+      },
+      "basisEventIds": {
+        "type": "array",
+        "maxItems": 12,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "maxChars": 256
+        }
+      }
+    }
+  },
+  "publicObservation": {
+    "version": 1,
+    "required": [
+      "summary",
+      "evidence"
+    ],
+    "summaryChars": 1200,
+    "evidenceChars": 400,
+    "witnessPatterns": [
+      "当众|在公众(?:面前|视野)|在众人眼下|众目睽睽",
+      "(?:邻里|街坊|居民|群众|顾客|市民)(?:已经|纷纷)?(?:聚集|聚拢|围观|目睹|堵住|拦住)",
+      "(?:与|向)[^，。！？；\\n]{0,20}(?:市民|住户|摊贩)[^，。！？；\\n]{0,10}(?:当面交谈|逐户交谈|公开交谈)",
+      "公开(?:走访|视察|听取|讲话|宣布|张贴|营业|交易|带走|拘捕)"
+    ],
+    "notObservedPattern": "无人|没人|没有(?:任何|其他)?人|未被|并非|避免|避开|如果|倘若|计划|打算|尚未实施",
+    "optional": [
+      "map"
+    ],
+    "map": {
+      "required": [
+        "placeIds",
+        "chain",
+        "impact"
+      ],
+      "placeIds": "0-12 existing place IDs visible in the public observation",
+      "chain": "null or {title,state:ongoing|ended,previousEventIds:[already published event IDs]}",
+      "impact": "{level:normal|major,reason:public lasting impact}"
+    }
+  },
+  "narration": {
+    "patterns": [
+      "仅作(?:信息)?记录|仅供参考|不能据此|不代表|不意味着|不构成(?:任何)?(?:建议|证据|事实|承诺|保证|依据|结论|影响)|不影响(?:公共)?秩序|未发现(?:违规|危险)|仍需(?:要)?观察|未经(?:独立)?核实|(?:仍|尚|还)?需(?:要)?进一步(?:核实|验证)|请以.{0,24}为准|(?:本条|本文|本次报道|上述信息).{0,10}(?:仅|只)(?:能|为|供|反映)",
+      "(?:并未|未|没有|不曾|从未)(?:发生|实施|参与|进行|采取|使用|涉及|造成|构成)[^。！？；\\n]{0,12}(?:威逼|胁迫|强迫|暴力|违法|违规|不当行为|侵害|滥权)",
+      "(?:未|没有|并未|不曾)(?:动用|挪用|支出|耗用)(?:任何|一分|一笔)?(?:公款|市府(?:款项|资金)|公共资源)",
+      "(?:市府|市政(?:府)?|公家|公共)(?:的)?(?:钱|款项|经费|资金)(?:一分(?:钱)?(?:没|未)(?:动|花|用|支)|(?:分文|一分未支))",
+      "(?:未|没有|并未)(?:当场)?(?:许诺|承诺)[^。！？；\\n]{0,16}(?:钱粮|金钱|款项|保证)",
+      "(?:并非|不是|不属|不构成)[^。！？；\\n]{0,8}(?:违法|违规|滥权|强迫|胁迫)(?:行为|事件|情况)?",
+      "(?:未|没有|并未)(?:当场)?(?:作|做|作出|做出)?(?:任何|具体|新的|超出职权的|政策)?(?:许诺|承诺|保证)",
+      "(?:未|没有|并未)(?:向[^，。！？；\\n]{0,8})?答应(?:任何|具体|新的|任何具体)?政策",
+      "(?:未|没有|并未)(?:向[^，。！？；\\n]{0,8})?(?:许诺|承诺)(?:任何|具体)?政策",
+      "(?:^|[，,。！？；;\\n])\\s*(?:目前|尚|仍|但|不过|也|并|尚且|暂时)?(?:未|没有|尚未)(?:予以|明确)?(?:说明|公布|披露|交代)[^。！？；\\n]{0,18}(?:理由|缘由|事由|原因)",
+      "(?:不能|无法|不足以)(?:据此|由此|直接|完全|就此)?(?:证明|认定|断定|推断)|(?:尚|仍|暂时)不能(?:排除|确认)"
+    ]
+  }
+}

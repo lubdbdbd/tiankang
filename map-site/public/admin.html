@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="darkreader-lock"><meta name="color-scheme" content="only light">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f3f0e7">
+  <title>管理员总控台 · 徵羽经辞录·天康</title><link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/admin.css">
+  <link rel="stylesheet" href="/workspace.css">
+  <script type="module" src="/admin.js"></script>
+</head>
+<body class="app-page admin-page">
+<aside class="app-navigation" aria-label="网站导航"><a class="app-brand" href="/" aria-label="徵羽经辞录·天康"><span>徵羽经辞录</span><strong>· 天康</strong></a><nav class="app-nav" aria-label="主导航"><a href="/">游戏</a><a href="/map.html">设定集查看</a><a href="/characters.html">角色系统</a><button type="button" data-account-open>个人账号</button></nav><div class="account-entry" aria-label="用户账号"><div id="account-guest"><button id="account-login" class="text-button">登录</button><button id="account-register" class="primary-button">注册</button></div><button id="account-user" class="account-user" aria-label="管理账号" hidden><span id="account-avatar" class="account-avatar" aria-hidden="true"></span><span id="account-name"></span></button></div></aside>
+<div class="app-content"><main class="admin-main">
+  <header class="admin-heading">
+    <div class="admin-heading-top"><h1>管理员总控台</h1><button id="admin-refresh" class="admin-secondary" type="button">刷新</button></div>
+    <div id="admin-stats" class="admin-stats" aria-live="polite"></div>
+    <form id="admin-start-form" hidden>
+      <span id="admin-game-state" class="admin-game-state" role="status"></span>
+      <div class="admin-game-controls"><button id="admin-game-start" class="primary-button" type="submit">游戏开始</button><button id="admin-game-pause" class="admin-secondary" type="button" hidden>暂停游戏</button><button id="admin-game-end" class="danger-button" type="button" hidden>结束游戏</button></div>
+      <p id="admin-game-error" class="admin-error" role="alert" hidden></p>
+    </form>
+  </header>
+  <p id="admin-error" class="admin-error" role="alert" hidden></p><p id="admin-status" class="admin-status" role="status" hidden></p>
+  <div id="admin-workspace" class="admin-workspace" data-agent-open="true" hidden>
+    <div class="admin-management">
+    <nav class="admin-tabs" role="tablist" aria-label="管理项目">
+      <button id="admin-tab-profiles" type="button" role="tab" data-panel="profiles" aria-controls="admin-profiles" aria-selected="true">角色档案</button>
+      <button id="admin-tab-actors" type="button" role="tab" data-panel="actors" aria-controls="admin-actors" aria-selected="false">人物</button>
+      <button id="admin-tab-places" type="button" role="tab" data-panel="places" aria-controls="admin-places" aria-selected="false">地点</button>
+      <button id="admin-tab-map" type="button" role="tab" data-panel="map" aria-controls="admin-map" aria-selected="false">地图编辑</button>
+      <button id="admin-tab-runs" type="button" role="tab" data-panel="runs" aria-controls="admin-runs" aria-selected="false">Agent 运行记录</button>
+      <button id="admin-tab-director" type="button" role="tab" data-panel="director" aria-controls="admin-director" aria-selected="false">管理员裁决</button>
+      <button id="admin-tab-world" type="button" role="tab" data-panel="world" aria-controls="admin-world" aria-selected="false">模型用量</button>
+      <button id="admin-tab-sessions" type="button" role="tab" data-panel="sessions" aria-controls="admin-sessions" aria-selected="false">日志与复盘</button>
+    </nav>
+    <section id="admin-profiles" class="admin-panel" role="tabpanel" aria-labelledby="admin-tab-profiles">
+      <form id="admin-profile-search-form" class="admin-toolbar"><input id="admin-profile-search" type="search" placeholder="查找角色、标题、作者" aria-label="查找角色档案"><select id="admin-profile-status" aria-label="档案审核状态"><option value="">全部档案</option><option value="pending">待审核</option><option value="approved">已审核</option><option value="rejected">已退回</option></select><button class="admin-secondary" type="submit">查找</button></form>
+      <div class="admin-split"><div id="admin-profile-list" class="admin-list" aria-label="角色档案列表"></div><div><p id="admin-profile-empty" class="admin-empty">选择角色档案</p><form id="admin-profile-editor" class="admin-editor" hidden><h2 id="admin-profile-heading"></h2><div id="admin-profile-review-summary" class="admin-review-summary"></div><label class="admin-field">档案标题<input id="admin-profile-title" maxlength="64"></label><label class="admin-field">档案正文<textarea id="admin-profile-text" maxlength="16000" required></textarea></label><img id="admin-profile-photo-preview" class="admin-profile-photo" alt="角色照片" hidden><div class="admin-toolbar"><label class="admin-secondary">更换照片<input id="admin-profile-photo" type="file" accept="image/png,image/jpeg,image/webp" aria-label="更换角色档案照片"></label><button id="admin-profile-photo-remove" class="text-button" type="button">移除照片</button></div><details><summary>关联地点</summary><div id="admin-profile-places" class="admin-place-ids"></div></details><div class="admin-actions"><button id="admin-profile-delete" class="danger-button" type="button">删除档案</button><button class="primary-button" type="submit">保存档案</button></div><label class="admin-field">审核意见<textarea id="admin-profile-reason" class="admin-short" maxlength="1000"></textarea></label><div class="admin-actions"><button id="admin-profile-reject" class="admin-secondary" type="button">退回档案</button><button id="admin-profile-approve" class="primary-button" type="button">审核通过并定档</button></div></form></div></div>
+    </section>
+    <section id="admin-actors" class="admin-panel" role="tabpanel" aria-labelledby="admin-tab-actors" hidden>
+      <form id="admin-actor-search-form" class="admin-toolbar"><input id="admin-actor-search" type="search" placeholder="查找人物、地点" aria-label="查找人物"><select id="admin-actor-kind" aria-label="人物类型"><option value="">全部人物</option><option value="npc">NPC</option><option value="player">玩家</option></select><select id="admin-actor-active" aria-label="人物启用状态"><option value="">全部状态</option><option value="true">启用</option><option value="false">停用</option></select><button class="admin-secondary" type="submit">查找</button></form>
+      <div class="admin-split"><div id="admin-actor-list" class="admin-list" aria-label="人物列表" aria-live="polite"></div><div id="admin-actor-detail" class="admin-editor admin-actor-detail"><p class="admin-empty">选择人物</p></div></div>
+    </section>
+    <section id="admin-places" class="admin-panel" role="tabpanel" aria-labelledby="admin-tab-places" hidden>
+      <form id="place-search-form" class="admin-toolbar"><input id="place-search" type="search" placeholder="查找地点" aria-label="查找地点"><button class="admin-secondary" type="submit">查找</button></form><div class="admin-split"><div id="place-list" class="admin-list admin-place-list" aria-label="地点列表"></div><div><p id="place-empty" class="admin-empty">选择地点</p><form id="place-editor" class="admin-editor" hidden><h2 id="place-heading"></h2><label class="admin-field">地点名称<input id="place-name" maxlength="128" required></label><div class="admin-row"><label class="admin-field">所属区域<input id="place-region" maxlength="128"></label><label class="admin-field">所属分区<input id="place-section" maxlength="128"></label></div><label class="admin-field">地点正文<textarea id="place-description" maxlength="40000"></textarea></label><details><summary>其他文本</summary><div id="place-extra"></div></details><div class="admin-actions"><button id="place-delete" class="danger-button" type="button">删除地点</button><button id="place-restore" class="admin-secondary" type="button" hidden>恢复地点</button><button class="primary-button" type="submit">保存地点</button></div></form></div></div>
+    </section>
+    <section id="admin-map" class="admin-panel" role="tabpanel" aria-labelledby="admin-tab-map" hidden><iframe id="admin-map-frame" class="admin-map-frame" title="管理员地图编辑" data-src="/map.html?admin=1&embed=1"></iframe></section>
+    <section id="admin-runs" class="admin-panel" role="tabpanel" aria-labelledby="admin-tab-runs" hidden>
+      <div class="admin-record-tabs" role="group" aria-label="运行记录类型"><button id="record-player" class="admin-secondary" type="button" data-record="player" aria-pressed="true">玩家与 Agent</button><button id="record-agents" class="admin-secondary" type="button" data-record="agents" aria-pressed="false">Agent 之间</button><button id="record-calls" class="admin-secondary" type="button" data-record="calls" aria-pressed="false">调用明细</button></div>
+      <form id="run-search-form" class="admin-toolbar"><input id="run-search" type="search" placeholder="查找人物、对话或回应" aria-label="查找 Agent 记录"><select id="run-role" aria-label="Agent 类型" hidden><option value="">所有 Agent</option><option value="secretary">秘书</option><option value="npc">人物</option><option value="faction">势力</option><option value="director">总导演</option><option value="news">新闻</option><option value="admin">管理员</option></select><select id="run-state" aria-label="运行状态" hidden><option value="">所有状态</option><option value="reserved">等待结算</option><option value="settled">已结算</option><option value="unknown">用量待核</option><option value="estimated">已估算</option><option value="failed">失败</option></select><button class="admin-secondary" type="submit">查找</button></form><div class="admin-split"><div><div id="run-list" class="admin-list" aria-label="Agent 对话列表" aria-live="polite"></div><button id="runs-more" class="admin-secondary" type="button" hidden>加载更多</button></div><div id="run-detail" class="admin-editor admin-record-detail"><p class="admin-empty">选择对话</p></div></div>
+    </section>
+    <section id="admin-director" class="admin-panel" role="tabpanel" aria-labelledby="admin-tab-director" hidden><div id="director-list"></div></section>
+    <section id="admin-world" class="admin-panel" role="tabpanel" aria-labelledby="admin-tab-world" hidden><div id="admin-usage" class="admin-usage" aria-live="polite"></div><form id="admin-budget-form" class="admin-editor admin-model-settings"><h2>模型 API 费用上限</h2><div class="admin-row"><label class="admin-field">每日调用费用（元）<input id="admin-daily-budget" type="number" min="0" step="0.01" required></label><label class="admin-field">单次调用费用（元）<input id="admin-max-call" type="number" min="0.01" step="0.01" required></label></div><div class="admin-actions"><button class="primary-button" type="submit">保存费用上限</button></div></form><section id="admin-image-browser" class="admin-editor admin-model-settings" aria-labelledby="admin-image-browser-title"><h2 id="admin-image-browser-title">生图连接</h2><p data-image-status role="status">未连接</p><a data-image-chat target="_blank" rel="noreferrer">固定生图对话</a><p data-image-error class="admin-error" role="alert" hidden></p><div class="admin-actions"><button data-image-action="pause" class="admin-secondary" type="button">暂停生图</button><button data-image-action="start" class="primary-button" type="button">连接浏览器</button><button data-image-action="confirm-not-sent" data-image-confirm class="admin-secondary" type="button" hidden>确认未发送并重试</button></div></section></section>
+    <section id="admin-sessions" class="admin-panel" role="tabpanel" aria-labelledby="admin-tab-sessions" hidden><div class="admin-session-heading"><h2>日志与复盘</h2><a class="admin-secondary" href="/replay.html">查看复盘</a></div><div id="admin-session-list" class="admin-session-list" aria-live="polite"></div></section>
+    </div>
+    <aside id="admin-agent" class="admin-agent-sidebar" aria-labelledby="admin-agent-title">
+      <div class="admin-agent-heading"><h2 id="admin-agent-title">管理员 Agent</h2><button id="admin-agent-close" class="admin-agent-close" type="button" aria-label="收起管理员 Agent">×</button></div>
+      <div id="admin-agent-messages" class="admin-chat-log" role="log" aria-live="polite"></div>
+      <p id="admin-command-error" class="admin-error" role="alert" hidden></p><p id="admin-command-status" class="admin-status" role="status" hidden></p>
+      <form id="admin-command-form" class="admin-chat-form"><textarea id="admin-command-text" required maxlength="12000" aria-label="管理员指令"></textarea><div class="admin-actions"><button id="admin-command-send" class="primary-button" type="submit">发送</button></div></form>
+      <details class="admin-agent-history"><summary>任务记录</summary><div id="admin-agent-tasks" class="admin-agent-tasks"></div></details>
+    </aside>
+    <button id="admin-agent-toggle" class="primary-button admin-agent-toggle" type="button" aria-controls="admin-agent" aria-expanded="true">管理员 Agent</button>
+  </div>
+</main></div>
+<dialog id="admin-confirm-dialog" class="admin-dialog" aria-labelledby="admin-confirm-title"><h2 id="admin-confirm-title">确认删除</h2><p id="admin-confirm-text"></p><label id="admin-erase-field" class="admin-checkbox" hidden><input id="admin-erase-map" type="checkbox">同时擦除底图图形和印字</label><div class="admin-actions"><button id="admin-confirm-cancel" class="admin-secondary" type="button">取消</button><button id="admin-confirm-submit" class="danger-button" type="button">确认删除</button></div></dialog>
+<dialog id="admin-end-dialog" class="admin-dialog" aria-labelledby="admin-end-title"><h2 id="admin-end-title">结束本轮游戏</h2><p>保存本轮日志与复盘后，游戏和人物恢复到本轮开始前的状态。</p><div class="admin-actions"><button id="admin-end-cancel" class="admin-secondary" type="button">取消</button><button id="admin-end-submit" class="danger-button" type="button">结束并保存</button></div></dialog>
+<dialog id="account-dialog" class="account-dialog" aria-labelledby="account-title">
+  <div class="account-dialog-top">
+    <h2 id="account-title">注册账号</h2>
+    <button id="account-close" class="icon-button" aria-label="关闭账号窗口">×</button>
+  </div>
+  <form id="account-form">
+    <label class="account-field" for="account-username">用户名
+      <input id="account-username" name="username" autocomplete="username" minlength="2" maxlength="24" required autocapitalize="none" spellcheck="false" aria-describedby="username-hint">
+    </label>
+    <p id="username-hint" class="account-hint">2–24 个字，支持中文、字母、数字、下划线和短横线</p>
+    <label class="account-field" for="account-password">密码
+      <input id="account-password" name="password" type="password" autocomplete="new-password" minlength="10" maxlength="128" required aria-describedby="password-hint">
+    </label>
+    <p id="password-hint" class="account-hint">10–128 个字符</p>
+    <div id="account-registration">
+      <label class="account-field" for="account-confirm">确认密码
+        <input id="account-confirm" name="confirm" type="password" autocomplete="new-password" minlength="10" maxlength="128">
+      </label>
+      <div class="account-photo-field">
+        <span id="register-avatar" class="account-avatar account-avatar-large" aria-hidden="true"></span>
+        <div>
+          <span class="account-photo-title">头像 <span class="account-hint">（可选）</span></span>
+          <label class="account-upload text-button">选择图片<input id="register-photo" type="file" accept="image/png,image/jpeg,image/webp" aria-label="选择注册头像"></label>
+          <button id="register-photo-remove" class="text-button" type="button" hidden>移除</button>
+        </div>
+      </div>
+    </div>
+    <p id="account-error" class="account-message" role="alert" hidden></p>
+    <button id="account-submit" type="submit" class="primary-button account-submit">注册并登录</button>
+    <div class="account-switch"><span id="account-switch-label">已有账号？</span><button id="account-switch" type="button" class="text-button">登录</button></div>
+  </form>
+  <section id="account-profile" hidden>
+    <div class="account-photo-field">
+      <span id="profile-avatar" class="account-avatar account-avatar-large" aria-hidden="true"></span>
+      <div class="account-profile-name"><strong id="profile-name"></strong>
+        <div><label class="account-upload text-button">更换头像<input id="profile-photo" type="file" accept="image/png,image/jpeg,image/webp" aria-label="更换头像"></label><button id="profile-photo-remove" type="button" class="text-button" hidden>移除头像</button></div>
+      </div>
+    </div>
+    <p id="profile-error" class="account-message" role="alert" hidden></p>
+    <button id="profile-save" class="primary-button account-submit" hidden>保存头像</button>
+    <button id="account-logout" class="secondary-button account-submit">退出登录</button>
+  </section>
+  <button id="account-browse" class="text-button account-browse">返回</button>
+</dialog>
+<noscript>管理员总控台需要启用 JavaScript。</noscript>
+</body></html>

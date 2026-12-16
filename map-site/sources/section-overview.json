@@ -1,0 +1,946 @@
+{
+  "schemaVersion": 1,
+  "source": "https://app.notion.com/p/3f6afa1249398063b8d7c124bd8fd464",
+  "sourceLastEditedAt": "2026-10-19T15:01:21.783Z",
+  "sourceSha256": "5965251bb8fdbdaebd1de418a6302780541bd1bd80b3215ff137cfd3c583fce7",
+  "importedAt": "2026-10-19T15:19:27.863113+00:00",
+  "counts": {
+    "entries": 115,
+    "kinds": {
+      "region": 4,
+      "area": 15,
+      "building": 84,
+      "district": 12
+    },
+    "imageBlocks": 131,
+    "uniqueImageReferences": 131,
+    "photos": 115,
+    "originalMaps": 15,
+    "additionalReferenceImages": 1,
+    "verifiedLocalCopies": 114,
+    "downloaded": 17,
+    "missing": 0,
+    "detailsBlocks": 2
+  },
+  "classificationNote": "kind is a display classification; area/building categories are not claims that each entry is a single structure. parentId follows actual Notion heading depth; source numbering and spelling are retained.",
+  "regions": [
+    {
+      "id": "tk-001",
+      "name": "内城（天地仁义长安万年区）",
+      "entryCount": 34
+    },
+    {
+      "id": "tk-035",
+      "name": "中城",
+      "entryCount": 68
+    },
+    {
+      "id": "tk-103",
+      "name": "外城",
+      "entryCount": 8
+    },
+    {
+      "id": "tk-111",
+      "name": "域外",
+      "entryCount": 5
+    }
+  ],
+  "sections": [
+    {
+      "name": "内城（天地仁义长安万年区）",
+      "entries": [
+        {
+          "id": "tk-001",
+          "ordinal": 1,
+          "name": "内城（天地仁义长安万年区）",
+          "kind": "region",
+          "photos": 2
+        },
+        {
+          "id": "tk-002",
+          "ordinal": 2,
+          "name": "中央行政区",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-003",
+          "ordinal": 3,
+          "name": "咨政会",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-004",
+          "ordinal": 4,
+          "name": "行政院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-005",
+          "ordinal": 5,
+          "name": "司法院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-006",
+          "ordinal": 6,
+          "name": "教育考试院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-007",
+          "ordinal": 7,
+          "name": "中央银行",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-008",
+          "ordinal": 8,
+          "name": "珍宝馆",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-009",
+          "ordinal": 9,
+          "name": "总司令部",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-010",
+          "ordinal": 10,
+          "name": "中央档案馆",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-011",
+          "ordinal": 11,
+          "name": "神都大学",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-012",
+          "ordinal": 12,
+          "name": "华育宾馆",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-013",
+          "ordinal": 13,
+          "name": "淄川中学",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-014",
+          "ordinal": 14,
+          "name": "徵羽出版社",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-015",
+          "ordinal": 15,
+          "name": "卫东寺",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-016",
+          "ordinal": 16,
+          "name": "神都大学医学研究院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-017",
+          "ordinal": 17,
+          "name": "中央警署",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-018",
+          "ordinal": 18,
+          "name": "华亭寺",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-019",
+          "ordinal": 19,
+          "name": "满庭芳酒店",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-020",
+          "ordinal": 20,
+          "name": "丰台名酒销售处",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-021",
+          "ordinal": 21,
+          "name": "内天门大街",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-022",
+          "ordinal": 22,
+          "name": "文艺联合会办公处",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-023",
+          "ordinal": 23,
+          "name": "金仪所",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-024",
+          "ordinal": 24,
+          "name": "鑫投资控股公司总部",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-025",
+          "ordinal": 25,
+          "name": "内城官署（天地仁义长安万年区政府）",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-026",
+          "ordinal": 26,
+          "name": "天汉小学",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-027",
+          "ordinal": 27,
+          "name": "中央公园",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-028",
+          "ordinal": 28,
+          "name": "临川楼",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-029",
+          "ordinal": 29,
+          "name": "红楼语岸",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-030",
+          "ordinal": 30,
+          "name": "魔法少女教会",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-031",
+          "ordinal": 31,
+          "name": "文亚书院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-032",
+          "ordinal": 32,
+          "name": "鑫格医院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-033",
+          "ordinal": 33,
+          "name": "集中安置区",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-034",
+          "ordinal": 34,
+          "name": "天地仁义四门",
+          "kind": "area",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "中城",
+      "entries": [
+        {
+          "id": "tk-035",
+          "ordinal": 35,
+          "name": "中城",
+          "kind": "region",
+          "photos": 2
+        },
+        {
+          "id": "tk-036",
+          "ordinal": 36,
+          "name": "朱雀区",
+          "kind": "district",
+          "photos": 2
+        },
+        {
+          "id": "tk-048",
+          "ordinal": 48,
+          "name": "春云区",
+          "kind": "district",
+          "photos": 2
+        },
+        {
+          "id": "tk-051",
+          "ordinal": 51,
+          "name": "白泽区",
+          "kind": "district",
+          "photos": 2
+        },
+        {
+          "id": "tk-055",
+          "ordinal": 55,
+          "name": "紫薇区",
+          "kind": "district",
+          "photos": 2
+        },
+        {
+          "id": "tk-063",
+          "ordinal": 63,
+          "name": "扶桑区",
+          "kind": "district",
+          "photos": 2
+        },
+        {
+          "id": "tk-069",
+          "ordinal": 69,
+          "name": "言和区",
+          "kind": "district",
+          "photos": 2
+        },
+        {
+          "id": "tk-072",
+          "ordinal": 72,
+          "name": "天依区",
+          "kind": "district",
+          "photos": 2
+        },
+        {
+          "id": "tk-076",
+          "ordinal": 76,
+          "name": "乐正区",
+          "kind": "district",
+          "photos": 2
+        },
+        {
+          "id": "tk-079",
+          "ordinal": 79,
+          "name": "徵羽区",
+          "kind": "district",
+          "photos": 2
+        },
+        {
+          "id": "tk-083",
+          "ordinal": 83,
+          "name": "千岁区",
+          "kind": "district",
+          "photos": 2
+        },
+        {
+          "id": "tk-096",
+          "ordinal": 96,
+          "name": "凤鸾区",
+          "kind": "district",
+          "photos": 2
+        },
+        {
+          "id": "tk-100",
+          "ordinal": 100,
+          "name": "瑞鹤区",
+          "kind": "district",
+          "photos": 2
+        }
+      ]
+    },
+    {
+      "name": "朱雀区",
+      "entries": [
+        {
+          "id": "tk-037",
+          "ordinal": 37,
+          "name": "外天门商圈&外天门大街",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-038",
+          "ordinal": 38,
+          "name": "朱雀区官署",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-039",
+          "ordinal": 39,
+          "name": "天康博物馆",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-040",
+          "ordinal": 40,
+          "name": "萱菲赛马场",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-041",
+          "ordinal": 41,
+          "name": "印钞局",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-042",
+          "ordinal": 42,
+          "name": "徵羽大剧院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-043",
+          "ordinal": 43,
+          "name": "陈记卤煮小肠",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-044",
+          "ordinal": 44,
+          "name": "玻璃生产厂",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-045",
+          "ordinal": 45,
+          "name": "南河发电站",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-046",
+          "ordinal": 46,
+          "name": "丰通邮政",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-047",
+          "ordinal": 47,
+          "name": "秋月私人灭火公司",
+          "kind": "building",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "春云区",
+      "entries": [
+        {
+          "id": "tk-049",
+          "ordinal": 49,
+          "name": "落梅军工",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-050",
+          "ordinal": 50,
+          "name": "樱文公园",
+          "kind": "area",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "白泽区",
+      "entries": [
+        {
+          "id": "tk-052",
+          "ordinal": 52,
+          "name": "神都大学奶龙研究院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-053",
+          "ordinal": 53,
+          "name": "天康驿站",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-054",
+          "ordinal": 54,
+          "name": "百合女校",
+          "kind": "building",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "紫薇区",
+      "entries": [
+        {
+          "id": "tk-056",
+          "ordinal": 56,
+          "name": "东楼商圈",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-057",
+          "ordinal": 57,
+          "name": "赚赚旧货市场",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-058",
+          "ordinal": 58,
+          "name": "花鸟鱼虫市场",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-059",
+          "ordinal": 59,
+          "name": "武德武馆",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-060",
+          "ordinal": 60,
+          "name": "Infosphere律师与侦探事务所",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-061",
+          "ordinal": 61,
+          "name": "老张事务所",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-062",
+          "ordinal": 62,
+          "name": "神都大学生态环境研究院",
+          "kind": "building",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "扶桑区",
+      "entries": [
+        {
+          "id": "tk-064",
+          "ordinal": 64,
+          "name": "红梅街",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-065",
+          "ordinal": 65,
+          "name": "扶桑劳务市场",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-066",
+          "ordinal": 66,
+          "name": "神都大学美术学院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-067",
+          "ordinal": 67,
+          "name": "杨梅美术馆",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-068",
+          "ordinal": 68,
+          "name": "老中医医馆",
+          "kind": "building",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "言和区",
+      "entries": [
+        {
+          "id": "tk-070",
+          "ordinal": 70,
+          "name": "后海中心",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-071",
+          "ordinal": 71,
+          "name": "言和区官署",
+          "kind": "building",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "天依区",
+      "entries": [
+        {
+          "id": "tk-073",
+          "ordinal": 73,
+          "name": "磊土木承包公司总部",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-074",
+          "ordinal": 74,
+          "name": "神都大学政治与经济学院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-075",
+          "ordinal": 75,
+          "name": "天依高尔夫球场",
+          "kind": "area",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "乐正区",
+      "entries": [
+        {
+          "id": "tk-077",
+          "ordinal": 77,
+          "name": "峨嵋食品公司",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-078",
+          "ordinal": 78,
+          "name": "鹿港炼钢厂",
+          "kind": "building",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "徵羽区",
+      "entries": [
+        {
+          "id": "tk-080",
+          "ordinal": 80,
+          "name": "珠江孤儿院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-081",
+          "ordinal": 81,
+          "name": "神都大学商业教育学院",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-082",
+          "ordinal": 82,
+          "name": "窜汽车制造厂",
+          "kind": "building",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "千岁区",
+      "entries": [
+        {
+          "id": "tk-084",
+          "ordinal": 84,
+          "name": "西楼商圈",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-085",
+          "ordinal": 85,
+          "name": "义门外大街",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-086",
+          "ordinal": 86,
+          "name": "义仪式酒馆",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-087",
+          "ordinal": 87,
+          "name": "武仪式餐厅",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-088",
+          "ordinal": 88,
+          "name": "AveGojica演艺公司",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-089",
+          "ordinal": 89,
+          "name": "爱慕老书店",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-090",
+          "ordinal": 90,
+          "name": "窜汽车销售中心",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-091",
+          "ordinal": 91,
+          "name": "基米猫咖",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-092",
+          "ordinal": 92,
+          "name": "投资金融中心",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-093",
+          "ordinal": 93,
+          "name": "瓦尔帕莱索电影制片厂",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-094",
+          "ordinal": 94,
+          "name": "超级战舰瓦尔帕莱索遗址",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-095",
+          "ordinal": 95,
+          "name": "鑫乐银行总部",
+          "kind": "building",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "凤鸾区",
+      "entries": [
+        {
+          "id": "tk-097",
+          "ordinal": 97,
+          "name": "七海纺织公司",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-098",
+          "ordinal": 98,
+          "name": "废弃码头",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-099",
+          "ordinal": 99,
+          "name": "玉春楼",
+          "kind": "building",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "瑞鹤区",
+      "entries": [
+        {
+          "id": "tk-101",
+          "ordinal": 101,
+          "name": "瑞鹤北岸",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-102",
+          "ordinal": 102,
+          "name": "淼自来水公司",
+          "kind": "building",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "外城",
+      "entries": [
+        {
+          "id": "tk-103",
+          "ordinal": 103,
+          "name": "外城",
+          "kind": "region",
+          "photos": 1
+        },
+        {
+          "id": "tk-104",
+          "ordinal": 104,
+          "name": "怪鸽游泳协会",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-105",
+          "ordinal": 105,
+          "name": "墙外调查兵团驻地",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-106",
+          "ordinal": 106,
+          "name": "乾哥养鸡场",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-107",
+          "ordinal": 107,
+          "name": "火云会总部",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-108",
+          "ordinal": 108,
+          "name": "牛来农场",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-109",
+          "ordinal": 109,
+          "name": "永乐神殿",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-110",
+          "ordinal": 110,
+          "name": "永乐小学/中学",
+          "kind": "building",
+          "photos": 1
+        }
+      ]
+    },
+    {
+      "name": "域外",
+      "entries": [
+        {
+          "id": "tk-111",
+          "ordinal": 111,
+          "name": "域外",
+          "kind": "region",
+          "photos": 1
+        },
+        {
+          "id": "tk-112",
+          "ordinal": 112,
+          "name": "奶龙活动区",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-113",
+          "ordinal": 113,
+          "name": "红骷髅遗址",
+          "kind": "building",
+          "photos": 1
+        },
+        {
+          "id": "tk-114",
+          "ordinal": 114,
+          "name": "奶蛙活动区",
+          "kind": "area",
+          "photos": 1
+        },
+        {
+          "id": "tk-115",
+          "ordinal": 115,
+          "name": "白色图书馆",
+          "kind": "building",
+          "photos": 2
+        }
+      ]
+    }
+  ],
+  "missingMaps": [],
+  "sourceStructureNotes": [
+    {
+      "id": "tk-062",
+      "note": "Notion uses a fourth-level heading for 2.4.2, so the source parent is tk-056; this is not silently repaired."
+    },
+    {
+      "id": "tk-001",
+      "note": "Source text says ten administrative districts, while the current middle-city page enumerates twelve. Original text retained."
+    }
+  ]
+}

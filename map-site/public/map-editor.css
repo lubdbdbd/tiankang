@@ -1,0 +1,37 @@
+@charset "UTF-8";
+.map-editor-active .map-content { grid-template-rows: auto auto minmax(0, 1fr); }
+.map-embedded.map-editor-active .map-content { grid-template-rows:auto minmax(0,1fr); }
+.map-editor-toolbar { padding: 8px 12px; border-bottom: 1px solid #c7d2bf; background: #f7f8f2; color: #294b3d; min-width: 0; z-index: 19; }
+.map-editor-tools, .map-editor-options { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.map-editor-options { margin-top: 7px; gap: 6px 10px; }
+.map-editor-toolbar button, .map-editor-toolbar select, .map-editor-toolbar input, .map-editor-inspector button, .map-editor-inspector input, .map-editor-inspector textarea, .map-editor-dialog button, .map-editor-dialog select { border: 1px solid #b5c4aa; background: #fffefa; color: #30584d; border-radius: 3px; padding: 6px 9px; font: 13px/1.5 "Segoe UI", "Microsoft YaHei", sans-serif; min-height: 33px; min-width: 0; }
+.map-editor-toolbar button[aria-pressed="true"] { color: #fffefa; background: #30584d; border-color: #30584d; }
+.map-editor-toolbar button:disabled { opacity: .45; cursor: default; }
+.map-editor-toolbar label { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; line-height: 1.5; }
+.map-editor-toolbar input[type="color"] { width: 36px; padding: 3px; }
+.map-editor-toolbar input[type="number"] { width: 62px; }
+.map-editor-toolbar input[type="text"] { width: 150px; }
+.map-editor-toolbar select { max-width: 190px; }
+.map-editor-divider { width: 1px; align-self: stretch; margin: 3px 3px; background: #cfdbc7; }
+.map-editor-toolbar .map-editor-save { margin-left: auto; color: #fffefa; background: #30584d; border-color: #30584d; min-width: 64px; }
+.map-editor-status { font-size: 12px; line-height: 1.6; color: #59714f; min-width: 70px; overflow-wrap: anywhere; }
+.map-editor-status.is-error { color: #923e28; }
+.map-editor-canvas { pointer-events: none; position: absolute; inset: 0; z-index: 8; }
+.map-editor-inspector { position: absolute; z-index: 18; bottom: 38px; left: 14px; width: min(286px, calc(100% - 78px)); max-height: calc(100% - 90px); overflow: auto; background: #fbfcf5; padding: 13px; border: 1px solid #a9b99d; border-radius: 4px; box-shadow: 0 3px 12px #233c2e15; }
+.map-editor-inspector h2 { font-size: 16px; line-height: 1.6; font-weight: 600; margin-bottom: 9px; overflow-wrap: anywhere; }
+.map-editor-inspector label { display: flex; flex-direction: column; gap: 4px; margin-bottom: 8px; font-size: 12px; color: #576e4e; }
+.map-editor-inspector textarea { min-height: 65px; resize: vertical; width: 100%; }
+.map-editor-inspector-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+.map-editor-inspector-actions { display: flex; flex-wrap: wrap; gap: 7px; justify-content: flex-end; margin-top: 10px; }
+.map-editor-inspector .map-editor-danger, .map-editor-dialog .map-editor-danger { color: #923e28; border-color: #c3a291; margin-right: auto; }
+.map-editor-inspector input { width: 100%; }
+.map-editor-dialog { width: min(440px, calc(100% - 28px)); border: 1px solid #a9b99d; border-radius: 5px; background: #fbfcf5; color: #294b3d; padding: 20px; }
+.map-editor-dialog::backdrop { background: #152c2799; }
+.map-editor-dialog h2 { font-size: 20px; font-weight: 600; line-height: 1.6; margin-bottom: 11px; }
+.map-editor-dialog p { font-size: 15px; line-height: 1.85; }
+.map-editor-dialog select { width: 100%; }
+.map-editor-dialog label { display: flex; align-items: flex-start; gap: 7px; margin-top: 13px; font-size: 14px; line-height: 1.7; }
+.map-editor-dialog label input { margin-top: 5px; accent-color: #30584d; }
+.map-editor-active .viewport[data-edit-tool="stroke"], .map-editor-active .viewport[data-edit-tool="mask"], .map-editor-active .viewport[data-edit-tool="rect"], .map-editor-active .viewport[data-edit-tool="ellipse"], .map-editor-active .viewport[data-edit-tool="text"], .map-editor-active .viewport[data-edit-tool="image"] { cursor: crosshair; }
+.map-editor-active .viewport[data-edit-tool="place"], .map-editor-active .viewport[data-edit-tool="select"] { cursor: move; }
+@media (max-width: 760px) { .map-editor-toolbar { padding: 6px 8px; } .map-editor-tools { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 3px; } .map-editor-tools button { flex-shrink: 0; white-space: nowrap; } .map-editor-options { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; } .map-editor-options > * { flex-shrink: 0; } .map-editor-toolbar .map-editor-save { margin-left: 4px; } .map-editor-status { max-width: 180px; } .map-editor-inspector { left: 10px; bottom: 35px; padding: 11px; } }

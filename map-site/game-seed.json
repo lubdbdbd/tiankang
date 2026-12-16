@@ -1,0 +1,2454 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "title": "🗺️ 地图介绍",
+      "url": "https://app.notion.com/p/3f6afa1249398063b8d7c124bd8fd464?pvs=204",
+      "editedAt": "2026-10-19T15:01:21.783Z",
+      "status": "setting"
+    },
+    {
+      "id": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "title": "💭 灵感",
+      "url": "https://app.notion.com/p/3f3afa1249398001b759f5fa27d3ea48?pvs=204",
+      "editedAt": "2026-10-13T07:23:06.256Z",
+      "status": "inspiration"
+    },
+    {
+      "id": "3e9afa12-4939-819c-a638-cdde602faac8",
+      "title": "一轮事件",
+      "url": "https://app.notion.com/p/3e9afa124939819ca638cdde602faac8?pvs=204",
+      "editedAt": "2026-09-28T07:32:50.442Z",
+      "status": "style_only"
+    },
+    {
+      "id": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+      "title": "二轮事件",
+      "url": "https://app.notion.com/p/3e9afa12493981519d73e64fce6d9e92?pvs=204",
+      "editedAt": "2026-09-28T07:33:06.771Z",
+      "status": "style_only"
+    }
+  ],
+  "facts": [
+    {
+      "id": "fact-city-unified-law",
+      "text": "天康城的法律在三层围墙内全城通行，地方秩序和执法能力存在差异。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "visibility": "public"
+    },
+    {
+      "id": "fact-org-council-1",
+      "text": "全城立法机构；三重城墙内适用同一套法律。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "visibility": "public",
+      "quote": "咨政会由49个民选代表组成：内城24+中城18+外城7。"
+    },
+    {
+      "id": "fact-org-council-2",
+      "text": "现有保守党25席、工党17席、魔法少女教团5席、神都联合会2席。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "visibility": "public",
+      "quote": "咨政会由49个民选代表组成：内城24+中城18+外城7。"
+    },
+    {
+      "id": "fact-org-council-3",
+      "text": "议长由多数党党魁自动担任；市长另由全体一人一票产生。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "visibility": "public",
+      "quote": "咨政会由49个民选代表组成：内城24+中城18+外城7。"
+    },
+    {
+      "id": "fact-faction-conservative-1",
+      "text": "25席，多数党，主要由内城议员组成。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "visibility": "public",
+      "quote": "反对变革，主张维稳"
+    },
+    {
+      "id": "fact-faction-labour-1",
+      "text": "17席，最大在野党。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "visibility": "public",
+      "quote": "主要要求改变选区，取消内/中/外城之间的限制"
+    },
+    {
+      "id": "fact-faction-labour-2",
+      "text": "支持者主要是中城、外城劳动者及实业家。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "visibility": "public",
+      "quote": "主要要求改变选区，取消内/中/外城之间的限制"
+    },
+    {
+      "id": "fact-faction-labour-3",
+      "text": "与保守党尖锐对立。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "visibility": "public",
+      "quote": "主要要求改变选区，取消内/中/外城之间的限制"
+    },
+    {
+      "id": "fact-faction-shendu-1",
+      "text": "2席；以讲座、集会、论文和游说影响社会。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "visibility": "public",
+      "quote": "主要由教授，学者，高文化水平的自由意见人士构成。"
+    },
+    {
+      "id": "fact-org-executive-1",
+      "text": "负责政府支出、税收、投资、文化等日常行政事务。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.2行政院",
+      "visibility": "public",
+      "quote": "行政院归属市长管辖，是天康城的最高政府。"
+    },
+    {
+      "id": "fact-org-executive-2",
+      "text": "预算分配影响教育、警务等实际执行能力。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.2行政院",
+      "visibility": "public",
+      "quote": "行政院归属市长管辖，是天康城的最高政府。"
+    },
+    {
+      "id": "fact-org-executive-3",
+      "text": "设定描写为长期缺乏监管且普遍腐败。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.2行政院",
+      "visibility": "public",
+      "quote": "行政院归属市长管辖，是天康城的最高政府。"
+    },
+    {
+      "id": "fact-org-judiciary-1",
+      "text": "最高法官管辖，管理各区高级法院及其下级法院。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.3司法院",
+      "visibility": "public",
+      "quote": "哪怕是死刑也只用报到各区的高级法院，不用司法院审批。"
+    },
+    {
+      "id": "fact-org-judiciary-2",
+      "text": "自身少承办审判，预算少；最高法官与秘书在法园办公。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.3司法院",
+      "visibility": "public",
+      "quote": "哪怕是死刑也只用报到各区的高级法院，不用司法院审批。"
+    },
+    {
+      "id": "fact-org-education-1",
+      "text": "主管教育和人才选拔，长期由神都大学校长兼任院长。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.4教育考试院",
+      "visibility": "public",
+      "quote": "只举办大学升学考试……和一些职业技能考试"
+    },
+    {
+      "id": "fact-org-education-2",
+      "text": "资源重点投向内城精英教育。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.4教育考试院",
+      "visibility": "public",
+      "quote": "只举办大学升学考试……和一些职业技能考试"
+    },
+    {
+      "id": "fact-org-education-3",
+      "text": "考试在神都大学举行。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.4教育考试院",
+      "visibility": "public",
+      "quote": "只举办大学升学考试……和一些职业技能考试"
+    },
+    {
+      "id": "fact-org-central-bank-1",
+      "text": "行政院下属；行长负责宏观调节、投资发放、企业贷款。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.5中央银行",
+      "visibility": "public",
+      "quote": "中央银行并不处理普通居民的存储与借贷事务。"
+    },
+    {
+      "id": "fact-org-treasury-museum-1",
+      "text": "由神都大学出资修建；保存古书、文物及古代物件。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.6珍宝馆",
+      "visibility": "public",
+      "quote": "珍宝馆馆长长期由神都大学校长兼任"
+    },
+    {
+      "id": "fact-org-treasury-museum-2",
+      "text": "王诗雪头颅、让·巴尔号炮座、咒怨大树根茎、洋辣子病毒原株、闫秋君眼球、干戈尔湖畔魔法书列于藏物介绍。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.6珍宝馆",
+      "visibility": "public",
+      "quote": "珍宝馆馆长长期由神都大学校长兼任"
+    },
+    {
+      "id": "fact-org-treasury-museum-qualified-1",
+      "text": "地下18层及失传魔法功效",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.6珍宝馆",
+      "visibility": "rumor",
+      "quote": "相传除了地上建筑，其地下有18层"
+    },
+    {
+      "id": "fact-org-command-1",
+      "text": "历史上用于对抗奶龙并开拓生存空间。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.7总司令部",
+      "visibility": "public",
+      "quote": "总司令部长期得不到经费，长期缺员"
+    },
+    {
+      "id": "fact-org-command-2",
+      "text": "当前失势，包含遭排挤者和少数主战激进派。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.7总司令部",
+      "visibility": "public",
+      "quote": "总司令部长期得不到经费，长期缺员"
+    },
+    {
+      "id": "fact-faction-white-sheep-1",
+      "text": "主张战胜奶龙、争取人类自由。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.7总司令部；1.6卫东寺",
+      "visibility": "public",
+      "quote": "所有想要战胜奶龙的人组成的派别被称为“白羊派”。"
+    },
+    {
+      "id": "fact-faction-white-sheep-2",
+      "text": "白羊会人士多在卫东寺活动，并以其为精神圣地。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.7总司令部；1.6卫东寺",
+      "visibility": "public",
+      "quote": "所有想要战胜奶龙的人组成的派别被称为“白羊派”。"
+    },
+    {
+      "id": "fact-org-archives-1",
+      "text": "保存政府工作资料。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.8中央档案馆",
+      "visibility": "public",
+      "quote": "包括户口（尽管年久失修），案件卷宗，税收，政府支出合同文件"
+    },
+    {
+      "id": "fact-org-university-1",
+      "text": "最高教育、文化、科研机构，旗下学院包含中学至大学教育。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.2神都大学",
+      "visibility": "public",
+      "quote": "他是由神都大学内部复杂的学术机构和科研机构相互推举、竞争、博弈得出的。"
+    },
+    {
+      "id": "fact-org-university-2",
+      "text": "校长兼任教育考试院院长、神都联合会党魁、议员、珍宝馆馆长并掌管最高科研机构。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.2神都大学",
+      "visibility": "public",
+      "quote": "他是由神都大学内部复杂的学术机构和科研机构相互推举、竞争、博弈得出的。"
+    },
+    {
+      "id": "fact-org-university-3",
+      "text": "学校有学术报纸与出版社，藏书阁可见校外群众及学者查资料。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.2神都大学",
+      "visibility": "public",
+      "quote": "他是由神都大学内部复杂的学术机构和科研机构相互推举、竞争、博弈得出的。"
+    },
+    {
+      "id": "fact-org-publisher-1",
+      "text": "业务含图书、报纸、杂志，报道批判性新闻。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.5徵羽出版社",
+      "visibility": "public",
+      "quote": "天康城最大的独立出版平台。"
+    },
+    {
+      "id": "fact-org-publisher-2",
+      "text": "畅销《徵羽百科全书》，其中奶龙介绍广为谈论。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.5徵羽出版社",
+      "visibility": "public",
+      "quote": "天康城最大的独立出版平台。"
+    },
+    {
+      "id": "fact-org-medical-1",
+      "text": "前身研究奶龙同化；现为权威医院和医学科研机构，设实验室、隔离室。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.7神都大学医学研究院",
+      "visibility": "director",
+      "quote": "尽管徵羽报纸多次报道过这里正在进行惨无人道的人体实验"
+    },
+    {
+      "id": "fact-org-medical-qualified-1",
+      "text": "人体实验的公开报道及未彻查状态",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.7神都大学医学研究院",
+      "visibility": "public",
+      "quote": "一直没有人可以彻查这里。"
+    },
+    {
+      "id": "fact-org-medical-qualified-2",
+      "text": "奶龙研究院参与配合人体实验",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3.1神都大学奶龙研究院",
+      "visibility": "director",
+      "quote": "慢慢用来配合医学研究院的人体实验"
+    },
+    {
+      "id": "fact-org-police-1",
+      "text": "辖各区警署；警力内城最多、中城其次、外城几乎没有，受行政院拨款影响。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.8中央警署",
+      "visibility": "public",
+      "quote": "中央警署包含了报警，救火，急救的功能。"
+    },
+    {
+      "id": "fact-org-police-2",
+      "text": "外城秩序主要由火云会、村民自治武装维持。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.8中央警署",
+      "visibility": "public",
+      "quote": "中央警署包含了报警，救火，急救的功能。"
+    },
+    {
+      "id": "fact-org-arts-1",
+      "text": "艺术行业自发联合组织，可通过作品和报纸影响政治经济。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.13文艺联合会办公处",
+      "visibility": "director",
+      "quote": "文艺联合会的绝大部分人都加入了魔法少女教团。"
+    },
+    {
+      "id": "fact-org-arts-2",
+      "text": "与魔法少女教团存在大量成员重叠及利益输送。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.13文艺联合会办公处",
+      "visibility": "director",
+      "quote": "文艺联合会的绝大部分人都加入了魔法少女教团。"
+    },
+    {
+      "id": "fact-org-exchange-1",
+      "text": "专业资本与散户在开市时聚集获取交易信息。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.14金仪所",
+      "visibility": "public",
+      "quote": "天康城的股票，债券，期货等金融产品的交易所。"
+    },
+    {
+      "id": "fact-company-xin-1",
+      "text": "最大资本公司，控股绝大部分实业，资金可使行政院借贷。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.15鑫投资控股公司总部",
+      "visibility": "director",
+      "quote": "鑫公司的董事长常年兼任保守党的党魁。"
+    },
+    {
+      "id": "fact-company-xin-2",
+      "text": "拥有训练、士气、装备优良的私有武装，人数不如行政院。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.15鑫投资控股公司总部",
+      "visibility": "director",
+      "quote": "鑫公司的董事长常年兼任保守党的党魁。"
+    },
+    {
+      "id": "fact-company-xin-3",
+      "text": "可获取内幕消息、用巨额资金操控市场；高管与权贵构成利益网络。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.15鑫投资控股公司总部",
+      "visibility": "director",
+      "quote": "鑫公司的董事长常年兼任保守党的党魁。"
+    },
+    {
+      "id": "fact-company-xin-4",
+      "text": "明确下属有磊土木承包公司、鑫乐银行、鑫格医院、淼自来水公司；控股萱菲赛马运营企业。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.15鑫投资控股公司总部",
+      "visibility": "director",
+      "quote": "鑫公司的董事长常年兼任保守党的党魁。"
+    },
+    {
+      "id": "fact-faction-magical-girls-1",
+      "text": "议会5席；主张所有人变为魔法少女，与奶龙奶蛙共存。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.19魔法少女教会",
+      "visibility": "director",
+      "quote": "在114年前由著名女性魔法师千早爱祥子创建。"
+    },
+    {
+      "id": "fact-faction-magical-girls-2",
+      "text": "靠文艺联合会、补课机构及学校扩大影响。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.19魔法少女教会",
+      "visibility": "director",
+      "quote": "在114年前由著名女性魔法师千早爱祥子创建。"
+    },
+    {
+      "id": "fact-faction-magical-girls-3",
+      "text": "资助文亚书院，办百合女校。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.19魔法少女教会",
+      "visibility": "director",
+      "quote": "在114年前由著名女性魔法师千早爱祥子创建。"
+    },
+    {
+      "id": "fact-faction-magical-girls-4",
+      "text": "与官方争夺教育地位，并利用教育诉求吸引家庭。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.19魔法少女教会",
+      "visibility": "director",
+      "quote": "在114年前由著名女性魔法师千早爱祥子创建。"
+    },
+    {
+      "id": "fact-org-wenya-1",
+      "text": "由重要先知李文亚创建，魔法少女教团资助，现重心转向魔法研究。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.20文亚书院",
+      "visibility": "director",
+      "quote": "被带到文亚书院充当实验体"
+    },
+    {
+      "id": "fact-org-wenya-2",
+      "text": "借“青少年矫正”强行取得实验体，部分成年人也被强制送入。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.20文亚书院",
+      "visibility": "director",
+      "quote": "被带到文亚书院充当实验体"
+    },
+    {
+      "id": "fact-org-wenya-3",
+      "text": "失去利用价值后作为“矫正成功”典范送回并宣传。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.20文亚书院",
+      "visibility": "director",
+      "quote": "被带到文亚书院充当实验体"
+    },
+    {
+      "id": "fact-org-wenya-4",
+      "text": "百合女校优秀学生另行隔离训练，企图使其成为魔法少女。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.20文亚书院",
+      "visibility": "director",
+      "quote": "被带到文亚书院充当实验体"
+    },
+    {
+      "id": "fact-company-xinge-hospital-1",
+      "text": "鑫公司创立，为权贵提供迅速、体贴、定制化及隐私医疗服务。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.21鑫格医院",
+      "visibility": "director",
+      "quote": "所有的医生都签了保密协议"
+    },
+    {
+      "id": "fact-company-xinge-hospital-2",
+      "text": "医生可能掌握公众人物私人信息。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.21鑫格医院",
+      "visibility": "director",
+      "quote": "所有的医生都签了保密协议"
+    },
+    {
+      "id": "fact-company-printing-bureau-1",
+      "text": "行政院下属，发行官方钞票；官方钞票流通最广。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.1.1.4印钞局",
+      "visibility": "public",
+      "quote": "鑫公司，火云会都有自己的钞票。"
+    },
+    {
+      "id": "fact-company-printing-bureau-2",
+      "text": "市场同时存在鑫公司与火云会货币。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.1.1.4印钞局",
+      "visibility": "public",
+      "quote": "鑫公司，火云会都有自己的钞票。"
+    },
+    {
+      "id": "fact-company-power-1",
+      "text": "关键能源节点；煤炭相关污水直排河流引发下游不满，因重要地位难管制。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.1.3南河发电站",
+      "visibility": "public",
+      "quote": "天康城唯一的大型发电厂，支撑着全城的电力。"
+    },
+    {
+      "id": "fact-company-qiu-yue-1",
+      "text": "提供收费灭火，补充中城不足的公共服务。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.1.5秋月私人灭火公司",
+      "visibility": "public",
+      "quote": "现场收钱后就地灭火，其以“绝不临场涨价”而口碑远扬。"
+    },
+    {
+      "id": "fact-company-luomei-1",
+      "text": "最大军工企业，枪炮至飞机、坦克、战舰产品线齐全。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.2.1落梅军工",
+      "visibility": "director",
+      "quote": "成为少数完全没有鑫公司控股的独立公司。"
+    },
+    {
+      "id": "fact-company-luomei-2",
+      "text": "春云区政府设在其产业园，几乎只管公司事务。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.2.1落梅军工",
+      "visibility": "director",
+      "quote": "成为少数完全没有鑫公司控股的独立公司。"
+    },
+    {
+      "id": "fact-company-luomei-3",
+      "text": "具有设计、生产、居住、医疗、食堂、商业综合园区。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.2.1落梅军工",
+      "visibility": "director",
+      "quote": "成为少数完全没有鑫公司控股的独立公司。"
+    },
+    {
+      "id": "fact-company-luomei-qualified-1",
+      "text": "秘密武器研究计划产生奶龙和奶蛙",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.2.1落梅军工",
+      "visibility": "director",
+      "quote": "很少有人知道……正是落梅公司的秘密武器研究计划，产生了奶龙和奶蛙。"
+    },
+    {
+      "id": "fact-org-dragon-research-1",
+      "text": "与医学研究院合作。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3.1神都大学奶龙研究院",
+      "visibility": "director",
+      "quote": "这些档案至今也没有整理完"
+    },
+    {
+      "id": "fact-org-dragon-research-2",
+      "text": "早期抓野生奶蛙实验；城外出入受限后逐渐衰落并配合人体实验。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3.1神都大学奶龙研究院",
+      "visibility": "director",
+      "quote": "这些档案至今也没有整理完"
+    },
+    {
+      "id": "fact-org-dragon-research-3",
+      "text": "积累大量尚未整理的奶蛙实验数据。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3.1神都大学奶龙研究院",
+      "visibility": "director",
+      "quote": "这些档案至今也没有整理完"
+    },
+    {
+      "id": "fact-school-lily-1",
+      "text": "魔法少女教团办学，普通课程与宗教祈祷、理论并行。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3.3百合女校",
+      "visibility": "director",
+      "quote": "学的最为优秀的学生，会被送到文亚书院去深造。"
+    },
+    {
+      "id": "fact-school-lily-2",
+      "text": "考试成绩优异，影响周边学区房及商业。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3.3百合女校",
+      "visibility": "director",
+      "quote": "学的最为优秀的学生，会被送到文亚书院去深造。"
+    },
+    {
+      "id": "fact-school-lily-3",
+      "text": "优秀学生在文亚书院隔离接受变身训练，不被当作一般耗材。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3.3百合女校",
+      "visibility": "director",
+      "quote": "学的最为优秀的学生，会被送到文亚书院去深造。"
+    },
+    {
+      "id": "fact-market-zhuanzhuan-1",
+      "text": "售二手物品，也有人卖情报、号称行政院绝密档案等。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.4.1.1赚赚旧货市场",
+      "visibility": "public",
+      "quote": "当然东西是真是假，需要卖家详加分辨了。"
+    },
+    {
+      "id": "fact-market-zhuanzhuan-2",
+      "text": "“什么都可以买到”是相传。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.4.1.1赚赚旧货市场",
+      "visibility": "public",
+      "quote": "当然东西是真是假，需要卖家详加分辨了。"
+    },
+    {
+      "id": "fact-org-infosphere-1",
+      "text": "独立竞争于鑫系权威律所，由不愿服从体制化管理的律师合伙人构成。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.4.1.4 Infosphere律师与侦探事务所",
+      "visibility": "public",
+      "quote": "专注于用一切可用的手段收集全部信息，还原案件全貌"
+    },
+    {
+      "id": "fact-company-laozhang-1",
+      "text": "张伟成立；办证、报税退税、找人、讨债、报仇等，合法与灰黑事务均接。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.4.1.5老张事务所",
+      "visibility": "public",
+      "quote": "老张事务所的理念是“一切帮办”"
+    },
+    {
+      "id": "fact-company-laozhang-2",
+      "text": "依靠长期社会人脉与经验。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.4.1.5老张事务所",
+      "visibility": "public",
+      "quote": "老张事务所的理念是“一切帮办”"
+    },
+    {
+      "id": "fact-company-lei-1",
+      "text": "鑫公司下属，最大土木建设集团，具有投资、生态、建设、设计分公司。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.7.1磊土木承包公司总部",
+      "visibility": "public",
+      "quote": "全城90%的挖机和塔吊都属于磊公司"
+    },
+    {
+      "id": "fact-company-lei-2",
+      "text": "红楼语岸为代表作；后海中心资金链断裂后烂尾。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.7.1磊土木承包公司总部",
+      "visibility": "public",
+      "quote": "全城90%的挖机和塔吊都属于磊公司"
+    },
+    {
+      "id": "fact-company-lei-3",
+      "text": "从外城经水路接收建材。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.7.1磊土木承包公司总部",
+      "visibility": "public",
+      "quote": "全城90%的挖机和塔吊都属于磊公司"
+    },
+    {
+      "id": "fact-company-food-1",
+      "text": "最大加工食品公司，供给内城和中城。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.8.1峨嵋食品公司",
+      "visibility": "public",
+      "quote": "每天大量的农业原料从外城从水路运送进来"
+    },
+    {
+      "id": "fact-company-steel-1",
+      "text": "钢铁供应关键节点。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.8.2鹿港炼钢厂",
+      "visibility": "public",
+      "quote": "几乎所有的钢铁都是这一个钢产区产出的。"
+    },
+    {
+      "id": "fact-org-orphanage-1",
+      "text": "收留孤儿，长大后送往寄宿学校。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.9.1珠江孤儿院",
+      "visibility": "public",
+      "quote": "王梓珏和王梓桐一对兄妹于是在朱江旁创建了朱江孤儿院。"
+    },
+    {
+      "id": "fact-org-orphanage-2",
+      "text": "依赖内城老钱捐助，部分成功校友回馈；曾有孩子考取状元进入神都大学。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.9.1珠江孤儿院",
+      "visibility": "public",
+      "quote": "王梓珏和王梓桐一对兄妹于是在朱江旁创建了朱江孤儿院。"
+    },
+    {
+      "id": "fact-company-cuan-1",
+      "text": "汽车是最近十几年出现的新商品；公司制造并销售多价位汽车，财力雄厚。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.9.2窜汽车制造厂；2.10.1.6窜汽车销售中心",
+      "visibility": "public",
+      "quote": "公司的“小窜车”和“大窜车”两个产品线最为大卖"
+    },
+    {
+      "id": "fact-company-avegojica-1",
+      "text": "通过演唱会、见面会、签售、代言及周边营收。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.10.1.4 AveGojica演艺公司",
+      "visibility": "director",
+      "quote": "一般一次签约都是十年，中间如果想要解约就需要巨额的违约金。"
+    },
+    {
+      "id": "fact-company-avegojica-2",
+      "text": "考试季在中外城学校物色练习生，成名率低，解约金为重要收入。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.10.1.4 AveGojica演艺公司",
+      "visibility": "director",
+      "quote": "一般一次签约都是十年，中间如果想要解约就需要巨额的违约金。"
+    },
+    {
+      "id": "fact-shop-m-bookstore-1",
+      "text": "因找到古魔法书走红，从赚赚旧货市场迁至西楼商圈。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.10.1.5爱慕老书店",
+      "visibility": "public",
+      "quote": "有神都大学的教授在这里找到了上古时期的魔法书籍"
+    },
+    {
+      "id": "fact-shop-m-bookstore-2",
+      "text": "老板日常在店外摇椅候客，门口公布新进书目。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.10.1.5爱慕老书店",
+      "visibility": "public",
+      "quote": "有神都大学的教授在这里找到了上古时期的魔法书籍"
+    },
+    {
+      "id": "fact-company-valparaiso-film-1",
+      "text": "拥有大型实景园区，使用临近超级战舰遗址取景。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.10.3瓦尔帕莱索电影制片厂",
+      "visibility": "public",
+      "quote": "瓦尔帕莱索是最大的电影制片厂"
+    },
+    {
+      "id": "fact-company-valparaiso-film-2",
+      "text": "剧组改造损害舰内设施，引发考古专家与魔法爱好者愤怒。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.10.3瓦尔帕莱索电影制片厂",
+      "visibility": "public",
+      "quote": "瓦尔帕莱索是最大的电影制片厂"
+    },
+    {
+      "id": "fact-company-xinle-bank-1",
+      "text": "最大投资银行；鑫公司投资、放贷渠道。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.10.5鑫乐银行总部",
+      "visibility": "public",
+      "quote": "是鑫公司的下属银行，鑫投资公司主要通过这个银行投资和放贷。"
+    },
+    {
+      "id": "fact-company-qihai-1",
+      "text": "最大纺织公司，主要雇女工，招牌产品为百合女校校服。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.11.1七海纺织公司",
+      "visibility": "public",
+      "quote": "许多外城的女工进城务工的第一站就是七海纺织公司。"
+    },
+    {
+      "id": "fact-company-qihai-2",
+      "text": "女工女儿考入百合女校时，同班女工合做并在内衬绣百合花。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.11.1七海纺织公司",
+      "visibility": "public",
+      "quote": "许多外城的女工进城务工的第一站就是七海纺织公司。"
+    },
+    {
+      "id": "fact-company-miao-1",
+      "text": "全城自来水供应，鑫公司下属。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.12.2淼自来水公司",
+      "visibility": "public",
+      "quote": "全城供应自来谁的公司，隶属于鑫公司。"
+    },
+    {
+      "id": "fact-org-swimming-1",
+      "text": "冬泳怪鸽创立的外城游泳俱乐部。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.1怪鸽游泳协会",
+      "visibility": "public",
+      "quote": "怪鸽就会亲自带着自己的粉丝们举办一次盛大的比赛"
+    },
+    {
+      "id": "fact-org-swimming-2",
+      "text": "每春破冰举办绕城游泳比赛；日常课程和活动盈利。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.1怪鸽游泳协会",
+      "visibility": "public",
+      "quote": "怪鸽就会亲自带着自己的粉丝们举办一次盛大的比赛"
+    },
+    {
+      "id": "fact-company-chickens-1",
+      "text": "采用工业化技术，效率高于农村散养。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.3乾哥养鸡场",
+      "visibility": "public",
+      "quote": "外城最大的集中化养鸡场，由“乾哥”运营。"
+    },
+    {
+      "id": "fact-faction-huoyun-1",
+      "text": "外城最大地方势力，填补无政府管理地区。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.4火云会总部",
+      "visibility": "director",
+      "quote": "积极配合内城政府征税，供给粮食和原料给中城。"
+    },
+    {
+      "id": "fact-faction-huoyun-2",
+      "text": "历任社长强调秩序，派驻人员在一些村镇横行。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.4火云会总部",
+      "visibility": "director",
+      "quote": "积极配合内城政府征税，供给粮食和原料给中城。"
+    },
+    {
+      "id": "fact-faction-huoyun-3",
+      "text": "商业部门接内中城个人、企业的委托。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.4火云会总部",
+      "visibility": "director",
+      "quote": "积极配合内城政府征税，供给粮食和原料给中城。"
+    },
+    {
+      "id": "fact-faction-huoyun-4",
+      "text": "有自发钞票，在樱文公园成立管理会处理死者。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.4火云会总部",
+      "visibility": "director",
+      "quote": "积极配合内城政府征税，供给粮食和原料给中城。"
+    },
+    {
+      "id": "fact-faction-huoyun-qualified-1",
+      "text": "关于村落强迫性侵害的说法",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.4火云会总部",
+      "visibility": "rumor",
+      "quote": "据说在有的村落……"
+    },
+    {
+      "id": "fact-company-cattle-1",
+      "text": "工业化养牛，依靠两条河排污。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.5牛来农场",
+      "visibility": "public",
+      "quote": "把每天由牛产生的巨量秽物排入河里。"
+    },
+    {
+      "id": "fact-site-yongle-1",
+      "text": "沼泽中一系列乡村庙宇；多数人难以说清全部庙宇用途。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.6永乐神殿",
+      "visibility": "director",
+      "quote": "里面每一座庙宇都有自己的主神"
+    },
+    {
+      "id": "fact-site-yongle-2",
+      "text": "信徒相信神灵有魔法能力。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.6永乐神殿",
+      "visibility": "director",
+      "quote": "里面每一座庙宇都有自己的主神"
+    },
+    {
+      "id": "fact-site-yongle-qualified-1",
+      "text": "诸神魔法能力",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.6永乐神殿",
+      "visibility": "rumor",
+      "quote": "有许多人真的相信这些邪神真的有“魔法能力”，真真假假，谁知道呢。"
+    },
+    {
+      "id": "fact-school-yongle-1",
+      "text": "古神崇拜者集资，校舍与师资匮乏，大班教学，部分学生缺课本。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.8永乐小学/中学",
+      "visibility": "public",
+      "quote": "外城人集资在这里设立了外城最好的学校"
+    },
+    {
+      "id": "fact-school-yongle-2",
+      "text": "夜间为学生开放自习。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.8永乐小学/中学",
+      "visibility": "public",
+      "quote": "外城人集资在这里设立了外城最好的学校"
+    },
+    {
+      "id": "fact-creature-dragon-1",
+      "text": "居于域外活动区，具有变幻、喷火、变色、喷奶等能力。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.1奶龙活动区",
+      "visibility": "public",
+      "quote": "奶龙又称绿眼黄龙。"
+    },
+    {
+      "id": "fact-creature-dragon-2",
+      "text": "龙裔名称列九子及神秘奶蛙。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.1奶龙活动区",
+      "visibility": "public",
+      "quote": "奶龙又称绿眼黄龙。"
+    },
+    {
+      "id": "fact-creature-dragon-3",
+      "text": "文本称奶龙为害并遭人类深恶痛绝，同时教团主张共存。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.1奶龙活动区",
+      "visibility": "public",
+      "quote": "奶龙又称绿眼黄龙。"
+    },
+    {
+      "id": "fact-creature-frog-1",
+      "text": "栖于巨大沼泽；以捧腹大笑表达多种复杂情绪。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.2奶蛙活动区",
+      "visibility": "director",
+      "quote": "这些奶蛙有的是人类变的，有的是奶龙创造的。"
+    },
+    {
+      "id": "fact-creature-frog-2",
+      "text": "有人类转化者及奶龙创造者。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.2奶蛙活动区",
+      "visibility": "director",
+      "quote": "这些奶蛙有的是人类变的，有的是奶龙创造的。"
+    },
+    {
+      "id": "fact-creature-frog-qualified-1",
+      "text": "所有奶蛙是否保留人类心智",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.2奶蛙活动区",
+      "visibility": "rumor",
+      "quote": "有人认为，奶蛙仍然有人类的心智"
+    },
+    {
+      "id": "fact-site-red-skull-1",
+      "text": "位置记载为奶龙活动区中心；古书称有24个圆水塘。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.1.2红骷髅遗址",
+      "visibility": "rumor",
+      "quote": "仅存在于古书的记载上"
+    },
+    {
+      "id": "fact-site-white-library-1",
+      "text": "古书称其位于城西北外约15公里，四季如春，建筑反常缩放，有无数层与房间。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.3白色图书馆",
+      "visibility": "rumor",
+      "quote": "以下记载全部来自珍宝馆的上古魔法书。"
+    },
+    {
+      "id": "fact-site-white-library-2",
+      "text": "相传藏人类全部知识，由一位美丽智慧女神管理。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.3白色图书馆",
+      "visibility": "rumor",
+      "quote": "以下记载全部来自珍宝馆的上古魔法书。"
+    },
+    {
+      "id": "fact-site-white-library-3",
+      "text": "文中说探险者无人成功回来，城中连其存在仍是谜。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.3白色图书馆",
+      "visibility": "rumor",
+      "quote": "以下记载全部来自珍宝馆的上古魔法书。"
+    },
+    {
+      "id": "fact-npc-cao-weidong-1",
+      "text": "历史学家，晚年出家于卫东寺，主张打出去消灭奶龙。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.6卫东寺",
+      "visibility": "public",
+      "quote": "曹卫东年轻时在淄川中学任教"
+    },
+    {
+      "id": "fact-npc-xin-founder-1",
+      "text": "鑫公司创立者，创作华亭寺常唱诗歌。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.1.1.3萱菲赛马场",
+      "visibility": "public",
+      "quote": "约100多年前由被称为“鑫哥”的先贤创立"
+    },
+    {
+      "id": "fact-npc-lu-xuanfei-1",
+      "text": "传说为鑫哥第一任妻子，萱菲赛马名源。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.1.1.3萱菲赛马场",
+      "visibility": "rumor",
+      "quote": "相传鑫哥的第一任妻子名为“陆萱菲”"
+    },
+    {
+      "id": "fact-npc-chihaya-1",
+      "text": "魔法少女教会创立者，女性魔法师。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.19魔法少女教会",
+      "visibility": "public",
+      "quote": "在114年前由著名女性魔法师千早爱祥子创建"
+    },
+    {
+      "id": "fact-npc-zhang-xuefeng-1",
+      "text": "通过补课路线推动教团兴起；教堂屋顶为其头像。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.19魔法少女教会",
+      "visibility": "public",
+      "quote": "心脏猝死，死在了赛场上。"
+    },
+    {
+      "id": "fact-npc-li-wenya-1",
+      "text": "文亚书院创立者、教团先知；主张科研应出于群众造福群众，反对学术小圈子。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.20文亚书院",
+      "visibility": "public",
+      "quote": "李文亚是活跃于50年前的“先知”"
+    },
+    {
+      "id": "fact-npc-zhang-wei-1",
+      "text": "老张事务所创办者，社会人脉与经验丰富，按报酬接合法及非法帮办。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.4.1.5老张事务所",
+      "visibility": "public",
+      "quote": "曾经的街溜子张伟成立的企业"
+    },
+    {
+      "id": "fact-npc-swimmer-1",
+      "text": "外城游泳俱乐部创办者，每年春天亲自带队绕城比赛。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.1怪鸽游泳协会",
+      "visibility": "public",
+      "quote": "由著名运动员“冬泳怪鸽”创立"
+    },
+    {
+      "id": "fact-npc-yan-qiujun-1",
+      "text": "传说中建造永乐神殿，与奶龙战斗失眼；眼球为馆藏介绍之一。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.6珍宝馆",
+      "visibility": "rumor",
+      "quote": "根据传说，“闫秋君”曾是永乐神殿……的建造者"
+    },
+    {
+      "id": "fact-npc-zhiyu-emperor-1",
+      "text": "远古历史人物；不能预设当下仍为君主政体。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.1.1.2天康博物馆",
+      "visibility": "public",
+      "quote": "从古早的徵羽皇帝，到后来的抗击奶龙与共和运动"
+    },
+    {
+      "id": "fact-office-speaker-1",
+      "text": "当前多数党为保守党；不可创建与多数党党魁互不相关的现任。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "visibility": "public",
+      "quote": "议长由多数党的党魁自动担任。"
+    },
+    {
+      "id": "fact-office-university-president-1",
+      "text": "兼任教育考试院院长、神都联合会党魁、议员、珍宝馆馆长及科研掌管者。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.2神都大学",
+      "visibility": "public",
+      "quote": "不由行政院指定产生"
+    },
+    {
+      "id": "fact-office-chief-judges-1",
+      "text": "管辖司法院；不能擅自设定只有一人或具体人数。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.3司法院",
+      "visibility": "public",
+      "quote": "平常几位最高法官和下属秘书就在园林中悠闲办公。"
+    },
+    {
+      "id": "fact-office-yanhe-chief-1",
+      "text": "现任及少数税务、土建、秘书缺乏警察消防支持。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.6.2言和区官署",
+      "visibility": "public",
+      "quote": "现在的言和区官署每天只有二十几个人办公"
+    },
+    {
+      "id": "fact-office-yanhe-chief-2",
+      "text": "不要与因后海项目被撤职的前任合并。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.6.2言和区官署",
+      "visibility": "public",
+      "quote": "现在的言和区官署每天只有二十几个人办公"
+    },
+    {
+      "id": "fact-office-former-xin-ceo-2",
+      "text": "董事长与CEO是两个源文称谓，未经确认不合并。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.6言和区",
+      "visibility": "public",
+      "quote": "这个CEO被抓进牢里去了"
+    },
+    {
+      "id": "inspiration-01",
+      "text": "落梅、末世孤城与核资料：文明毁灭后孤城；上古核弹资料；城外僵尸处理资料",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "落梅、末世孤城与核资料",
+      "visibility": "inspiration",
+      "quote": "“落梅”暗指导弹落下的轨迹与核冬天的落雪"
+    },
+    {
+      "id": "inspiration-02",
+      "text": "眼球君：神秘退队、黄毛队友挽回；容貌改变；通灵先知职能；魅魔与八爪鱼能力",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "眼球君",
+      "visibility": "inspiration",
+      "quote": "曾经是DeepAstra6的队长"
+    },
+    {
+      "id": "inspiration-03",
+      "text": "白色图书馆：眼球君驻地",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "白色图书馆",
+      "visibility": "inspiration",
+      "quote": "眼球君驻地"
+    },
+    {
+      "id": "inspiration-04",
+      "text": "告死鸟：绯红麻雀候选",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "告死鸟",
+      "visibility": "inspiration",
+      "quote": "绯红麻雀？"
+    },
+    {
+      "id": "inspiration-05",
+      "text": "岳鑫：外人眼中天赋魔法师；契约力量侵蚀精神；逐渐黑化为魔人岳鑫；奇异搞笑朋友和容貌",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "岳鑫",
+      "visibility": "inspiration",
+      "quote": "其实是和奇异搞笑恶魔签订了契约换取了力量"
+    },
+    {
+      "id": "inspiration-06",
+      "text": "王氏兄妹：三个“1”占位",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "王氏兄妹",
+      "visibility": "inspiration",
+      "quote": "王氏兄妹"
+    },
+    {
+      "id": "inspiration-07",
+      "text": "绿眼黄龙：奶龙能力与九子名单",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "绿眼黄龙",
+      "visibility": "inspiration",
+      "quote": "最古老的龙族，龙之始源"
+    },
+    {
+      "id": "inspiration-08",
+      "text": "红骷髅集团：全球战争肇因；改造人类为龙的计划",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "红骷髅集团",
+      "visibility": "inspiration",
+      "quote": "导致全球战争爆发的邪恶集团"
+    },
+    {
+      "id": "inspiration-09",
+      "text": "永乐神殿：红骷髅控制；眼球君曾短驻；极其寒冷偏僻、物资匮乏、官员腐败；趁说博士家乡",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "永乐神殿",
+      "visibility": "inspiration",
+      "quote": "被红骷髅控制的区域"
+    },
+    {
+      "id": "inspiration-10",
+      "text": "邪恶趁说博士：基因改造技术支持；作品九天飞龙、奶龙",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "邪恶趁说博士",
+      "visibility": "inspiration",
+      "quote": "长期向红骷髅集团提供技术支持"
+    },
+    {
+      "id": "inspiration-11",
+      "text": "天意 / 白羊会 / 古树 / 园林：词语占位",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "天意 / 白羊会 / 古树 / 园林",
+      "visibility": "inspiration",
+      "quote": "天意\n白羊会\n古树\n园林"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "tkc-zhang-wei",
+      "name": "张伟",
+      "characterId": "tkc-zhang-wei",
+      "description": "老张事务所创办人，曾长期混迹街头，擅长靠人脉和经验办证、找人、讨债等“一切帮办”。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-npc-zhang-wei-1",
+        "fact-company-laozhang-1",
+        "fact-company-laozhang-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§2.4.1.5 老张事务所",
+      "locationCandidates": [
+        "tk-061"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-061",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-wang-zijue",
+      "name": "王梓珏",
+      "characterId": "tkc-wang-zijue",
+      "description": "王氏兄妹之一，与王梓桐共同创办珠江孤儿院。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-org-orphanage-1",
+        "fact-org-orphanage-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§2.9.1 珠江孤儿院",
+      "locationCandidates": [
+        "tk-080"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-080",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-wang-zitong",
+      "name": "王梓桐",
+      "characterId": "tkc-wang-zitong",
+      "description": "王氏兄妹之一，与王梓珏共同收留孤儿，安排寄宿教育，并接受校友反哺和内城捐助。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-org-orphanage-1",
+        "fact-org-orphanage-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§2.9.1 珠江孤儿院",
+      "locationCandidates": [
+        "tk-080"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-080",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-dongyong-guaige",
+      "name": "冬泳怪鸽",
+      "characterId": "tkc-dongyong-guaige",
+      "description": "著名运动员、怪鸽游泳协会创办人，每年春天亲自带领粉丝绕城游泳。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-npc-swimmer-1",
+        "fact-org-swimming-1",
+        "fact-org-swimming-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§3.1 怪鸽游泳协会",
+      "locationCandidates": [
+        "tk-104"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-104",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-qian-ge",
+      "name": "乾哥",
+      "characterId": "tkc-qian-ge",
+      "description": "乾哥养鸡场运营者，使用工业化养鸡技术。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-company-chickens-1"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§3.3 乾哥养鸡场",
+      "locationCandidates": [
+        "tk-106"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-106",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-mayor",
+      "name": "天康城市长",
+      "characterId": "tkc-mayor",
+      "description": "全民一人一票选出，管辖行政院；负责全城行政。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-org-executive-1",
+        "fact-org-executive-2",
+        "fact-org-executive-3"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§1.1.1 咨政会、§1.1.2 行政院",
+      "locationCandidates": [
+        "tk-004",
+        "tk-003"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-004",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-shendu-president",
+      "name": "神都大学现任校长",
+      "characterId": "tkc-shendu-president",
+      "description": "兼任教育考试院院长、神都联合会党魁、咨政会议员、珍宝馆馆长及最高科研机构掌管者；由校内机构推举、竞争产生。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-office-university-president-1",
+        "fact-org-university-1",
+        "fact-org-university-2",
+        "fact-org-university-3",
+        "fact-org-education-1",
+        "fact-org-education-2",
+        "fact-org-education-3"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§1.1.4、§1.1.6、§1.2 神都大学",
+      "locationCandidates": [
+        "tk-011",
+        "tk-006",
+        "tk-008",
+        "tk-003"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-011",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-xin-chair",
+      "name": "鑫公司现任董事长",
+      "characterId": "tkc-xin-chair",
+      "description": "兼任保守党党魁；按现有25席多数及议长产生办法，同时担任咨政会议长。议员身份计入保守党席位。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-faction-conservative-1"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§1.1.1 咨政会、§1.15 鑫投资控股公司总部",
+      "locationCandidates": [
+        "tk-024",
+        "tk-003"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-024",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-central-bank-governor",
+      "name": "中央银行行长",
+      "characterId": "tkc-central-bank-governor",
+      "description": "主管宏观调节、投资发放、企业贷款。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-org-central-bank-1"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§1.1.5 中央银行",
+      "locationCandidates": [
+        "tk-007"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-007",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-huayu-owner",
+      "name": "华育宾馆老板",
+      "characterId": "tkc-huayu-owner",
+      "description": "在宾馆底层开设酒吧，为教授、学生与各路人士提供集会场地。",
+      "knownFactIds": [
+        "fact-city-unified-law"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§1.3 华育宾馆",
+      "locationCandidates": [
+        "tk-012"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-012",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-aimu-owner",
+      "name": "爱慕老书店老板",
+      "characterId": "tkc-aimu-owner",
+      "description": "每天在门口展示新书信息，坐摇椅等顾客；保留旧木楼风格。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-shop-m-bookstore-1",
+        "fact-shop-m-bookstore-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§2.10.1.5 爱慕老书店",
+      "locationCandidates": [
+        "tk-089"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-089",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-magic-book-professor",
+      "name": "发现上古魔法书的教授",
+      "characterId": "tkc-magic-book-professor",
+      "description": "曾在爱慕老书店找到上古魔法书，使书店爆红并迁到西楼商圈。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-shop-m-bookstore-1",
+        "fact-shop-m-bookstore-2",
+        "fact-org-university-1",
+        "fact-org-university-2",
+        "fact-org-university-3"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§2.10.1.5 爱慕老书店",
+      "locationCandidates": [
+        "tk-089",
+        "tk-057",
+        "tk-011"
+      ],
+      "sourceRoleImplied": false
+    },
+    {
+      "id": "tkc-baize-governor",
+      "name": "白泽区现任区长",
+      "characterId": "tkc-baize-governor",
+      "description": "通过本区全民一人一票产生，与其他区由行政院委派的产生方式不同。",
+      "knownFactIds": [
+        "fact-city-unified-law"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§2.3 白泽区",
+      "locationCandidates": [
+        "tk-051"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-051",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-yanhe-governor",
+      "name": "言和区现任区长",
+      "characterId": "tkc-yanhe-governor",
+      "description": "接手后海中心烂尾后的区政府，面对财政与公共服务瘫痪。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-office-yanhe-chief-1",
+        "fact-office-yanhe-chief-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§2.6.2 言和区官署",
+      "locationCandidates": [
+        "tk-071",
+        "tk-069"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-071",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-yanhe-construction",
+      "name": "言和区现任土建负责人",
+      "characterId": "tkc-yanhe-construction",
+      "description": "言和区官署日常办公只有二十几人，包含区长、税务、土建负责人和几个秘书。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-office-yanhe-chief-1",
+        "fact-office-yanhe-chief-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§2.6.2 言和区官署",
+      "locationCandidates": [
+        "tk-071"
+      ],
+      "sourceRoleImplied": false,
+      "locationId": "tk-071",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-orphanage-scholar",
+      "name": "珠江孤儿院状元校友",
+      "characterId": "tkc-orphanage-scholar",
+      "description": "出身珠江孤儿院，考中状元后被神都大学录取，一时传为美谈。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-org-orphanage-1",
+        "fact-org-orphanage-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§2.9.1 珠江孤儿院",
+      "locationCandidates": [
+        "tk-080",
+        "tk-011"
+      ],
+      "sourceRoleImplied": false
+    },
+    {
+      "id": "tkc-xin-ceo-detainee",
+      "name": "后海中心案中被捕的鑫公司CEO",
+      "characterId": "tkc-xin-ceo-detainee",
+      "description": "事件发生时任鑫公司CEO，曾与言和区区长关系密切，承诺巨额投资，资金链断裂后被捕入狱。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-office-former-xin-ceo-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§2.6 言和区",
+      "locationCandidates": [
+        "tk-024",
+        "tk-070",
+        "tk-069"
+      ],
+      "sourceRoleImplied": false
+    },
+    {
+      "id": "tkc-yanhe-former-governor",
+      "name": "后海中心案中被撤职的言和区前区长",
+      "characterId": "tkc-yanhe-former-governor",
+      "description": "与鑫公司CEO合作推动后海中心项目，项目失败后被撤职，旧官署一众贪污成员被查办。",
+      "knownFactIds": [
+        "fact-city-unified-law"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§2.6、§2.6.2 言和区官署",
+      "locationCandidates": [
+        "tk-071",
+        "tk-070",
+        "tk-069"
+      ],
+      "sourceRoleImplied": false
+    },
+    {
+      "id": "tkc-supreme-judge",
+      "name": "最高法官",
+      "characterId": "tkc-supreme-judge",
+      "description": "平时与几位最高法官和下属秘书在法园办公。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-office-chief-judges-1",
+        "fact-org-judiciary-1",
+        "fact-org-judiciary-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§1.1.3",
+      "locationCandidates": [
+        "tk-005"
+      ],
+      "sourceRoleImplied": true,
+      "locationId": "tk-005",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-labour-leader",
+      "name": "工党负责人",
+      "characterId": "tkc-labour-leader",
+      "description": "工党主张改变选区，取消内、中、外城之间的限制。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-faction-labour-1",
+        "fact-faction-labour-2",
+        "fact-faction-labour-3"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§1.1.1",
+      "locationCandidates": [
+        "tk-003"
+      ],
+      "sourceRoleImplied": true,
+      "locationId": "tk-003",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-church-leader",
+      "name": "魔法少女教团现任负责人",
+      "characterId": "tkc-church-leader",
+      "description": "教团开展宗教、教育与文艺活动，在咨政会拥有5席。",
+      "knownFactIds": [
+        "fact-city-unified-law"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§1.1.1、§1.19",
+      "locationCandidates": [
+        "tk-030",
+        "tk-003"
+      ],
+      "sourceRoleImplied": true,
+      "locationId": "tk-030",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-commander",
+      "name": "总司令部指挥官",
+      "characterId": "tkc-commander",
+      "description": "总司令部长期缺员、经费不足，仍有想与奶龙作战的人。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-org-command-1",
+        "fact-org-command-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§1.1.7",
+      "locationCandidates": [
+        "tk-009"
+      ],
+      "sourceRoleImplied": true,
+      "locationId": "tk-009",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-police-chief",
+      "name": "中央警署负责人",
+      "characterId": "tkc-police-chief",
+      "description": "中央警署承担报警、救火、急救，并管理各区警署。",
+      "knownFactIds": [
+        "fact-city-unified-law",
+        "fact-org-police-1",
+        "fact-org-police-2"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§1.8",
+      "locationCandidates": [
+        "tk-017"
+      ],
+      "sourceRoleImplied": true,
+      "locationId": "tk-017",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    },
+    {
+      "id": "tkc-huoyun-leader",
+      "name": "火云会现任社长",
+      "characterId": "tkc-huoyun-leader",
+      "description": "火云会主导外城秩序，配合政府征税，供给粮食和原料。",
+      "knownFactIds": [
+        "fact-city-unified-law"
+      ],
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "§3.4",
+      "locationCandidates": [
+        "tk-107"
+      ],
+      "sourceRoleImplied": true,
+      "locationId": "tk-107",
+      "locationBasis": "initial_scene_at_associated_place_not_live_position_fact"
+    }
+  ],
+  "factions": [
+    {
+      "id": "org-council",
+      "name": "咨政会",
+      "locationId": "tk-003",
+      "description": "全城立法机构；三重城墙内适用同一套法律。；现有保守党25席、工党17席、魔法少女教团5席、神都联合会2席。；议长由多数党党魁自动担任；市长另由全体一人一票产生。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "knownFactIds": [
+        "fact-org-council-1",
+        "fact-org-council-2",
+        "fact-org-council-3"
+      ],
+      "constraints": [
+        "不自动赋予执行、侦查、司法或军事权限。"
+      ],
+      "directorConstraints": [],
+      "goals": []
+    },
+    {
+      "id": "faction-conservative",
+      "name": "保守党",
+      "locationId": "tk-003",
+      "description": "25席，多数党，主要由内城议员组成。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "knownFactIds": [
+        "fact-faction-conservative-1"
+      ],
+      "constraints": [],
+      "directorConstraints": [],
+      "goals": [
+        "维持现有秩序与选区结构"
+      ]
+    },
+    {
+      "id": "faction-labour",
+      "name": "工党",
+      "locationId": "tk-003",
+      "description": "17席，最大在野党。；支持者主要是中城、外城劳动者及实业家。；与保守党尖锐对立。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "knownFactIds": [
+        "fact-faction-labour-1",
+        "fact-faction-labour-2",
+        "fact-faction-labour-3"
+      ],
+      "constraints": [],
+      "directorConstraints": [],
+      "goals": [
+        "改变选区",
+        "取消圈层限制",
+        "促进区域公平、经济与治安"
+      ]
+    },
+    {
+      "id": "faction-shendu",
+      "name": "神都联合会",
+      "locationId": "tk-011",
+      "description": "2席；以讲座、集会、论文和游说影响社会。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "knownFactIds": [
+        "fact-faction-shendu-1"
+      ],
+      "constraints": [],
+      "directorConstraints": [],
+      "goals": []
+    },
+    {
+      "id": "org-executive",
+      "name": "行政院",
+      "locationId": "tk-004",
+      "description": "负责政府支出、税收、投资、文化等日常行政事务。；预算分配影响教育、警务等实际执行能力。；设定描写为长期缺乏监管且普遍腐败。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.2行政院",
+      "knownFactIds": [
+        "fact-org-executive-1",
+        "fact-org-executive-2",
+        "fact-org-executive-3"
+      ],
+      "constraints": [
+        "不能据行政权直接任命神都大学校长。"
+      ],
+      "directorConstraints": [],
+      "goals": []
+    },
+    {
+      "id": "org-university",
+      "name": "神都大学",
+      "locationId": "tk-011",
+      "description": "最高教育、文化、科研机构，旗下学院包含中学至大学教育。；校长兼任教育考试院院长、神都联合会党魁、议员、珍宝馆馆长并掌管最高科研机构。；学校有学术报纸与出版社，藏书阁可见校外群众及学者查资料。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.2神都大学",
+      "knownFactIds": [
+        "fact-org-university-1",
+        "fact-org-university-2",
+        "fact-org-university-3"
+      ],
+      "constraints": [
+        "行政院不直接指定校长。",
+        "“学院学生”不默认成年；原文明确12岁可入读。",
+        "校长兼职需保持为同一职务持有人，不分裂为互不相干 NPC。"
+      ],
+      "directorConstraints": [],
+      "goals": []
+    },
+    {
+      "id": "company-xin",
+      "name": "鑫投资控股公司",
+      "locationId": "tk-024",
+      "description": "天康城最大的资本公司，控股众多实业企业，并拥有银行、医院和自来水等业务；董事长常年兼任保守党党魁。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.15鑫投资控股公司总部",
+      "knownFactIds": [],
+      "constraints": [],
+      "directorConstraints": [
+        "不得把“绝大部分实业”扩成每一家具体公司均被控股。",
+        "不自动将鑫哥、岳鑫、现任董事长、被捕前CEO合为一人。",
+        "金融资本、私人武装不直接等同法定行政或司法权限。"
+      ],
+      "goals": []
+    },
+    {
+      "id": "faction-magical-girls",
+      "name": "魔法少女教团 / 魔法少女教会",
+      "locationId": "tk-030",
+      "description": "114年前由千早爱祥子创立的新兴宗教，在咨政会占5席，主张所有人变为魔法少女、与奶龙奶蛙共存；经营补课、学校和文艺活动。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.19魔法少女教会",
+      "knownFactIds": [],
+      "constraints": [],
+      "directorConstraints": [
+        "宗教主张、仪式训练、确已实现变身三者分开；原文未说仪式已普遍成功。",
+        "不得因教团主张共存而给所有信徒预设相同内心。"
+      ],
+      "goals": []
+    },
+    {
+      "id": "faction-white-sheep",
+      "name": "白羊派 / 白羊会",
+      "locationId": "tk-015",
+      "description": "主张战胜奶龙、争取人类自由。；白羊会人士多在卫东寺活动，并以其为精神圣地。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.7总司令部；1.6卫东寺",
+      "knownFactIds": [
+        "fact-faction-white-sheep-1",
+        "fact-faction-white-sheep-2"
+      ],
+      "constraints": [
+        "不得当成咨政会中的额外政党或新增席位。",
+        "不自动等同总司令部全部人员，也不赋予其指挥全军权限。"
+      ],
+      "directorConstraints": [],
+      "goals": []
+    },
+    {
+      "id": "faction-huoyun",
+      "name": "火云会",
+      "locationId": "tk-107",
+      "description": "外城最大的地方势力，维持许多村镇的秩序，配合内城政府征税、向中城供应粮食原料，并承接企业与个人的外城委托。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.4火云会总部",
+      "knownFactIds": [],
+      "constraints": [],
+      "directorConstraints": [
+        "配合征税不等于行政院下属；地方实控不等于另有一套正式法律。",
+        "不能把传闻分配成全体成员统一行为。",
+        "当前社长、派驻头目及势力覆盖详细范围未给出。"
+      ],
+      "goals": []
+    },
+    {
+      "id": "company-luomei",
+      "name": "落梅军工",
+      "locationId": "tk-049",
+      "description": "独立于鑫公司控股的最大军工企业，生产枪炮、飞机、坦克和战舰，春云区政府位于其产业园内。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.2.1落梅军工",
+      "knownFactIds": [],
+      "constraints": [],
+      "directorConstraints": [
+        "独立于鑫公司。",
+        "武器产品存在不等于每方可无成本购买、拥有或使用。",
+        "核武资料与城外僵尸仅见灵感页。"
+      ],
+      "goals": []
+    },
+    {
+      "id": "org-publisher",
+      "name": "徵羽出版社",
+      "locationId": "tk-014",
+      "description": "业务含图书、报纸、杂志，报道批判性新闻。；畅销《徵羽百科全书》，其中奶龙介绍广为谈论。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.5徵羽出版社",
+      "knownFactIds": [
+        "fact-org-publisher-1",
+        "fact-org-publisher-2"
+      ],
+      "constraints": [
+        "独立出版者不自动获知所有机构内部真相。"
+      ],
+      "directorConstraints": [],
+      "goals": []
+    },
+    {
+      "id": "org-infosphere",
+      "name": "Infosphere律师与侦探事务所",
+      "locationId": "tk-060",
+      "description": "独立竞争于鑫系权威律所，由不愿服从体制化管理的律师合伙人构成。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.4.1.4 Infosphere律师与侦探事务所",
+      "knownFactIds": [
+        "fact-org-infosphere-1"
+      ],
+      "constraints": [
+        "职业目标不自动产生情报、法院裁决或强制调查权。"
+      ],
+      "directorConstraints": [],
+      "goals": []
+    },
+    {
+      "id": "org-wenya",
+      "name": "文亚书院",
+      "locationId": "tk-031",
+      "description": "魔法少女教团资助的教学科研综合体，当前以魔法研究为重心，提供辅导与矫正服务，并纪念创办先知李文亚。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.20文亚书院",
+      "knownFactIds": [],
+      "constraints": [],
+      "directorConstraints": [
+        "普通矫正实验体与重点培养学生不得混作同一处理流程。",
+        "家长签字、院内暴力及宣传不被裁定器自动等同合法授权。"
+      ],
+      "goals": []
+    },
+    {
+      "id": "org-medical",
+      "name": "神都大学医学研究院",
+      "locationId": "tk-016",
+      "description": "天康城权威的医院和医学科研机构，前身研究人类被奶龙同化；关于人体实验的报道多次见报，尚未彻查。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.7神都大学医学研究院",
+      "knownFactIds": [
+        "fact-org-medical-qualified-1"
+      ],
+      "constraints": [],
+      "directorConstraints": [
+        "知道新闻报道不等于掌握实验名单、原始数据与执行地点。"
+      ],
+      "goals": []
+    },
+    {
+      "id": "org-dragon-research",
+      "name": "神都大学奶龙研究院",
+      "locationId": "tk-052",
+      "description": "神都大学下属的奶龙、奶蛙研究机构，与医学研究院合作，保存大量尚未整理完的早期实验数据。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3.1神都大学奶龙研究院",
+      "knownFactIds": [],
+      "constraints": [],
+      "directorConstraints": [
+        "已有原始数据不等于检索即得完整结论。",
+        "出入控制指向天康城内外；不能直接解读成所有内城/中城通行均禁止。"
+      ],
+      "goals": []
+    },
+    {
+      "id": "org-police",
+      "name": "中央警署",
+      "locationId": "tk-017",
+      "description": "辖各区警署；警力内城最多、中城其次、外城几乎没有，受行政院拨款影响。；外城秩序主要由火云会、村民自治武装维持。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.8中央警署",
+      "knownFactIds": [
+        "fact-org-police-1",
+        "fact-org-police-2"
+      ],
+      "constraints": [
+        "报警、消防、急救有共同机构；实际派遣服从地域资源条件。"
+      ],
+      "directorConstraints": [],
+      "goals": []
+    }
+  ],
+  "newsStyle": {
+    "rules": [
+      "先判断是否值得报道，再选择稿件。公开可见只说明谁能知道，不自动产生新闻资格；普通独自移动、到达、问候、看账和日常操作更新状态或由秘书私人反馈。",
+      "新闻应有已确认的公共变化、机构规则或权力资源改变、有后果的冲突、重要进展，或对既有事件链有作用的新证据。没有这些新增事实时不发公开新闻，也不为普通行动临时编造社会后果。",
+      "小线索只有在已有事件链中有具体作用才值得独立刊发；回扣确定的前情并增加新事实。连续短讯靠事件推进和反转连接，不把任务过程逐条刊登。",
+      "普通快讯通常一至三句；物价和就业变化可只用一句。不强制每条具名人物、标题导语、分节或结尾评述，事情说完就停。",
+      "人物或机构的动作、对象、利益与实际结果直接进入正文。荒诞来自名目、公开说法和实际后果的落差，不加“离奇、荒诞、耐人寻味”等解释笑点的评语。",
+      "续报保留先前的声明与事实，更正、否认、改口作为新的事件发布。不得悄悄覆盖旧记录，也不为制造反转编造新事实。",
+      "人物引语由其处境、利益和经历决定。公文腔、口语、数字与具体行动可形成反差，不让所有人同一种声线，不每条硬塞粗口、笑话或固定口头禅。",
+      "角色或机构“称、否认、相传”的内容保留说话主体与信息身份；已确认行动直接叙述。删除“仅作信息记录、不影响秩序、未发现违规或危险、仍需观察、不构成”等没有新增事实的保护性补白。",
+      "人物和地点只写名称，不展示tk-*、tkc-*、actorId、任务或事件ID、字段名、模型和审核过程。引用前情时写具体发生过的事。",
+      "金额、物资、价格、人数、地点、伤亡和引语只取已批准事件及已确认前情；不为笑点新增数值、后果或能力。",
+      "本局无回合，事件、状态和新闻持续推进。每条新闻只使用当前读者有权知道的内容；秘密行动向知情者私人反馈。",
+      "样本及priorContext均是旧作原文，只学习口吻、篇幅、利益冲突、前后回扣和数字用法，其中人物、机构、事件、政体与数值不进入本局事实。"
+    ],
+    "samples": [
+      {
+        "id": "news-style-01",
+        "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+        "sourceTitle": "二轮事件",
+        "heading": "【新闻18】",
+        "text": "张岩办公室称宣称50 人属于调动失误，500 人马上就到，至于另外500 人是我的办公室和店铺的保洁人员，不属于士兵",
+        "use": "保洁链：用人员名目解释既有招兵证据，口吻带着具体利益。",
+        "status": "style_only_not_world_fact",
+        "priorContext": [
+          {
+            "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+            "sourceTitle": "二轮事件",
+            "heading": "【新闻17】",
+            "text": "徵羽东厂军进一步调查 发现张岩实际招兵1000 人 声称招兵500 人上交实际到付50 人。有强烈谋反意图 要求上交剩余950 人 否则吊销办公室发言权"
+          }
+        ]
+      },
+      {
+        "id": "news-style-02",
+        "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+        "sourceTitle": "二轮事件",
+        "heading": "【新闻22】",
+        "text": "张岩称坚持声明那500 人是保洁人员，进行的都是保洁方面相关的训练，不信去问他们，希望皇帝停止这种无理取闹的行为。",
+        "use": "保洁链：面对交付老弱、留下精壮的事实，重复维护自己的说法。",
+        "status": "style_only_not_world_fact",
+        "priorContext": [
+          {
+            "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+            "sourceTitle": "二轮事件",
+            "heading": "【新闻18】",
+            "text": "张岩办公室称宣称50 人属于调动失误，500 人马上就到，至于另外500 人是我的办公室和店铺的保洁人员，不属于士兵"
+          },
+          {
+            "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+            "sourceTitle": "二轮事件",
+            "heading": "【新闻19】",
+            "text": "东厂军坚持工作 不放弃调查。发现张岩上交的450 人不是18 就是80。自留500 人精壮有力 有序操练。"
+          }
+        ]
+      },
+      {
+        "id": "news-style-03",
+        "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+        "sourceTitle": "二轮事件",
+        "heading": "【新闻23】",
+        "text": "张岩办公室给出照片证明 保洁已经到岗 有序清洁",
+        "use": "保洁链：用照片作出看似正式的证明，短句收束，前后反差由事实承担。",
+        "status": "style_only_not_world_fact",
+        "priorContext": [
+          {
+            "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+            "sourceTitle": "二轮事件",
+            "heading": "【新闻22】",
+            "text": "张岩称坚持声明那500 人是保洁人员，进行的都是保洁方面相关的训练，不信去问他们，希望皇帝停止这种无理取闹的行为。"
+          }
+        ]
+      },
+      {
+        "id": "news-style-04",
+        "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+        "sourceTitle": "二轮事件",
+        "heading": "【新闻146】",
+        "text": "徵羽问候青筝，并要求青筝尽快上交380 炮。",
+        "use": "交炮链：问候重伤者与催交军械并置，让机构意图直接出现在动作里。",
+        "status": "style_only_not_world_fact",
+        "priorContext": [
+          {
+            "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+            "sourceTitle": "二轮事件",
+            "heading": "【新闻142】",
+            "text": "青筝被一颗152 炮弹炸伤。26 处骨折，肝损伤，胃出血。肺部切除2 片。"
+          }
+        ]
+      },
+      {
+        "id": "news-style-05",
+        "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+        "sourceTitle": "二轮事件",
+        "heading": "【新闻147】",
+        "text": "青筝办公室回复：正在进行清洁工作。",
+        "use": "交炮链：一句“清洁工作”回应催交，借既有语境形成回扣。",
+        "status": "style_only_not_world_fact",
+        "priorContext": [
+          {
+            "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+            "sourceTitle": "二轮事件",
+            "heading": "【新闻146】",
+            "text": "徵羽问候青筝，并要求青筝尽快上交380 炮。"
+          }
+        ]
+      },
+      {
+        "id": "news-style-06",
+        "sourceId": "3e9afa12-4939-819c-a638-cdde602faac8",
+        "sourceTitle": "一轮事件",
+        "heading": "【新闻108】",
+        "text": "朱国玉办公室拨款1 元1 角4 分5 厘庆祝青筝办公室取得调查突破。",
+        "use": "数字讽刺：具体拨款额度与隆重庆祝之间形成落差，写完即止。",
+        "status": "style_only_not_world_fact"
+      },
+      {
+        "id": "news-style-07",
+        "sourceId": "3e9afa12-4939-819c-a638-cdde602faac8",
+        "sourceTitle": "一轮事件",
+        "heading": "【新闻21】",
+        "text": "S＆D 联合会修订地方法规，规定工人每日最高劳动时间为２０小时，其领导人宣称“有效改善了工人生活”",
+        "use": "机构声明：实际劳动处境、辩解与政策口号连续摆放，不替读者解释反差。",
+        "status": "style_only_not_world_fact",
+        "priorContext": [
+          {
+            "sourceId": "3e9afa12-4939-819c-a638-cdde602faac8",
+            "sourceTitle": "一轮事件",
+            "heading": "【新闻18】",
+            "text": "在皇宫的工匠经过S&D 联合会工厂区的时候，发现工人都面黄肌瘦，甚至有的濒临饿死。一问，原来他们每天都要工作16 个小时，在工厂里生产新产品，得到的工资却果腹都不够。大家大为震惊"
+          },
+          {
+            "sourceId": "3e9afa12-4939-819c-a638-cdde602faac8",
+            "sourceTitle": "一轮事件",
+            "heading": "【新闻20】",
+            "text": "S&D 联合会近日解释，让工人每日工作16 小时是为了防止蛀虫叮咬，是他们的福报。"
+          }
+        ]
+      },
+      {
+        "id": "news-style-08",
+        "sourceId": "3e9afa12-4939-819c-a638-cdde602faac8",
+        "sourceTitle": "一轮事件",
+        "heading": "【新闻22】",
+        "text": "S&D 联合会宣布十小时工作制，上条或为误报。",
+        "use": "机构改口：后续用新声明否认上条，保留已经刊出的矛盾。",
+        "status": "style_only_not_world_fact",
+        "priorContext": [
+          {
+            "sourceId": "3e9afa12-4939-819c-a638-cdde602faac8",
+            "sourceTitle": "一轮事件",
+            "heading": "【新闻21】",
+            "text": "S＆D 联合会修订地方法规，规定工人每日最高劳动时间为２０小时，其领导人宣称“有效改善了工人生活”"
+          }
+        ]
+      },
+      {
+        "id": "news-style-09",
+        "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+        "sourceTitle": "二轮事件",
+        "heading": "【新闻131】",
+        "text": "青筝办公室为了限制SD 联合会发展对其发起强制收购工厂。SD 联合会最初开价一个工厂12 吨魔石，是原市场价的六倍，后来经过多轮谈判，青筝办公室以2.3 吨魔石一个工厂拿下15 家工厂。",
+        "use": "利益与结果：谈判前后价格、数量和所有权变动构成报道主体。",
+        "status": "style_only_not_world_fact"
+      },
+      {
+        "id": "news-style-10",
+        "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+        "sourceTitle": "二轮事件",
+        "heading": "【新闻122】",
+        "text": "SD 联合会开始分裂为鑫道派团结部，鑫道派联合部，鑫酱派超人部，鑫酱派正义部，以及中间前进派五部分。报纸评论，“就好像一把椅子，裂成了四条腿加一个木板。”",
+        "use": "具象短评：先交代组织分裂结果，紧接一个对应五部分的简短比喻。",
+        "status": "style_only_not_world_fact"
+      },
+      {
+        "id": "news-style-11",
+        "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+        "sourceTitle": "二轮事件",
+        "heading": "【新闻138】",
+        "text": "钢铁与硝化品物价上涨。",
+        "use": "物价短讯：已有公共市场变化，一句即可，不补人物、缘由或总结。",
+        "status": "style_only_not_world_fact"
+      },
+      {
+        "id": "news-style-12",
+        "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+        "sourceTitle": "二轮事件",
+        "heading": "【新闻139】",
+        "text": "SD 联合会迎来全新的招人狂潮。劳动力市场极度紧缺。",
+        "use": "就业短讯：延续既有招聘竞争，用劳动力短缺交代新增公共后果。",
+        "status": "style_only_not_world_fact",
+        "priorContext": [
+          {
+            "sourceId": "3e9afa12-4939-8151-9d73-e64fce6d9e92",
+            "sourceTitle": "二轮事件",
+            "heading": "【新闻128】",
+            "text": "张岩办公室与姜霞办公室同时在火云会区域大量招聘员工，一时劳动力供不应求。在火云会形成了本土劳动力交易市场。"
+          }
+        ]
+      }
+    ],
+    "sourceIds": [
+      "3e9afa12-4939-819c-a638-cdde602faac8",
+      "3e9afa12-4939-8151-9d73-e64fce6d9e92"
+    ],
+    "status": "style_only_not_world_fact"
+  },
+  "constraints": [
+    {
+      "id": "law-unified",
+      "text": "三重城墙内统一法律；地方失控作为执法差异，不生成地区特殊法。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "budget-scarcity",
+      "text": "每次警务、军事、司法行动先验证本组织实际人员、预算与辖区；未给定数值保留未设定，不凭头衔无限调用。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.7总司令部；1.8中央警署",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "office-links",
+      "text": "兼任职位绑定同一持有人；现任姓名为空；更替应更新兼任关系。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.2神都大学",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "no-admin-university-appointment",
+      "text": "行政院不可直接任命神都大学校长。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.2神都大学",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "education-scope",
+      "text": "教育考试院只处理大学升学与职业考试，不凭空运行小升初、初升高统考。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.4教育考试院",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "central-bank-scope",
+      "text": "央行企业与宏观业务和居民金融业务分开。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.5中央银行",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "known-monopolies",
+      "text": "水、电、钢、建材、粮食供应与物流的冲突可按既有节点推演；所有权仅保留明文关系。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.15鑫投资控股公司总部",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "secret-holder-explicit",
+      "text": "落梅起源秘密仅保存在主持/保密知识中；未指明具体知情人前，不给落梅全员、学者或教团自动知晓。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.2.1落梅军工",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "report-vs-truth",
+      "text": "公开新闻、组织内部实验事实和具体实证资料分层；读到报纸不会自动掌握实验全貌。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.7神都大学医学研究院",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "legend-library",
+      "text": "白色图书馆全部描述按古书传说入库，不默认可达、实时可查或已获证实。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.3白色图书馆",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "relic-unknown-use",
+      "text": "考古物件、古代用途传说和现世启动能力分开；遗物不能自动变可用神器。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.6珍宝馆",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "market-claims",
+      "text": "市场购买的档案、情报、魔法物品保留真伪待核，发现证据后才能提升知识等级。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.4.1.1赚赚旧货市场",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "frog-emotion",
+      "text": "奶蛙的大笑不能单独推断情绪；人类心智保留问题作为争论，不替作者裁定。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "4.2奶蛙活动区",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "dead-historical",
+      "text": "明确死亡人物不直接生成当前活人；历史创始人不自动接任现职。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.19魔法少女教会",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "district-baize",
+      "text": "白泽区长全民选举，其他区长按行政院委派的原文差异处理。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3白泽区",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "fire-service",
+      "text": "秋月执行现场收费和绝不临场涨价的经营承诺；收费额度另设，不能编造固定价。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.1.5秋月私人灭火公司",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "no-inspiration-auto-canon",
+      "text": "灵感页不得因被抓取就成为当下事实、NPC秘密或正式历史；地图已独立采用者以地图引用为准。",
+      "sourceId": "3f3afa12-4939-8001-b759-f5fa27d3ea48",
+      "heading": "灵感",
+      "status": "runtime_rule_derived_from_source"
+    },
+    {
+      "id": "unknown-map-space",
+      "text": "地图空白仅表示未绘出重要点，不能按地图空白推断无居民、无商店或无学校。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "开篇地图说明",
+      "status": "runtime_rule_derived_from_source"
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "district-count",
+      "question": "行政区总数以“内城1区＋中城12区”还是开篇“十个行政区”为准？",
+      "handling": "按具名区保留，不启动依赖总数的规则。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464"
+    },
+    {
+      "id": "white-sheep-alias",
+      "question": "白羊派与白羊会是否同一势力的两种称呼？",
+      "handling": "保留两称并标记疑似同义，不新增第二个完整组织。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464"
+    },
+    {
+      "id": "dragon-generalization",
+      "question": "“所有人类深恶痛绝”是社会主流观点，还是教团共存主张有其他解释？",
+      "handling": "保留仇视的主流背景和教团明确共存立场，不给每个人强制同样信念。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464"
+    },
+    {
+      "id": "city-access",
+      "question": "城外通行由谁审批，允许哪些例外？内中外城之间分别有什么限制？",
+      "handling": "通行不自由作为事实；不新增通行证价、机构和规则。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464"
+    },
+    {
+      "id": "origin-causality",
+      "question": "灵感中的红骷髅、趁说博士及核末世是否采纳；如采纳，如何与落梅起源秘密衔接？",
+      "handling": "仅落梅起源为正式秘密，灵感隔离。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464"
+    },
+    {
+      "id": "current-cast",
+      "question": "本轮是否需要创建现任市长、鑫董事长、神都校长等具名人设？若需要，请给姓名或授权创作。",
+      "handling": "先使用未具名职位，不绑定鑫哥、岳鑫、曹卫东等历史/灵感人物。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464"
+    },
+    {
+      "id": "spelling",
+      "question": "正文朱江/标题珠江、深度/神都、Infsphere/Infosphere是否均为笔误？",
+      "handling": "以正式标题为检索名，原引文保留；不批量改 Notion。",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464"
+    }
+  ],
+  "historicalCharacterIds": [
+    "tkc-wang-shixue",
+    "tkc-zhengyu-emperor",
+    "tkc-yan-qiujun",
+    "tkc-cao-weidong",
+    "tkc-xin-ge",
+    "tkc-lu-xuanfei",
+    "tkc-chihaya-aishoko",
+    "tkc-zhang-xuefeng",
+    "tkc-li-wenya",
+    "tkc-ma-baoguo",
+    "tkc-former-president",
+    "tkc-former-executive-dean",
+    "tkc-medical-graduate",
+    "tkc-wisdom-goddess"
+  ],
+  "relationships": [
+    {
+      "from": "company-xin",
+      "to": "faction-conservative",
+      "text": "董事长常年兼任党魁",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.15鑫投资控股公司总部"
+    },
+    {
+      "from": "faction-conservative",
+      "to": "faction-labour",
+      "text": "议会对立",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.1咨政会"
+    },
+    {
+      "from": "org-university",
+      "to": "faction-shendu",
+      "text": "校长兼任党魁",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.2神都大学"
+    },
+    {
+      "from": "org-university",
+      "to": "org-education",
+      "text": "校长兼任院长",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.2神都大学"
+    },
+    {
+      "from": "org-university",
+      "to": "org-treasury-museum",
+      "text": "出资建设并由校长兼任馆长",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.1.6珍宝馆"
+    },
+    {
+      "from": "company-xin",
+      "to": "org-executive",
+      "text": "行政院有时向公司借贷",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.15鑫投资控股公司总部"
+    },
+    {
+      "from": "company-xin",
+      "to": "company-lei",
+      "text": "下属公司",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.7.1磊土木承包公司总部"
+    },
+    {
+      "from": "company-xin",
+      "to": "company-miao",
+      "text": "下属公司",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.12.2淼自来水公司"
+    },
+    {
+      "from": "company-xin",
+      "to": "company-xinle-bank",
+      "text": "下属银行与投资放贷渠道",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.10.5鑫乐银行总部"
+    },
+    {
+      "from": "company-xin",
+      "to": "company-xinge-hospital",
+      "text": "创立私人医院",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.21鑫格医院"
+    },
+    {
+      "from": "company-luomei",
+      "to": "company-xin",
+      "text": "明确不存在控股关系",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.2.1落梅军工"
+    },
+    {
+      "from": "faction-magical-girls",
+      "to": "org-arts",
+      "text": "多数成员重叠并利益输送",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.19魔法少女教会"
+    },
+    {
+      "from": "faction-magical-girls",
+      "to": "org-wenya",
+      "text": "资助与教团科研教育节点",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.20文亚书院"
+    },
+    {
+      "from": "faction-magical-girls",
+      "to": "school-lily",
+      "text": "办学",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3.3百合女校"
+    },
+    {
+      "from": "school-lily",
+      "to": "org-wenya",
+      "text": "优秀学生隔离深造",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3.3百合女校"
+    },
+    {
+      "from": "org-medical",
+      "to": "org-dragon-research",
+      "text": "合作并配合人体实验",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.3.1神都大学奶龙研究院"
+    },
+    {
+      "from": "faction-huoyun",
+      "to": "org-executive",
+      "text": "配合内城政府征税，不等同隶属",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "3.4火云会总部"
+    },
+    {
+      "from": "org-publisher",
+      "to": "org-medical",
+      "text": "报纸多次揭露人体实验",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "1.7神都大学医学研究院"
+    },
+    {
+      "from": "company-qihai",
+      "to": "school-lily",
+      "text": "供应招牌校服",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.11.1七海纺织公司"
+    },
+    {
+      "from": "npc-li-wenya",
+      "to": "npc-ma-baoguo",
+      "text": "朋友",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.4.1.3武德武馆"
+    },
+    {
+      "from": "npc-wang-zijue",
+      "to": "npc-wang-zitong",
+      "text": "兄妹，共建孤儿院",
+      "sourceId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+      "heading": "2.9.1珠江孤儿院"
+    }
+  ]
+}

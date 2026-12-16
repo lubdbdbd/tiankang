@@ -1,0 +1,64 @@
+{
+  "arkcli": {
+    "version": "1.0.23",
+    "url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/psjryh/ljhwZthlaukjlkulzlp/prod/1.0.23/arkcli-1.0.23-linux-amd64",
+    "fallbackUrl": "https://github.com/volcengine/ark-cli/releases/download/v1.0.23/arkcli-1.0.23-linux-amd64",
+    "sha256": "902c3920cc2fb0dacbbe9e86ed39dcb8c92854022461e92882b9a2e818b05023"
+  },
+  "pillow": {
+    "3.6": {
+      "version": "8.4.0",
+      "filename": "Pillow-8.4.0-cp36-cp36m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/ea/0f/2fa195c2d8c6fe0b3dc2df5fc6ac6b8dbd005ea30aaa0fa43eca88b8c664/Pillow-8.4.0-cp36-cp36m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "25a49dc2e2f74e65efaa32b153527fc5ac98508d502fa46e74fa4fd678ed6645"
+    },
+    "3.7": {
+      "version": "9.5.0",
+      "filename": "Pillow-9.5.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/37/95/48565d6beb34deaacda1543b515dab9479b8fa8b9046703fd08ad447ddfe/Pillow-9.5.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "2dfaaf10b6172697b9bceb9a3bd7b951819d1ca339a5ef294d1f1ac6d7f63270"
+    },
+    "3.8": {
+      "version": "10.4.0",
+      "filename": "pillow-10.4.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/84/4c/69bbed9e436ac22f9ed193a2b64f64d68fcfbc9f4106249dc7ed4889907b/pillow-10.4.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "7a8d4bade9952ea9a77d0c3e49cbd8b2890a399422258a77f357b9cc9be8d680"
+    },
+    "3.9": {
+      "version": "11.3.0",
+      "filename": "pillow-11.3.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/5e/c6/1a230ec0067243cbd60bc2dad5dc3ab46a8a41e21c15f5c9b52b26873069/pillow-11.3.0-cp39-cp39-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "6359a3bc43f57d5b375d1ad54a0074318a0844d11b76abccf478c37c986d3cfc"
+    },
+    "3.10": {
+      "version": "12.0.0",
+      "filename": "pillow-12.0.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/c1/09/4de7cd03e33734ccd0c876f0251401f1314e819cbfd89a0fcb6e77927cc6/pillow-12.0.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "c7b2a63fd6d5246349f3d3f37b14430d73ee7e8173154461785e43036ffa96ca"
+    },
+    "3.11": {
+      "version": "12.0.0",
+      "filename": "pillow-12.0.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/4f/89/63427f51c64209c5e23d4d52071c8d0f21024d3a8a487737caaf614a5795/pillow-12.0.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "5269cc1caeedb67e6f7269a42014f381f45e2e7cd42d834ede3c703a1d915fe3"
+    },
+    "3.12": {
+      "version": "12.0.0",
+      "filename": "pillow-12.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/88/e1/9098d3ce341a8750b55b0e00c03f1630d6178f38ac191c81c97a3b047b44/pillow-12.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "82240051c6ca513c616f7f9da06e871f61bfd7805f566275841af15015b8f98d"
+    },
+    "3.13": {
+      "version": "12.0.0",
+      "filename": "pillow-12.0.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/ea/94/8fad659bcdbf86ed70099cb60ae40be6acca434bbc8c4c0d4ef356d7e0de/pillow-12.0.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "a6597ff2b61d121172f5844b53f21467f7082f5fb385a9a29c01414463f93b07"
+    },
+    "3.14": {
+      "version": "12.0.0",
+      "filename": "pillow-12.0.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/c7/33/5425a8992bcb32d1cb9fa3dd39a89e613d09a22f2c8083b7bf43c455f760/pillow-12.0.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "f13711b1a5ba512d647a0e4ba79280d3a9a045aaf7e0cc6fbe96b91d4cdf6b0c"
+    }
+  }
+}

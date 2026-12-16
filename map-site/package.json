@@ -1,0 +1,16 @@
+{
+  "name": "tiankang-map",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local interactive map with validated, versioned building data",
+  "scripts": {
+    "start": "python server.py --game --game-budget 200 --game-budget-approval user-20261021-200",
+    "validate": "python scripts/manage.py validate",
+    "build": "python scripts/build.py",
+    "test": "python -m unittest discover -s tests -v && npm run test:frontend",
+    "test:frontend": "node --test tests/test_request_id.cjs tests/test_frontend_components.cjs tests/test_place_references.cjs tests/test_workspace_navigation.cjs tests/test_place_characters.cjs tests/test_game_frontend.cjs tests/test_admin_frontend.cjs tests/test_map_editor.cjs tests/test_map_layers.cjs tests/test_map_activity.cjs tests/test_prose.cjs tests/test_place_window.cjs tests/test_replay_frontend.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

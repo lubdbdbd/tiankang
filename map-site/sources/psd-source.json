@@ -1,0 +1,28 @@
+{
+  "file": "地图.psd",
+  "sha256": "8ecd9de8fd0b4b193bf731ac29536a55d4b40261c506e3f0489542fecd2f55cb",
+  "modifiedAt": "2026-10-11T17:37:08.727402+00:00",
+  "bytes": 38823635,
+  "psdVersion": 1,
+  "channels": 3,
+  "bitDepth": 8,
+  "colorMode": "RGB",
+  "iccProfile": "sRGB IEC61966-2.1",
+  "metadataFile": "data/psd-layers.json",
+  "conversionScript": "scripts/convert_map.py",
+  "software": {
+    "Pillow": "13.0.0",
+    "psd-tools": "1.10.9"
+  },
+  "conversion": {
+    "source": "Photoshop embedded merged composite",
+    "nativeResolutionLossless": true,
+    "nativeTilesPixelVerified": 400,
+    "lowerLevelsResampling": "Lanczos",
+    "sourceLabelsEmbedded": true,
+    "editableOverlayCoordinates": "PSD document pixels, top-left origin",
+    "originalPsdPreserved": true
+  },
+  "tileCount": 548,
+  "generatedAt": "2026-10-19T15:15:51.638556+00:00"
+}

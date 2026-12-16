@@ -1,0 +1,12 @@
+{
+  "model": "deepseek-flash",
+  "modelVersion": "DeepSeek-V4.1-Flash-1017",
+  "currency": "CNY",
+  "unitTokens": 1000000,
+  "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "verifiedAt": "2026-10-21",
+  "peak": { "input": 2, "cacheRead": 0.04, "cacheWrite": 2, "output": 8 },
+  "offPeak": { "input": 1, "cacheRead": 0.02, "cacheWrite": 1, "output": 4 },
+  "peakBeijingHours": [[9, 12], [14, 18]],
+  "holidayPolicy": "Without an explicitly configured holiday calendar, use the weekday peak rate conservatively."
+}

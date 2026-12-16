@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "places": {
+    "tk-012": {"type": "recruitment", "title": "招募"},
+    "tk-065": {"type": "recruitment", "title": "招募"},
+    "tk-050": {"type": "recruitment", "title": "招募"},
+    "tk-003": {
+      "type": "assembly",
+      "title": "政党列席",
+      "parties": [
+        {"id": "conservative", "name": "保守党", "seats": 25, "color": "#355b50"},
+        {"id": "labour", "name": "工党", "seats": 17, "color": "#af624b"},
+        {"id": "magical", "name": "魔法少女教团", "seats": 5, "color": "#8a779a"},
+        {"id": "union", "name": "神都联合会", "seats": 2, "color": "#ad883c"}
+      ]
+    }
+  }
+}

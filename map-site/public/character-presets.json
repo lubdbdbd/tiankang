@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 2,
+  "sourcePageId": "3f6afa12-4939-8063-b8d7-c124bd8fd464",
+  "characters": [
+    {
+      "id": "tkc-zhang-wei",
+      "name": "张伟",
+      "hint": "老张事务所创办人，曾长期混迹街头，擅长靠人脉和经验办证、找人、讨债等“一切帮办”。",
+      "group": "优先写作",
+      "source": "§2.4.1.5 老张事务所",
+      "placeIds": [
+        "tk-061"
+      ]
+    },
+    {
+      "id": "tkc-wang-zijue",
+      "name": "王梓珏",
+      "hint": "王氏兄妹之一，与王梓桐共同创办珠江孤儿院。",
+      "group": "优先写作",
+      "source": "§2.9.1 珠江孤儿院",
+      "placeIds": [
+        "tk-080"
+      ]
+    },
+    {
+      "id": "tkc-wang-zitong",
+      "name": "王梓桐",
+      "hint": "王氏兄妹之一，与王梓珏共同收留孤儿，安排寄宿教育，并接受校友反哺和内城捐助。",
+      "group": "优先写作",
+      "source": "§2.9.1 珠江孤儿院",
+      "placeIds": [
+        "tk-080"
+      ]
+    },
+    {
+      "id": "tkc-dongyong-guaige",
+      "name": "冬泳怪鸽",
+      "hint": "著名运动员、怪鸽游泳协会创办人，每年春天亲自带领粉丝绕城游泳。",
+      "group": "优先写作",
+      "source": "§3.1 怪鸽游泳协会",
+      "placeIds": [
+        "tk-104"
+      ]
+    },
+    {
+      "id": "tkc-qian-ge",
+      "name": "乾哥",
+      "hint": "乾哥养鸡场运营者，使用工业化养鸡技术。",
+      "group": "优先写作",
+      "source": "§3.3 乾哥养鸡场",
+      "placeIds": [
+        "tk-106"
+      ]
+    },
+    {
+      "id": "tkc-mayor",
+      "name": "天康城市长",
+      "hint": "全民一人一票选出，管辖行政院；负责全城行政。",
+      "group": "优先写作",
+      "source": "§1.1.1 咨政会、§1.1.2 行政院",
+      "placeIds": [
+        "tk-004",
+        "tk-003"
+      ]
+    },
+    {
+      "id": "tkc-shendu-president",
+      "name": "神都大学现任校长",
+      "hint": "兼任教育考试院院长、神都联合会党魁、咨政会议员、珍宝馆馆长及最高科研机构掌管者；由校内机构推举、竞争产生。",
+      "group": "优先写作",
+      "source": "§1.1.4、§1.1.6、§1.2 神都大学",
+      "placeIds": [
+        "tk-011",
+        "tk-006",
+        "tk-008",
+        "tk-003"
+      ]
+    },
+    {
+      "id": "tkc-xin-chair",
+      "name": "鑫公司现任董事长",
+      "hint": "兼任保守党党魁；按现有25席多数及议长产生办法，同时担任咨政会议长。议员身份计入保守党席位。",
+      "group": "优先写作",
+      "source": "§1.1.1 咨政会、§1.15 鑫投资控股公司总部",
+      "placeIds": [
+        "tk-024",
+        "tk-003"
+      ]
+    },
+    {
+      "id": "tkc-central-bank-governor",
+      "name": "中央银行行长",
+      "hint": "主管宏观调节、投资发放、企业贷款。",
+      "group": "优先写作",
+      "source": "§1.1.5 中央银行",
+      "placeIds": [
+        "tk-007"
+      ]
+    },
+    {
+      "id": "tkc-huayu-owner",
+      "name": "华育宾馆老板",
+      "hint": "在宾馆底层开设酒吧，为教授、学生与各路人士提供集会场地。",
+      "group": "优先写作",
+      "source": "§1.3 华育宾馆",
+      "placeIds": [
+        "tk-012"
+      ]
+    },
+    {
+      "id": "tkc-aimu-owner",
+      "name": "爱慕老书店老板",
+      "hint": "每天在门口展示新书信息，坐摇椅等顾客；保留旧木楼风格。",
+      "group": "优先写作",
+      "source": "§2.10.1.5 爱慕老书店",
+      "placeIds": [
+        "tk-089"
+      ]
+    },
+    {
+      "id": "tkc-magic-book-professor",
+      "name": "发现上古魔法书的教授",
+      "hint": "曾在爱慕老书店找到上古魔法书，使书店爆红并迁到西楼商圈。",
+      "group": "优先写作",
+      "source": "§2.10.1.5 爱慕老书店",
+      "placeIds": [
+        "tk-089",
+        "tk-057",
+        "tk-011"
+      ]
+    },
+    {
+      "id": "tkc-baize-governor",
+      "name": "白泽区现任区长",
+      "hint": "通过本区全民一人一票产生，与其他区由行政院委派的产生方式不同。",
+      "group": "优先写作",
+      "source": "§2.3 白泽区",
+      "placeIds": [
+        "tk-051"
+      ]
+    },
+    {
+      "id": "tkc-yanhe-governor",
+      "name": "言和区现任区长",
+      "hint": "接手后海中心烂尾后的区政府，面对财政与公共服务瘫痪。",
+      "group": "优先写作",
+      "source": "§2.6.2 言和区官署",
+      "placeIds": [
+        "tk-071",
+        "tk-069"
+      ]
+    },
+    {
+      "id": "tkc-yanhe-construction",
+      "name": "言和区现任土建负责人",
+      "hint": "言和区官署日常办公只有二十几人，包含区长、税务、土建负责人和几个秘书。",
+      "group": "优先写作",
+      "source": "§2.6.2 言和区官署",
+      "placeIds": [
+        "tk-071"
+      ]
+    },
+    {
+      "id": "tkc-orphanage-scholar",
+      "name": "珠江孤儿院状元校友",
+      "hint": "出身珠江孤儿院，考中状元后被神都大学录取，一时传为美谈。",
+      "group": "优先写作",
+      "source": "§2.9.1 珠江孤儿院",
+      "placeIds": [
+        "tk-080",
+        "tk-011"
+      ]
+    },
+    {
+      "id": "tkc-xin-ceo-detainee",
+      "name": "后海中心案中被捕的鑫公司CEO",
+      "hint": "事件发生时任鑫公司CEO，曾与言和区区长关系密切，承诺巨额投资，资金链断裂后被捕入狱。",
+      "group": "优先写作",
+      "source": "§2.6 言和区",
+      "placeIds": [
+        "tk-024",
+        "tk-070",
+        "tk-069"
+      ]
+    },
+    {
+      "id": "tkc-yanhe-former-governor",
+      "name": "后海中心案中被撤职的言和区前区长",
+      "hint": "与鑫公司CEO合作推动后海中心项目，项目失败后被撤职，旧官署一众贪污成员被查办。",
+      "group": "优先写作",
+      "source": "§2.6、§2.6.2 言和区官署",
+      "placeIds": [
+        "tk-071",
+        "tk-070",
+        "tk-069"
+      ]
+    },
+    {
+      "id": "tkc-supreme-judge",
+      "name": "最高法官",
+      "hint": "平时与几位最高法官和下属秘书在法园办公。",
+      "group": "优先写作",
+      "source": "§1.1.3",
+      "implied": true,
+      "placeIds": [
+        "tk-005"
+      ]
+    },
+    {
+      "id": "tkc-labour-leader",
+      "name": "工党负责人",
+      "hint": "工党主张改变选区，取消内、中、外城之间的限制。",
+      "group": "优先写作",
+      "source": "§1.1.1",
+      "implied": true,
+      "placeIds": [
+        "tk-003"
+      ]
+    },
+    {
+      "id": "tkc-church-leader",
+      "name": "魔法少女教团现任负责人",
+      "hint": "教团开展宗教、教育与文艺活动，在咨政会拥有5席。",
+      "group": "优先写作",
+      "source": "§1.1.1、§1.19",
+      "implied": true,
+      "placeIds": [
+        "tk-030",
+        "tk-003"
+      ]
+    },
+    {
+      "id": "tkc-commander",
+      "name": "总司令部指挥官",
+      "hint": "总司令部长期缺员、经费不足，仍有想与奶龙作战的人。",
+      "group": "优先写作",
+      "source": "§1.1.7",
+      "implied": true,
+      "placeIds": [
+        "tk-009"
+      ]
+    },
+    {
+      "id": "tkc-police-chief",
+      "name": "中央警署负责人",
+      "hint": "中央警署承担报警、救火、急救，并管理各区警署。",
+      "group": "优先写作",
+      "source": "§1.8",
+      "implied": true,
+      "placeIds": [
+        "tk-017"
+      ]
+    },
+    {
+      "id": "tkc-huoyun-leader",
+      "name": "火云会现任社长",
+      "hint": "火云会主导外城秩序，配合政府征税，供给粮食和原料。",
+      "group": "优先写作",
+      "source": "§3.4",
+      "implied": true,
+      "placeIds": [
+        "tk-107"
+      ]
+    },
+    {
+      "id": "tkc-wang-shixue",
+      "name": "王诗雪",
+      "hint": "上古人物；珍宝馆收藏其头颅及《诗雪生平》。已故。",
+      "group": "历史与传说",
+      "source": "§1.1.6 珍宝馆",
+      "placeIds": [
+        "tk-008"
+      ]
+    },
+    {
+      "id": "tkc-zhengyu-emperor",
+      "name": "徵羽皇帝",
+      "hint": "上古统治者，让·巴尔号在其在位时遗弃；天康博物馆介绍其时代。属于历史人物。",
+      "group": "历史与传说",
+      "source": "§1.1.6 珍宝馆、§2.1.1.2 天康博物馆",
+      "placeIds": [
+        "tk-008",
+        "tk-039"
+      ]
+    },
+    {
+      "id": "tkc-yan-qiujun",
+      "name": "闫秋君",
+      "hint": "传说中永乐神殿的建造者，与奶龙作战时失去一只眼球；眼球现藏珍宝馆。存续待定。",
+      "group": "历史与传说",
+      "source": "§1.1.6 珍宝馆",
+      "placeIds": [
+        "tk-008",
+        "tk-109"
+      ]
+    },
+    {
+      "id": "tkc-cao-weidong",
+      "name": "曹卫东",
+      "hint": "历史学家，曾任淄川中学教师，晚年在卫东寺出家，主张消灭奶龙、解放人类。其思想影响白羊派。",
+      "group": "历史与传说",
+      "source": "§1.6 卫东寺",
+      "placeIds": [
+        "tk-015",
+        "tk-013"
+      ]
+    },
+    {
+      "id": "tkc-xin-ge",
+      "name": "鑫哥",
+      "hint": "约一百多年前创办鑫投资控股公司的先贤，也是华亭寺常演唱诗班诗歌的作者。",
+      "group": "历史与传说",
+      "source": "§1.9 华亭寺、§2.1.1.3 萱菲赛马场",
+      "placeIds": [
+        "tk-024",
+        "tk-018",
+        "tk-040"
+      ]
+    },
+    {
+      "id": "tkc-lu-xuanfei",
+      "name": "陆萱菲",
+      "hint": "鑫哥的第一任妻子，萱菲赛马公司以她命名。属于创办史人物，存续待定。",
+      "group": "历史与传说",
+      "source": "§2.1.1.3 萱菲赛马场",
+      "placeIds": [
+        "tk-040"
+      ]
+    },
+    {
+      "id": "tkc-chihaya-aishoko",
+      "name": "千早爱祥子",
+      "hint": "女性魔法师，114年前创建魔法少女教会。",
+      "group": "历史与传说",
+      "source": "§1.19 魔法少女教会",
+      "placeIds": [
+        "tk-030"
+      ]
+    },
+    {
+      "id": "tkc-zhang-xuefeng",
+      "name": "章雪风",
+      "hint": "推动教团以补课机构扩大影响的重要人物；与医学研究生比赛跑步时心脏猝死。教堂屋顶保留其头像。已故。",
+      "group": "历史与传说",
+      "source": "§1.19 魔法少女教会",
+      "placeIds": [
+        "tk-030"
+      ]
+    },
+    {
+      "id": "tkc-li-wenya",
+      "name": "李文亚",
+      "hint": "活跃于50年前的教团先知、文亚书院创办人，批评学术机构脱离群众。现今书院纪念他却回避其原文。",
+      "group": "历史与传说",
+      "source": "§1.20 文亚书院",
+      "placeIds": [
+        "tk-031",
+        "tk-030"
+      ]
+    },
+    {
+      "id": "tkc-ma-baoguo",
+      "name": "马保国",
+      "hint": "李文亚的好友、武德武馆创办人。武馆如今每天举办比武和武术表演。",
+      "group": "历史与传说",
+      "source": "§2.4.1.3 武德武馆",
+      "placeIds": [
+        "tk-059"
+      ]
+    },
+    {
+      "id": "tkc-former-president",
+      "name": "参观法园的某任神都大学校长",
+      "hint": "参观法园后感叹“应该让最高法官付费上班”。",
+      "group": "历史与传说",
+      "source": "§1.1.3 司法院",
+      "placeIds": [
+        "tk-005",
+        "tk-011"
+      ]
+    },
+    {
+      "id": "tkc-former-executive-dean",
+      "name": "某任行政院院长",
+      "hint": "曾评价徵羽出版社“too young too simple, some times naive”。",
+      "group": "历史与传说",
+      "source": "§1.5 徵羽出版社",
+      "placeIds": [
+        "tk-004",
+        "tk-014"
+      ]
+    },
+    {
+      "id": "tkc-medical-graduate",
+      "name": "与章雪风赛跑的医学研究生",
+      "hint": "曾指出章雪风嘴唇发紫、需要看医生，随后接受其绕内城城墙一圈的赛跑挑战。",
+      "group": "历史与传说",
+      "source": "§1.19 魔法少女教会",
+      "placeIds": [
+        "tk-016",
+        "tk-030"
+      ]
+    },
+    {
+      "id": "tkc-wisdom-goddess",
+      "name": "白色图书馆的智慧女神",
+      "hint": "相传管理着记载人类全部知识的白色图书馆。",
+      "group": "历史与传说",
+      "source": "§4.3",
+      "implied": true,
+      "placeIds": [
+        "tk-115"
+      ]
+    }
+  ],
+  "revision": 2,
+  "updatedAt": "2026-10-20T17:05:12.788Z"
+}

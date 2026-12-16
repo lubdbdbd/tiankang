@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>天康地图 · 本地诊断</title>
+<style>
+:root{font:14px/1.65 system-ui,"Microsoft YaHei",sans-serif;color:#233b32;background:#f2f4ed}*{box-sizing:border-box}body{margin:0;padding:24px}main{max-width:1440px;margin:auto}h1{margin:0 0 12px;font-size:24px}p{max-width:1000px;margin:8px 0;color:#52665b}.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:18px 0}button{font:inherit;padding:9px 16px;border:1px solid #bccabb;border-radius:5px;color:#233b32;background:#fff;cursor:pointer}button.primary{background:#30584d;color:white;border-color:#30584d}button:disabled{opacity:.5;cursor:wait}input{width:78px;font:inherit;padding:5px;border:1px solid #bccabb;border-radius:3px}.status{padding:12px 16px;border:1px solid #ced7c9;border-radius:5px;background:white;margin:14px 0}.frame-shell{overflow:auto;border:1px solid #b7c4b1;border-radius:6px;background:#dce2d6;min-height:180px}iframe{display:block;border:0;width:1440px;height:900px;background:white}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#142c24;color:#dcebdc;padding:20px;border-radius:6px;font:12px/1.55 ui-monospace,Consolas,monospace;max-height:900px;overflow:auto}details{margin:18px 0}a{color:#30584d}small{color:#667c6e}.error{color:#a33e2d}@media(max-width:700px){body{padding:14px}h1{font-size:21px}}
+</style>
+</head>
+<body><main>
+<h1>天康地图 · 本地自测</h1>
+<p>此页通过同源 iframe 运行当前网站，只读取资源并修改临时页面状态，不保存建筑、不访问外部网站。没有应用入口或生产操作。</p>
+<p><strong>合成 PointerEvent 只验证事件处理逻辑，不等于真机触摸、系统手势或浏览器命中测试。</strong>手机阶段使用 390 × 844 的 iframe；仍需真人在手机上检查拖动、双指和阅读体验。图片存在性通过 HEAD 验证，原图视觉忠实度另行对照。</p>
+<div class="controls"><button id="run" class="primary">运行全部自测</button><button id="run-mobile">只跑手机阶段</button><button id="download" disabled>下载 JSON 结果</button><label>预期资料 <input id="expected-entries" type="number" min="1" value="115"></label><label>预期热点 <input id="expected-anchors" type="number" min="1" value="106"></label><a href="/" target="_blank" rel="noopener">正常打开地图</a></div>
+<div class="status" id="progress" role="status">尚未运行。运行期间请勿操作下方 iframe，以免影响合成事件的结果。</div>
+<div class="frame-shell" id="frame-shell"><iframe id="subject" title="地图自测对象" src="about:blank"></iframe></div>
+<details open><summary>JSON 结果</summary><pre id="results">{"status":"not-run"}</pre></details>
+<small>仅用于本地开发诊断。起始加载完成前的异常由初始化就绪超时、错误横幅及可用资源时间项辅助发现；加载后的运行异常与资源错误持续收集。测试不会将合成事件当作可信用户事件。</small>
+</main>
+<script>
+'use strict';
+const $ = selector => document.querySelector(selector);
+const sleep = ms => new Promise(resolve => setTimeout(resolve,ms));
+const expected = () => ({entries:Number($('#expected-entries').value),anchors:Number($('#expected-anchors').value)});
+let report=null,activeFrame=null,phase='idle';
+
+function publish(){ $('#results').textContent=JSON.stringify(report,null,2); }
+function note(text){ $('#progress').textContent=text; }
+function assert(condition,message,details){if(!condition){const error=new Error(message);error.details=details;throw error;}}
+function normalize(text){return String(text||'').replace(/\s+/gu,'').replace(/↗/g,'');}
+function sourceText(source){return source.split('\n').map(line=>line.trim()).filter(line=>!/^<\/?details(?:\s[^>]*)?>$/.test(line)).map(line=>line.replace(/<[^>]+>/g,'').replace(/^#{1,6}\s+/,'').replace(/^[-*]\s+/,'').replace(/!\[[^\]]*\]\([^)]*\)/g,'').replace(/\[([^\]]+)\]\(https?:\/\/[^\s)]+\)/g,'$1').replace(/\*\*|`/g,'')).join('');}
+async function waitFor(predicate,label,timeout=15000){const start=performance.now();while(performance.now()-start<timeout){const result=predicate();if(result)return result;await sleep(30);}throw new Error('等待超时：'+label);}
+async function frames(win,count=2){for(let i=0;i<count;i++)await new Promise(resolve=>win.requestAnimationFrame(resolve));}
+async function test(name,fn){note(name);const start=performance.now();try{const details=await fn();report.tests.push({name,status:'passed',durationMs:Math.round(performance.now()-start),details});}catch(error){report.tests.push({name,status:'failed',durationMs:Math.round(performance.now()-start),error:error.message,details:error.details||null});}publish();}
+
+function attachErrors(frame,label){
+  const win=frame.contentWindow;
+  win.addEventListener('error',event=>{
+    if(event.target!==win){const target=event.target;report.resourceErrors.push({phase:phase||label,url:target.currentSrc||target.src||target.href||'',tag:target.tagName});}
+    else report.runtimeErrors.push({phase:phase||label,message:event.message,file:event.filename,line:event.lineno,column:event.colno});
+    publish();
+  },true);
+  win.addEventListener('unhandledrejection',event=>{report.runtimeErrors.push({phase:phase||label,type:'unhandledrejection',message:String(event.reason?.stack||event.reason)});publish();});
+}
+async function openFrame(label,width,height){
+  phase=label;const old=$('#subject'),frame=document.createElement('iframe');frame.id='subject';frame.title='地图自测 '+label;frame.style.width=width+'px';frame.style.height=height+'px';
+  old.replaceWith(frame);activeFrame=frame;
+  frame.src='/';
+  const atlas=await waitFor(()=>{
+    try{
+      const doc=frame.contentDocument,win=frame.contentWindow;
+      if(!doc?.querySelector('#map'))return null;
+      const banner=doc.querySelector('.error-banner');if(banner)throw new Error('地图初始化失败：'+banner.textContent.trim());
+      return win.atlas||null;
+    }catch(error){if(error.name==='SecurityError')return null;throw error;}
+  },'同源地图 #map 与 window.atlas 就绪',25000);
+  attachErrors(frame,label);await frames(frame.contentWindow,3);
+  assert(!frame.contentDocument.querySelector('.error-banner'),'地图出现初始化错误横幅');
+  return {frame,win:frame.contentWindow,doc:frame.contentDocument,atlas,map:atlas.map};
+}
+async function resizeFrame(ctx,label,width,height){
+  phase=label;closeDetail(ctx);const previousAtlas=ctx.atlas;ctx.frame.style.width=width+'px';ctx.frame.style.height=height+'px';
+  await frames(ctx.win,3);
+  await waitFor(()=>ctx.win.innerWidth===width&&ctx.win.innerHeight===height&&ctx.map.w===ctx.map.host.clientWidth&&ctx.map.h===ctx.map.host.clientHeight,'响应式尺寸与 ResizeObserver 同步',15000);
+  assert(ctx.win.atlas===previousAtlas,'调整手机尺寸时意外重载了应用');assert(!ctx.doc.querySelector('.error-banner'),'调整尺寸后出现错误横幅');
+  return ctx;
+}
+async function initialContext(){
+  const frame=$('#subject');
+  if(frame.contentDocument?.querySelector('#map')&&frame.contentWindow.atlas){const atlas=frame.contentWindow.atlas;activeFrame=frame;return resizeFrame({frame,win:frame.contentWindow,doc:frame.contentDocument,atlas,map:atlas.map},'desktop',1440,900);}
+  return openFrame('desktop',1440,900);
+}
+function closeDetail(ctx){ctx.doc.dispatchEvent(new ctx.win.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));}
+function settleMap(ctx){ctx.map.set({...ctx.map.target},false);ctx.map.draw(ctx.win.performance.now());}
+function sendPointer(ctx,target,type,id,x,y,pointerType='touch'){
+  target.dispatchEvent(new ctx.win.PointerEvent(type,{bubbles:true,cancelable:true,pointerId:id,pointerType,isPrimary:id===1,clientX:x,clientY:y,button:type==='pointermove'?-1:0,buttons:type==='pointerup'||type==='pointercancel'?0:1}));
+}
+async function withPointerCaptureShim(ctx,operation){
+  const canvas=ctx.map.canvas,descriptor=Object.getOwnPropertyDescriptor(canvas,'setPointerCapture');
+  Object.defineProperty(canvas,'setPointerCapture',{configurable:true,writable:true,value(){}});
+  try{return await operation();}finally{if(descriptor)Object.defineProperty(canvas,'setPointerCapture',descriptor);else delete canvas.setPointerCapture;ctx.map.pointers.clear();ctx.map.dragStart=null;ctx.map.pinch=null;ctx.map.host.classList.remove('dragging');}
+}
+async function settleTiles(ctx,timeout=20000){
+  await waitFor(()=>{ctx.map.schedule();return ctx.map.activeLoads===0&&ctx.map.queue.length===0&&ctx.map.readyTiles===ctx.map.visibleTiles;},'全部当前可见瓦片',timeout);
+  const requests=ctx.map.stats.tileRequests;await sleep(350);assert(ctx.map.stats.tileRequests===requests,'静止视野仍重复请求瓦片',{before:requests,after:ctx.map.stats.tileRequests});
+  assert(ctx.map.activeLoads>=0&&ctx.map.stats.maxActive<=6,'瓦片并发统计异常',ctx.atlas.diagnostics());
+  assert(ctx.map.cache.size<=128,'瓦片缓存超过128块',ctx.atlas.diagnostics());
+  return ctx.atlas.diagnostics();
+}
+async function checkPhotos(data){
+  const paths=new Set();for(const entry of data.buildings)for(const photo of entry.photos||[])for(const key of ['src','thumbSrc','displaySrc'])if(photo[key])paths.add(photo[key]);
+  for(const photo of data.referenceMaps||[])for(const key of ['src','thumbSrc','displaySrc'])if(photo[key])paths.add(photo[key]);
+  const queue=[...paths],checks=[];let cursor=0;
+  await Promise.all(Array.from({length:6},async()=>{while(cursor<queue.length){const src=queue[cursor++],url=new URL(src,location.href);if(url.origin!==location.origin){checks.push({src,ok:false,error:'外部图片 URL'});continue;}try{const response=await fetch(url,{method:'HEAD',cache:'no-store'});checks.push({src,status:response.status,type:response.headers.get('content-type'),ok:response.ok&&response.headers.get('content-type')?.startsWith('image/')});}catch(error){checks.push({src,ok:false,error:error.message});}}}));
+  report.photoChecks=checks;const failures=checks.filter(check=>!check.ok);assert(!failures.length,'有图片资源不可用',failures);return {resources:checks.length,referenceMaps:data.referenceMaps?.length||0};
+}
+
+async function inspectAllEntries(ctx){
+  const rows=[];
+  for(const entry of ctx.atlas.data.buildings){
+    if(entry.status==='hidden'){rows.push({id:entry.id,status:'hidden',skipped:true});continue;}
+    ctx.atlas.select(entry.id,false);const prose=ctx.doc.querySelector('#detail .prose'),imgs=[...ctx.doc.querySelectorAll('#detail img.detail-image')];
+    const wanted=normalize(sourceText(entry.description)),actual=normalize(prose?.textContent);
+    const photos=imgs.map(img=>img.getAttribute('src')),expectedPhotos=(entry.photos||[]).map(photo=>photo.displaySrc||photo.thumbSrc||photo.src);
+    const row={id:entry.id,name:entry.name,selected:ctx.atlas.selected?.id===entry.id,fullText:actual===wanted,sourceCharacters:wanted.length,renderedCharacters:actual.length,photos:photos.length,photosMatch:JSON.stringify(photos)===JSON.stringify(expectedPhotos)};
+    if(!row.fullText)row.textSample={expected:wanted.slice(0,220),actual:actual.slice(0,220)};
+    rows.push(row);if(rows.length%10===0){note(`逐项核对全文与图片 ${rows.length}/${ctx.atlas.data.buildings.length}`);await frames(ctx.win,1);}
+  }
+  report.entryChecks=rows;const failed=rows.filter(row=>!row.skipped&&(!row.selected||!row.fullText||!row.photosMatch));
+  assert(!failed.length,'部分资料全文或图片呈现不一致',failed);return {checked:rows.filter(row=>!row.skipped).length,hidden:rows.filter(row=>row.skipped).length};
+}
+
+async function placeReferencesCheck(ctx){
+  const rows=[];let occurrences=0,jumps=0;
+  // Chromium throttles rapid history updates. Exercise jumps at a user pace.
+  note('等待浏览器地址更新速率窗口');await sleep(10500);
+  for(const entry of ctx.atlas.data.buildings){
+    if(entry.status==='hidden')continue;
+    ctx.atlas.select(entry.id,false);await sleep(100);
+    const links=[...ctx.doc.querySelectorAll('#detail .prose a[data-place-id]')].map(a=>({text:a.textContent,target:a.dataset.placeId,href:a.getAttribute('href')}));
+    occurrences+=links.length;
+    for(const link of links){const target=ctx.atlas.data.buildings.find(b=>b.id===link.target&&b.status!=='hidden');assert(target&&target.id!==entry.id&&link.href==='#'+target.id,'地点互链目标或地址无效',{source:entry.id,...link});}
+    const targets=[...new Set(links.map(link=>link.target))];
+    for(const target of targets){
+      ctx.atlas.select(entry.id,false);
+      const anchor=ctx.doc.querySelector('#detail .prose a[data-place-id="'+target+'"]');
+      anchor.dispatchEvent(new ctx.win.MouseEvent('click',{bubbles:true,cancelable:true,detail:1,button:0}));
+      const detail=ctx.doc.querySelector('#detail');await sleep(150);
+      assert(ctx.atlas.selected?.id===target&&ctx.win.location.hash==='#'+target,'地点互链没有打开正确资料',{source:entry.id,target,selected:ctx.atlas.selected?.id,hash:ctx.win.location.hash});
+      assert(detail.scrollTop===0&&!ctx.doc.querySelector('.gallery-backdrop'),'跳转后没有从资料顶部阅读或误开图片',{source:entry.id,target,scrollTop:detail.scrollTop});
+      jumps++;
+    }
+    rows.push({id:entry.id,links:links.length,targets});
+    if(rows.length%10===0){note('逐项核对地点互链 '+rows.length+'/'+ctx.atlas.data.buildings.length);await frames(ctx.win,1);}
+  }
+  report.referenceChecks=rows;
+  assert(occurrences>0&&jumps>0,'没有生成地点互链');
+  return {descriptions:rows.length,occurrences,sourceTargetJumps:jumps,allTargetsExist:true,synthetic:true};
+}
+
+async function mobilePlaceReferenceCheck(ctx){
+  ctx.atlas.select('tk-073',false);
+  const anchor=ctx.doc.querySelector('#detail .prose a[data-place-id="tk-024"]');
+  assert(anchor&&anchor.textContent.includes('鑫'),'磊公司缺少鑫公司简称互链');
+  anchor.click();await frames(ctx.win,2);
+  assert(ctx.atlas.selected?.id==='tk-024'&&!ctx.doc.querySelector('.gallery-backdrop'),'手机地点互链失败或误开图片');
+  const heading=ctx.doc.querySelector('#detail h2');
+  assert(ctx.doc.activeElement===heading,'键盘激活链接后焦点未跟随新资料');
+  return {source:'tk-073',target:'tk-024',heading:heading.textContent,scrollTop:ctx.doc.querySelector('#detail').scrollTop,keyboardFocus:true,synthetic:true};
+}
+
+async function inspectAllAnchors(ctx){
+  closeDetail(ctx);ctx.map.reset(false);await frames(ctx.win,3);const rows=[];
+  await withPointerCaptureShim(ctx,async()=>{
+    for(const {b,el} of ctx.map.markers){
+      const r=el.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;
+      el.dispatchEvent(new ctx.win.PointerEvent('pointerenter',{pointerType:'mouse',clientX:x,clientY:y}));
+      const tip=ctx.doc.querySelector('#tooltip'),hover=tip.dataset.id===b.id&&!tip.hidden&&tip.textContent.includes(b.name);
+      el.click();const clicked=ctx.atlas.selected?.id===b.id;
+      const r2=el.getBoundingClientRect(),x2=r2.left+r2.width/2,y2=r2.top+r2.height/2;
+      sendPointer(ctx,el,'pointerdown',1,x2,y2);sendPointer(ctx,ctx.map.canvas,'pointerup',1,x2,y2);
+      rows.push({id:b.id,anchor:b.anchorKey||null,name:b.anchorName||b.name,hover,buttonClick:clicked,pointerClick:ctx.atlas.selected?.id===b.id,picked:ctx.atlas.selected?.id||null});
+      // Keep the two selection/history updates per anchor below Chromium's IPC throttle.
+      await sleep(150);
+      if(rows.length%10===0){note(`逐项核对热点 ${rows.length}/${ctx.map.markers.length}`);await frames(ctx.win,1);}
+    }
+  });
+  report.anchorChecks=rows;const failed=rows.filter(row=>!row.hover||!row.buttonClick||!row.pointerClick);
+  assert(!failed.length,'部分热点悬停或点击未对应正确资料',failed);return {checked:rows.length};
+}
+
+async function gestureChecks(ctx){
+  closeDetail(ctx);ctx.map.reset(false);settleMap(ctx);const bounds=ctx.map.host.getBoundingClientRect(),x=bounds.left+ctx.map.w/2,y=bounds.top+Math.min(200,ctx.map.h/3);
+  return withPointerCaptureShim(ctx,async()=>{
+    let start={...ctx.map.v};sendPointer(ctx,ctx.map.canvas,'pointerdown',1,x,y);sendPointer(ctx,ctx.map.canvas,'pointermove',1,x+65,y+35);sendPointer(ctx,ctx.map.canvas,'pointerup',1,x+65,y+35);
+    assert(Math.abs(ctx.map.v.x-start.x-65)<.01&&Math.abs(ctx.map.v.y-start.y-35)<.01,'单指拖动位移错误');
+    const marker=ctx.map.markers[0]?.el||ctx.map.canvas;start={...ctx.map.v};
+    sendPointer(ctx,marker,'pointerdown',1,x-50,y);sendPointer(ctx,ctx.map.canvas,'pointerdown',2,x+50,y);
+    sendPointer(ctx,ctx.map.canvas,'pointermove',1,x-75,y);sendPointer(ctx,ctx.map.canvas,'pointermove',2,x+75,y);
+    const ratio=ctx.map.v.s/start.s;assert(Math.abs(ratio-1.5)<.005,'热点起手双指1.5倍缩放未生效',{ratio});
+    sendPointer(ctx,ctx.map.canvas,'pointerup',1,x-75,y);sendPointer(ctx,ctx.map.canvas,'pointerup',2,x+75,y);
+    assert(ctx.map.pointers.size===0&&!ctx.map.pinch,'双指结束后手势状态未清理');
+    sendPointer(ctx,marker,'pointerdown',1,x,y);sendPointer(ctx,ctx.map.canvas,'pointercancel',1,x,y);
+    assert(ctx.map.pointers.size===0&&!ctx.map.dragStart&&!ctx.map.pinch,'取消手势后状态未清理');
+    sendPointer(ctx,marker,'pointerdown',1,x-50,y);sendPointer(ctx,ctx.map.canvas,'pointerdown',2,x+50,y);sendPointer(ctx,ctx.map.canvas,'pointercancel',1,x-50,y);sendPointer(ctx,ctx.map.canvas,'pointerup',2,x+50,y);
+    assert(ctx.atlas.selected===null&&ctx.map.pointers.size===0,'双指部分取消后，剩余抬指被误当作点击',{selected:ctx.atlas.selected?.id||null});
+    start={...ctx.map.v};sendPointer(ctx,ctx.map.canvas,'pointerdown',1,x,y);sendPointer(ctx,ctx.map.canvas,'pointermove',1,x+20,y+10);sendPointer(ctx,ctx.map.canvas,'pointerup',1,x+20,y+10);
+    assert(Math.abs(ctx.map.v.x-start.x-20)<.01,'取消后新手势不能拖动');
+    const beforeWheel=ctx.map.target.s;ctx.map.canvas.dispatchEvent(new ctx.win.WheelEvent('wheel',{bubbles:true,cancelable:true,deltaY:-90,clientX:x,clientY:y}));assert(ctx.map.target.s>beforeWheel,'滚轮缩放未生效');
+    ctx.doc.querySelector('#actual').click();settleMap(ctx);assert(Math.abs(ctx.map.v.s-1)<.00001,'1:1按钮未到原图比例');
+    ctx.doc.querySelector('#reset').click();settleMap(ctx);assert(Math.abs(ctx.map.v.s-ctx.map.min)<.00001&&ctx.map.fitted,'复位未恢复全图');
+    return {synthetic:true,pointerCapture:'temporary per-canvas shim restored after test',pinchRatio:ratio,wheel:true,drag:true,cancel:true,partialPinchCancel:true,actual:true,reset:true};
+  });
+}
+
+async function removedControlsCheck(ctx){
+  const entry=ctx.atlas.data.buildings.find(b=>b.status!=='hidden'&&b.anchors?.length>1);
+  assert(entry,'没有可核验多个位置定位的资料');ctx.atlas.select(entry.id,false);
+  const selectors=['#calibrate','#help','#help-dialog','.calibration-panel','#anchor-choice','[data-action="download-patch"]'];
+  const present=selectors.filter(selector=>ctx.doc.querySelector(selector));
+  assert(!present.length,'校准或使用说明功能仍在页面中',present);
+  assert(ctx.doc.querySelectorAll('[data-action="anchor"]').length===entry.anchors.length,'删除校准时丢失了多个位置定位按钮');
+  closeDetail(ctx);return {removedControlsAbsent:true,multiLocationButtons:entry.anchors.length};
+}
+
+async function detailRenderContinuityCheck(ctx){
+  closeDetail(ctx);ctx.map.reset(false);settleMap(ctx);await settleTiles(ctx);await frames(ctx.win,3);
+  assert(ctx.map.preview.complete&&ctx.map.preview.naturalWidth>0,'地图预览尚未加载，无法检测开关详情后的画布内容');
+  const entry=ctx.atlas.data.buildings.find(b=>b.status!=='hidden'&&b.position),samples=[];let pending=null;
+  const observer=new ctx.win.ResizeObserver(()=>{
+    if(!pending)return;
+    const {label,resolve}=pending;pending=null;
+    try{
+      const canvas=ctx.map.canvas,colors=new Set();
+      // Sample the actual backing bitmap during ResizeObserver delivery,
+      // before the next animation frame can hide a one-frame clear.
+      for(let y=0;y<5;y++)for(let x=0;x<6;x++){
+        const pixel=ctx.map.ctx.getImageData(Math.floor((x+.5)*canvas.width/6),Math.floor((y+.5)*canvas.height/5),1,1).data;
+        colors.add([...pixel].join(','));
+      }
+      resolve({label,canvasWidth:canvas.width,hostWidth:ctx.map.host.clientWidth,pixelRatio:ctx.map.dpr,uniqueSampleColors:colors.size,mapWidthSynchronized:ctx.map.w===ctx.map.host.clientWidth});
+    }catch(error){resolve({label,error:error.message});}
+  });
+  observer.observe(ctx.map.host);
+  try{
+    for(let i=0;i<3;i++)for(const opening of [true,false]){
+      const beforeWidth=ctx.map.host.clientWidth,label=(opening?'open-':'close-')+(i+1);
+      const sample=await new Promise((resolve,reject)=>{
+        const timer=setTimeout(()=>{pending=null;reject(new Error('详情开关未产生预期的桌面地图尺寸变化：'+label));},10000);
+        pending={label,resolve:value=>{clearTimeout(timer);resolve(value);}};
+        if(opening)ctx.atlas.select(entry.id,false);else closeDetail(ctx);
+      });
+      assert(!sample.error,'无法读取详情开关时的真实地图画布',sample);
+      assert(sample.hostWidth!==beforeWidth,'桌面详情没有实际改变地图视口，无法验证清空问题',sample);
+      assert(sample.mapWidthSynchronized&&sample.canvasWidth===Math.round(sample.hostWidth*sample.pixelRatio),'详情开关后地图绘制尺寸不同步',sample);
+      assert(sample.uniqueSampleColors>1,'详情开关后画布在下一帧之前仍为空白',sample);
+      samples.push(sample);await frames(ctx.win,2);
+    }
+    return {id:entry.id,transitions:samples,samplingPhase:'ResizeObserver callback before the next animation frame'};
+  }finally{observer.disconnect();pending=null;closeDetail(ctx);}
+}
+
+async function hiddenStateCheck(ctx){
+  const entry=ctx.atlas.data.buildings.find(b=>b.status!=='hidden'),savedStatus=entry.status,savedHash=ctx.win.location.hash;
+  try{entry.status='hidden';closeDetail(ctx);ctx.win.history.replaceState(null,'','#'+entry.id);ctx.atlas.select(ctx.win.location.hash.slice(1));assert(ctx.atlas.selected===null&&ctx.doc.querySelector('#detail').hidden,'隐藏条目仍可通过hash选择入口显示');assert(!ctx.doc.querySelector(`#building-list [data-id="${entry.id}"]`),'隐藏条目仍出现在目录');return {id:entry.id,fixture:'in-memory status change only; same select entry used by initial hash routing',persisted:false};}
+  finally{entry.status=savedStatus;ctx.win.history.replaceState(null,'',ctx.win.location.pathname+savedHash);ctx.atlas.select(entry.id,false);closeDetail(ctx);}
+}
+
+async function focusCheck(ctx){
+  const entry=ctx.atlas.data.buildings.filter(b=>b.position&&b.status!=='hidden').sort((a,b)=>b.description.length-a.description.length)[0];
+  ctx.atlas.select(entry.id);settleMap(ctx);await frames(ctx.win,3);
+  const host=ctx.map.host.getBoundingClientRect(),detail=ctx.doc.querySelector('#detail').getBoundingClientRect(),point={x:host.left+ctx.map.v.x+entry.position.x*ctx.map.v.s,y:host.top+ctx.map.v.y+entry.position.y*ctx.map.v.s};
+  const inHost=point.x>=host.left&&point.x<=host.right&&point.y>=host.top&&point.y<=host.bottom;
+  const covered=point.x>=detail.left&&point.x<=detail.right&&point.y>=detail.top&&point.y<=detail.bottom;
+  assert(inHost&&!covered,'定位点被详情面板遮挡或位于地图外',{point,host:host.toJSON(),detail:detail.toJSON()});
+  ctx.doc.querySelector('#detail [data-action="locate"]')?.click();settleMap(ctx);
+  return {id:entry.id,point,detailTop:detail.top,viewport:{width:ctx.win.innerWidth,height:ctx.win.innerHeight},syntheticLayout:true};
+}
+
+async function revisedDesktopCheck(ctx){
+  assert(ctx.win.innerWidth===1440&&ctx.win.innerHeight===900,'本轮桌面验收需要1440×900布局');
+  const brand=ctx.doc.querySelector('.brand'),title=brand?.querySelector('h1'),credit=brand?.querySelector('p');
+  assert(title?.textContent.trim()==='天康城全圖','页首标题与PSD原文不一致',{actual:title?.textContent});
+  const expectedCredit='徵羽出版社地圖部製行政院監製全圖橫縱五十一公里';
+  assert(normalize(credit?.textContent)===expectedCredit,'页首署名与PSD原文不一致',{actual:credit?.textContent,expected:expectedCredit});
+  const entry=ctx.atlas.data.buildings.find(b=>b.status!=='hidden'&&b.photos?.length&&b.description?.length>200);
+  assert(entry,'没有可用于详情可读性验收的图文地点');ctx.atlas.select(entry.id,false);await frames(ctx.win,3);
+  const detail=ctx.doc.querySelector('#detail'),uiText=ctx.doc.body.textContent;
+  const forbidden=[/EXPLORE\s+TIAN\s+KANG/i,/一城[，,\s]*一百种故事/,/沿街寻访[，,\s]*点开城市的另一面/,/徵羽经辞录\s*[·・•]?\s*城市档案/,/数据修订\s*r?\d*/,/名称已包含在原始地图中/,/来源[：:]\s*Notion/,/地图档案/];
+  const found=forbidden.filter(pattern=>pattern.test(uiText)).map(String);
+  assert(!found.length,'仍显示用户要求删除的界面文案',found);
+  assert(!ctx.doc.querySelector('.source-line'),'来源/修订区块仍存在');
+  assert(!/地点档案|tk-\d+/i.test(detail.querySelector('.detail-top')?.textContent||''),'详情标题仍显示地点档案或内部ID');
+  const row=ctx.doc.querySelector('.row-name'),prose=detail.querySelector('.prose'),image=detail.querySelector('img.detail-image');
+  assert(row&&prose&&image,'桌面可读性验收缺少目录/正文/图片');
+  const sizes={directoryFontPx:parseFloat(ctx.win.getComputedStyle(row).fontSize),bodyFontPx:parseFloat(ctx.win.getComputedStyle(prose).fontSize),titleFontPx:parseFloat(ctx.win.getComputedStyle(title).fontSize),headerHeight:ctx.doc.querySelector('.topbar').getBoundingClientRect().height,directoryWidth:ctx.doc.querySelector('#directory').getBoundingClientRect().width,detailWidth:detail.getBoundingClientRect().width,detailImageWidth:image.getBoundingClientRect().width};
+  assert(sizes.directoryFontPx>=18&&sizes.bodyFontPx>=18,'电脑端目录和正文没有达到18px',sizes);
+  assert(sizes.headerHeight<=84&&sizes.directoryWidth<=310&&sizes.detailWidth<=400,'桌面页首或两侧面板超过紧凑布局上限',sizes);
+  const singleLineRows=[...ctx.doc.querySelectorAll('#building-list .building-row')].flatMap(button=>{
+    const name=button.querySelector('.row-name');if(!name)return [];
+    const lineHeight=parseFloat(ctx.win.getComputedStyle(name).lineHeight),nameHeight=name.getBoundingClientRect().height;
+    return Number.isFinite(lineHeight)&&nameHeight<=lineHeight+1?[{id:button.dataset.id,name:name.textContent,height:button.getBoundingClientRect().height,lineHeight,nameHeight}]:[];
+  });
+  assert(singleLineRows.length>0,'没有可核验行高的单行名称目录项');
+  const tallRows=singleLineRows.filter(item=>item.height>76);
+  assert(!tallRows.length,'单行名称的目录项高度超过76px',tallRows);
+  await waitFor(()=>image.complete&&image.naturalWidth>0,'详情首图正常加载',15000);
+  const panelRect=detail.getBoundingClientRect(),imageRect=image.getBoundingClientRect();
+  const overflow={page:ctx.doc.documentElement.scrollWidth-ctx.win.innerWidth,body:ctx.doc.body.scrollWidth-ctx.win.innerWidth,directory:ctx.doc.querySelector('#directory').scrollWidth-ctx.doc.querySelector('#directory').clientWidth,detail:detail.scrollWidth-detail.clientWidth,prose:prose.scrollWidth-prose.clientWidth,imageLeft:panelRect.left-imageRect.left,imageRight:imageRect.right-panelRect.right};
+  assert(Object.values(overflow).every(extra=>extra<=1),'详情图片或界面存在横向溢出',overflow);
+  assert(imageRect.width>0&&imageRect.width<=detail.clientWidth+1,'详情图片宽度不在面板可见范围内',{imageWidth:imageRect.width,panelClientWidth:detail.clientWidth});
+  assert(normalize(prose.textContent)===normalize(sourceText(entry.description)),'紧凑排版后地点原文不完整',{id:entry.id});
+  return {viewport:{width:1440,height:900},title:title.textContent.trim(),credit:credit.textContent.trim(),removedCopyAbsent:true,internalIdAbsent:true,...sizes,singleLineRowsChecked:singleLineRows.length,maxSingleLineRowHeight:Math.max(...singleLineRows.map(item=>item.height)),imageLoaded:{complete:image.complete,naturalWidth:image.naturalWidth,naturalHeight:image.naturalHeight},horizontalOverflow:overflow,sampleEntry:entry.id};
+}
+
+function hitEvidence(element){return element?{tag:element.tagName,class:element.className,action:element.dataset?.action||null,id:element.dataset?.id||element.id||null}:null;}
+function clickPointer(ctx,target,id,point,pointerType='touch'){
+  const event=new ctx.win.PointerEvent('click',{bubbles:true,cancelable:true,detail:1,pointerType,pointerId:id,isPrimary:true,button:0,buttons:0,clientX:point.x,clientY:point.y});
+  const accepted=target.dispatchEvent(event);return {defaultPrevented:event.defaultPrevented,accepted};
+}
+function closeGallery(ctx){const overlay=ctx.doc.querySelector('.gallery-backdrop');assert(overlay,'预期的大图未出现');overlay.querySelector('button').click();assert(!ctx.doc.querySelector('.gallery-backdrop'),'大图关闭失败');}
+function imagePoint(ctx,image){
+  const rect=image.getBoundingClientRect(),panel=ctx.doc.querySelector('#detail').getBoundingClientRect();
+  const left=Math.max(0,rect.left,panel.left),right=Math.min(ctx.win.innerWidth,rect.right,panel.right),top=Math.max(0,rect.top,panel.top),bottom=Math.min(ctx.win.innerHeight,rect.bottom,panel.bottom);
+  assert(right-left>24&&bottom-top>24,'详情首图没有足够可见区域',{image:rect.toJSON(),panel:panel.toJSON()});return {x:(left+right)/2,y:(top+bottom)/2};
+}
+async function mobileGalleryPassthroughCheck(ctx){
+  const savedPoints=ctx.map.showPoints;let evidence;
+  try{
+    closeDetail(ctx);ctx.map.showPoints=false;ctx.map.set({x:0,y:0,s:.75},false);
+    const entry=ctx.atlas.data.buildings.find(b=>b.status!=='hidden'&&b.position&&b.photos?.length&&b.description?.length>200&&ctx.map.pick(b.position)?.id===b.id);
+    assert(entry,'没有可用于真实坐标重叠测试的独立建筑热点');
+    ctx.atlas.select(entry.id,false);await frames(ctx.win,3);ctx.doc.querySelector('#detail').scrollTop=0;await frames(ctx.win,3);
+    const sample=ctx.doc.querySelector('#detail img.detail-image'),point=imagePoint(ctx,sample);
+    assert(ctx.doc.elementFromPoint(point.x,point.y)===sample,'预取点不在真实可见图片上',{point,hit:hitEvidence(ctx.doc.elementFromPoint(point.x,point.y))});
+    closeDetail(ctx);const host=ctx.map.host.getBoundingClientRect();
+    ctx.map.set({s:.75,x:point.x-host.left-entry.position.x*.75,y:point.y-host.top-entry.position.y*.75},false);settleMap(ctx);await frames(ctx.win,3);
+    const startHit=ctx.doc.elementFromPoint(point.x,point.y);
+    assert(startHit===ctx.map.canvas,'图片预期覆盖坐标不是当前可点击地图画布',{point,hit:hitEvidence(startHit)});
+    const world=ctx.map.world({x:point.x-host.left,y:point.y-host.top});
+    assert(ctx.map.pick(world)?.id===entry.id,'屏幕坐标没有真实对应目标地图热点',{point,expected:entry.id,picked:ctx.map.pick(world)?.id||null});
+    await withPointerCaptureShim(ctx,async()=>{sendPointer(ctx,startHit,'pointerdown',701,point.x,point.y);sendPointer(ctx,startHit,'pointerup',701,point.x,point.y);});
+    await frames(ctx.win,3);assert(ctx.atlas.selected?.id===entry.id,'实际画布指针手势没有选中目标地点');
+    const image=ctx.doc.querySelector('#detail img.detail-image'),endHit=ctx.doc.elementFromPoint(point.x,point.y);
+    assert(endHit===image,'新弹起图片与原地图点选坐标没有重叠，不能计为穿透回归通过',{point,hit:hitEvidence(endHit),image:image?.getBoundingClientRect().toJSON()});
+    const trailing=clickPointer(ctx,endHit,701,point);
+    assert(trailing.defaultPrevented&&!ctx.doc.querySelector('.gallery-backdrop'),'同一手势的尾随触摸click误开大图',{point,trailing});
+    sendPointer(ctx,image,'pointerdown',702,point.x,point.y);sendPointer(ctx,image,'pointerup',702,point.x,point.y);
+    const independent=clickPointer(ctx,image,702,point);
+    assert(!independent.defaultPrevented&&ctx.doc.querySelector('.gallery-backdrop'),'后续独立图片点击不能正常放大',{point,independent});closeGallery(ctx);
+    evidence={id:entry.id,point,mapWorldPoint:world,before:hitEvidence(startHit),after:hitEvidence(endHit),coordinatesActuallyOverlap:true,compatibilityClick:{detail:1,pointerType:'touch',pointerId:701,...trailing},nextIndependentClick:{pointerId:702,...independent},synthetic:true,hitTesting:'document.elementFromPoint in the actual iframe layout'};
+    return evidence;
+  }finally{ctx.map.showPoints=savedPoints;ctx.map.schedule();}
+}
+
+async function mobileDirectoryPassthroughCheck(ctx){
+  closeDetail(ctx);const directory=ctx.doc.querySelector('#directory'),list=ctx.doc.querySelector('#building-list');
+  const entries=ctx.atlas.data.buildings.filter(b=>b.status!=='hidden'&&b.photos?.length&&b.ordinal>3);
+  const attempts=[];let candidate;
+  try{
+    for(const entry of entries.slice(0,24)){
+      ctx.atlas.select(entry.id,false);await frames(ctx.win,3);ctx.doc.querySelector('#detail').scrollTop=0;await frames(ctx.win,3);
+      const photo=ctx.doc.querySelector('#detail img.detail-image'),photoRect=photo.getBoundingClientRect();closeDetail(ctx);
+      ctx.doc.querySelector('#open-directory').click();await waitFor(()=>Math.abs(directory.getBoundingClientRect().left)<1,'手机目录展开动画完成');await frames(ctx.win,3);
+      const row=list.querySelector(`[data-id="${entry.id}"]`);if(!row){attempts.push({id:entry.id,reason:'row absent'});continue;}
+      const listRect=list.getBoundingClientRect(),top=Math.max(photoRect.top+8,listRect.top+8),bottom=Math.min(photoRect.bottom-8,listRect.bottom-8),left=Math.max(photoRect.left+8,listRect.left+8),right=Math.min(photoRect.right-8,listRect.right-8);
+      if(bottom<=top||right<=left){attempts.push({id:entry.id,reason:'photo/list do not overlap',photo:photoRect.toJSON(),list:listRect.toJSON()});continue;}
+      const point={x:(left+right)/2,y:(top+bottom)/2},beforeRow=row.getBoundingClientRect();list.scrollTop+=beforeRow.top+beforeRow.height/2-point.y;await frames(ctx.win,3);
+      const rowRect=row.getBoundingClientRect(),actualTop=Math.max(top,rowRect.top+3),actualBottom=Math.min(bottom,rowRect.bottom-3);
+      if(actualBottom<=actualTop){attempts.push({id:entry.id,reason:'row cannot be scrolled into overlap',row:rowRect.toJSON()});continue;}
+      point.y=(actualTop+actualBottom)/2;const hit=ctx.doc.elementFromPoint(point.x,point.y);
+      if(hit?.closest('[data-id]')!==row){attempts.push({id:entry.id,reason:'row is occluded',hit:hitEvidence(hit)});continue;}
+      candidate={entry,row,point,hit};break;
+    }
+    assert(candidate,'没有找到目录行与其新详情图片真实重叠的坐标，不能计为通过',attempts);
+    const {entry,row,point,hit}=candidate;
+    sendPointer(ctx,hit,'pointerdown',711,point.x,point.y);sendPointer(ctx,hit,'pointerup',711,point.x,point.y);clickPointer(ctx,hit,711,point);
+    await waitFor(()=>!directory.classList.contains('open')&&directory.getBoundingClientRect().right<1,'手机目录收起动画完成');await frames(ctx.win,3);
+    assert(ctx.atlas.selected?.id===entry.id,'实际目录指针click没有选中目标地点');
+    const image=ctx.doc.querySelector('#detail img.detail-image'),endHit=ctx.doc.elementFromPoint(point.x,point.y);
+    assert(endHit===image,'目录点选位置没有落到新详情图片上，不能计为穿透回归通过',{point,hit:hitEvidence(endHit),image:image?.getBoundingClientRect().toJSON()});
+    const trailing=clickPointer(ctx,endHit,711,point);assert(trailing.defaultPrevented&&!ctx.doc.querySelector('.gallery-backdrop'),'目录手势尾随触摸click误开大图',{point,trailing});
+    sendPointer(ctx,image,'pointerdown',712,point.x,point.y);sendPointer(ctx,image,'pointerup',712,point.x,point.y);const independent=clickPointer(ctx,image,712,point);
+    assert(!independent.defaultPrevented&&ctx.doc.querySelector('.gallery-backdrop'),'目录选中后独立图片点击没有恢复');closeGallery(ctx);
+    return {id:entry.id,point,before:hitEvidence(hit),after:hitEvidence(endHit),coordinatesActuallyOverlap:true,compatibilityClick:{detail:1,pointerType:'touch',pointerId:711,...trailing},nextIndependentClick:independent,candidatesTried:attempts.length+1,synthetic:true};
+  }finally{directory.classList.remove('open');}
+}
+
+async function galleryKeyboardCheck(ctx){
+  if(!ctx.atlas.selected?.photos?.length){const entry=ctx.atlas.data.buildings.find(b=>b.status!=='hidden'&&b.photos?.length);assert(entry,'没有图片可供键盘验收');ctx.atlas.select(entry.id,false);}
+  await frames(ctx.win,3);const image=ctx.doc.querySelector('#detail img.detail-image');assert(image&&image.tabIndex===0&&image.role==='button','图片没有可访问的键盘按钮语义');
+  for(const key of ['Enter',' ']){image.focus();const event=new ctx.win.KeyboardEvent('keydown',{key,bubbles:true,cancelable:true});image.dispatchEvent(event);assert(event.defaultPrevented&&ctx.doc.querySelector('.gallery-backdrop'),'图片键盘打开失败',{key});closeGallery(ctx);}
+  return {id:ctx.atlas.selected.id,focusable:true,role:image.role,enterOpens:true,spaceOpens:true,synthetic:true};
+}
+
+async function run(mobileOnly=false){
+  $('#run').disabled=true;$('#run-mobile').disabled=true;$('#download').disabled=true;
+  report={schemaVersion:1,status:'running',scope:mobileOnly?'mobile-only':'full',startedAt:new Date().toISOString(),expected:expected(),environment:{url:location.href,userAgent:navigator.userAgent,devicePixelRatio},limitations:['Synthetic PointerEvent tests are not real device touch tests.','Synthetic dispatch does not validate browser hit testing or trusted user input.','Photos are checked by HEAD and rendered references; this is not a pixel comparison.','Mobile layout resizes the existing same-origin iframe; it is a responsive layout test, not a new navigation test.','Hidden-state fixture changes iframe memory only and exercises the same selection function used by initial hash routing.'],tests:[],runtimeErrors:[],resourceErrors:[]};publish();
+  let desktop,mobile,baseline;
+  try{
+    await test(mobileOnly?'现有地图就绪（只跑手机阶段）':'桌面地图初始化',async()=>{desktop=await initialContext();baseline=JSON.stringify(desktop.atlas.data);report.revision=desktop.atlas.data.revision;assert(desktop.atlas.data.buildings.length===report.expected.entries,'资料数量不符',{actual:desktop.atlas.data.buildings.length});assert(desktop.map.markers.length===report.expected.anchors,'热点数量不符',{actual:desktop.map.markers.length});return desktop.atlas.diagnostics();});
+    if(desktop&&!mobileOnly){
+      await test('本轮桌面标题原文、清楚字号与紧凑布局边界',()=>revisedDesktopCheck(desktop));
+      await test('全部原图、缩略图与展示图存在',()=>checkPhotos(desktop.atlas.data));
+      await test('逐条核对115份资料全文与图片',()=>inspectAllEntries(desktop));
+      await test('115份设定的地点互链目标、逐目标跳转和阅读位置',()=>placeReferencesCheck(desktop));
+      await test('逐处核对106热点悬停、按钮及指针点击',()=>inspectAllAnchors(desktop));
+      await test('桌面合成拖动、热点起手双指、取消、滚轮、1:1与复位',()=>gestureChecks(desktop));
+      await test('校准与使用说明已删除，多个位置定位保留',()=>removedControlsCheck(desktop));
+      await test('详情栏反复开关的绘制前阶段画布保持内容',()=>detailRenderContinuityCheck(desktop));
+      await test('隐藏hash入口不能显示（临时内存夹具）',()=>hiddenStateCheck(desktop));
+      await test('桌面详情打开后的聚焦可见',()=>focusCheck(desktop));
+      await test('桌面静止视野瓦片收敛与缓存上限',async()=>{closeDetail(desktop);desktop.map.reset(false);settleMap(desktop);return settleTiles(desktop);});
+      await test('桌面测试未修改数据对象',async()=>{assert(JSON.stringify(desktop.atlas.data)===baseline,'测试前后数据对象不同');return {revision:desktop.atlas.data.revision,unchanged:true};});
+    }
+    await test('同一iframe响应式调整为390×844手机布局',async()=>{assert(desktop,'桌面地图尚未就绪，不能进行手机布局测试');mobile=await resizeFrame(desktop,'mobile',390,844);return {width:mobile.win.innerWidth,height:mobile.win.innerHeight,mapWidth:mobile.map.w,mapHeight:mobile.map.h,reusedIframe:true};});
+    if(mobile){
+      await test('手机地图点选与新图片真实坐标重叠时拒绝尾随click，下一次点击可放大',()=>mobileGalleryPassthroughCheck(mobile));
+      await test('手机目录点选与新图片真实坐标重叠时拒绝尾随click',()=>mobileDirectoryPassthroughCheck(mobile));
+      await test('手机详情图片支持Enter与空格键正常放大',()=>galleryKeyboardCheck(mobile));
+      await test('手机简称互链、阅读位置与键盘焦点',()=>mobilePlaceReferenceCheck(mobile));
+      await test('手机详情与定位点无遮挡',()=>focusCheck(mobile));
+      await test('手机详情全文、图片及滚动容器完整',async()=>{const entry=mobile.atlas.selected,detail=mobile.doc.querySelector('#detail');assert(entry,'手机聚焦后没有选中资料');assert(normalize(detail.querySelector('.prose')?.textContent)===normalize(sourceText(entry.description)),'手机详情正文不完整');assert(detail.querySelectorAll('img.detail-image').length===(entry.photos||[]).length,'手机详情图片数量不符');assert(['auto','scroll'].includes(mobile.win.getComputedStyle(detail).overflowY),'手机详情不可滚动');return {id:entry.id,characters:entry.description.length,photos:entry.photos.length,scrollHeight:detail.scrollHeight,clientHeight:detail.clientHeight};});
+      await test('手机布局合成双指、拖动、取消与缩放按钮',()=>gestureChecks(mobile));
+      await test('手机复位后瓦片收敛与资源统计',()=>settleTiles(mobile));
+    }
+    await sleep(300);
+    await test('运行异常与资源失败检查',async()=>{const failedPerformance=activeFrame?.contentWindow.performance.getEntriesByType('resource').filter(entry=>entry.responseStatus>=400).map(entry=>({url:entry.name,status:entry.responseStatus}))||[];report.resourceErrors.push(...failedPerformance);assert(report.runtimeErrors.length===0&&report.resourceErrors.length===0,'发现运行异常或资源加载失败',{runtime:report.runtimeErrors,resources:report.resourceErrors});return {runtimeErrors:0,resourceErrors:0};});
+    const persisted=await fetch('/data/buildings.json',{cache:'no-store'}).then(response=>response.json());await test('服务器数据未被自测写入',async()=>{assert(baseline&&JSON.stringify(persisted)===baseline,'运行期间服务器数据与开始时不同；请排查其他并发编辑');return {revision:persisted.revision,unchanged:true};});
+  }catch(error){report.tests.push({name:'诊断流程',status:'failed',error:error.message});}
+  finally{report.finishedAt=new Date().toISOString();report.passed=report.tests.filter(item=>item.status==='passed').length;report.failed=report.tests.filter(item=>item.status==='failed').length;report.status=report.failed?'failed':'passed';publish();note(`自测结束：${report.passed} 项通过，${report.failed} 项失败。合成触控结果不等于真机验证。`);$('#run').disabled=false;$('#run-mobile').disabled=false;$('#download').disabled=false;phase='idle';}
+}
+$('#run').onclick=()=>run(false);
+$('#run-mobile').onclick=()=>run(true);
+$('#download').onclick=()=>{if(!report)return;const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'})),link=document.createElement('a');link.href=url;link.download='tiankang-browser-qa-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+</script>
+</body>
+</html>

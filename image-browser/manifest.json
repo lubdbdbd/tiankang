@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "天康生图连接",
+  "version": "1.0.2",
+  "permissions": ["storage", "alarms"],
+  "host_permissions": ["https://chatgpt.com/*", "http://127.0.0.1:8787/*", "http://127.0.0.1:8769/*"],
+  "background": {"service_worker": "background.js", "type": "module"},
+  "action": {"default_title": "天康生图连接", "default_popup": "popup.html"},
+  "content_scripts": [
+    {"matches": ["https://chatgpt.com/c/00000000-0000-4000-8000-000000000000*"], "js": ["chat-content.js"], "run_at": "document_idle"},
+    {"matches": ["http://127.0.0.1:8787/*", "http://127.0.0.1:8769/*"], "js": ["game-content.js"], "run_at": "document_idle"}
+  ]
+}

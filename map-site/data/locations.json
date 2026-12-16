@@ -1,0 +1,6932 @@
+{
+  "schemaVersion": 1,
+  "coordinateSystem": "PSD document pixels; origin at upper left; bbox = [left, top, right, bottom]",
+  "width": 10240,
+  "height": 10240,
+  "sourceSha256": "8ecd9de8fd0b4b193bf731ac29536a55d4b40261c506e3f0489542fecd2f55cb",
+  "notionPageId": "3f6afa1249398063b8d7c124bd8fd464",
+  "notionLastEditedAt": "2026-10-19T15:01:21.783Z",
+  "locations": [
+    {
+      "id": "tk-001",
+      "ordinal": 1,
+      "number": "1",
+      "name": "内城（天地仁义长安万年区）",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "region",
+      "sourceIndex": 1,
+      "position": null,
+      "labelMode": "none",
+      "focusBounds": [
+        4898,
+        3794,
+        6164,
+        5466
+      ],
+      "evidence": {
+        "method": "region-overview-no-single-site",
+        "layerIds": [
+          "psd-314"
+        ],
+        "notes": "内城总述，不是单体建筑。focusBounds 严格取 PSD 內城组的内容包围盒 [4898,3794,6164,5466]，用于浏览，不作行政边界。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-002",
+      "ordinal": 2,
+      "number": "1.1",
+      "name": "中央行政区",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "area",
+      "sourceIndex": 2,
+      "position": {
+        "x": 5747.0,
+        "y": 4535.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5418.0,
+        4552.0,
+        5840.0,
+        5065.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-52",
+          "name": "中央行政區",
+          "position": {
+            "x": 5747.0,
+            "y": 4535.0
+          },
+          "bounds": [
+            5418.0,
+            4552.0,
+            5840.0,
+            5065.0
+          ],
+          "labelBounds": [
+            5657.0,
+            4520.0,
+            5837.0,
+            4550.0
+          ],
+          "labelIds": [
+            "psd-52"
+          ],
+          "shapeIds": [
+            "psd-23"
+          ],
+          "coordinateBasis": "source-label-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-52",
+          "psd-23"
+        ],
+        "sourceTexts": [
+          "中\r央\r行\r政\r區"
+        ],
+        "notes": "PSD 中央行政區文字在园区北缘，配对矩形 012 为中央行政园区；包含下列独立机构。交互锚点采用园区北侧原标签，避免与园内咨政会热点重叠。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-003",
+      "ordinal": 3,
+      "number": "1.1.1",
+      "name": "咨政会",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 3,
+      "position": {
+        "x": 5626.0,
+        "y": 4871.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5571.0,
+        4762.0,
+        5681.0,
+        4980.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-44",
+          "name": "資政會",
+          "position": {
+            "x": 5626.0,
+            "y": 4871.0
+          },
+          "bounds": [
+            5571.0,
+            4762.0,
+            5681.0,
+            4980.0
+          ],
+          "labelBounds": [
+            5618.0,
+            4842.0,
+            5638.0,
+            4902.0
+          ],
+          "labelIds": [
+            "psd-44"
+          ],
+          "shapeIds": [
+            "psd-26"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-44",
+          "psd-26"
+        ],
+        "sourceTexts": [
+          "資政會"
+        ],
+        "notes": "Notion 咨政会；PSD 原文为「資政會」。保留最新 Notion 名称，以图中唯一对应立法机构匹配。",
+        "confidence": 0.93
+      }
+    },
+    {
+      "id": "tk-004",
+      "ordinal": 4,
+      "number": "1.1.2",
+      "name": "行政院",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 4,
+      "position": {
+        "x": 5755.0,
+        "y": 4821.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5690.0,
+        4775.0,
+        5820.0,
+        4868.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-46",
+          "name": "行政院",
+          "position": {
+            "x": 5755.0,
+            "y": 4821.5
+          },
+          "bounds": [
+            5690.0,
+            4775.0,
+            5820.0,
+            4868.0
+          ],
+          "labelBounds": [
+            5750.0,
+            4790.0,
+            5770.0,
+            4847.0
+          ],
+          "labelIds": [
+            "psd-46"
+          ],
+          "shapeIds": [
+            "psd-31"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-46",
+          "psd-31"
+        ],
+        "sourceTexts": [
+          "行政院"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-005",
+      "ordinal": 5,
+      "number": "1.1.3",
+      "name": "司法院",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 5,
+      "position": {
+        "x": 5508.0,
+        "y": 4818.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5464.0,
+        4775.0,
+        5552.0,
+        4861.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-37",
+          "name": "司法院",
+          "position": {
+            "x": 5508.0,
+            "y": 4818.0
+          },
+          "bounds": [
+            5464.0,
+            4775.0,
+            5552.0,
+            4861.0
+          ],
+          "labelBounds": [
+            5501.0,
+            4789.0,
+            5520.0,
+            4847.0
+          ],
+          "labelIds": [
+            "psd-37"
+          ],
+          "shapeIds": [
+            "psd-27"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-37",
+          "psd-27"
+        ],
+        "sourceTexts": [
+          "司法院"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-006",
+      "ordinal": 6,
+      "number": "1.1.4",
+      "name": "教育考试院",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 6,
+      "position": {
+        "x": 5623.5,
+        "y": 4680.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5571.0,
+        4609.0,
+        5676.0,
+        4751.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-48",
+          "name": "教育考試院",
+          "position": {
+            "x": 5623.5,
+            "y": 4680.0
+          },
+          "bounds": [
+            5571.0,
+            4609.0,
+            5676.0,
+            4751.0
+          ],
+          "labelBounds": [
+            5615.0,
+            4628.0,
+            5635.0,
+            4726.0
+          ],
+          "labelIds": [
+            "psd-48"
+          ],
+          "shapeIds": [
+            "psd-30"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-48",
+          "psd-30"
+        ],
+        "sourceTexts": [
+          "教育考試院"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-007",
+      "ordinal": 7,
+      "number": "1.1.5",
+      "name": "中央银行",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 7,
+      "position": {
+        "x": 5505.5,
+        "y": 4670.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5456.0,
+        4586.0,
+        5555.0,
+        4754.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-169",
+          "name": "中央銀行",
+          "position": {
+            "x": 5505.5,
+            "y": 4670.0
+          },
+          "bounds": [
+            5456.0,
+            4586.0,
+            5555.0,
+            4754.0
+          ],
+          "labelBounds": [
+            5498.0,
+            4633.0,
+            5517.0,
+            4711.0
+          ],
+          "labelIds": [
+            "psd-169"
+          ],
+          "shapeIds": [
+            "psd-168"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-169",
+          "psd-168"
+        ],
+        "sourceTexts": [
+          "中央銀行"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-008",
+      "ordinal": 8,
+      "number": "1.1.6",
+      "name": "珍宝馆",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 8,
+      "position": {
+        "x": 5754.0,
+        "y": 4715.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5691.0,
+        4669.0,
+        5817.0,
+        4761.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-75",
+          "name": "珍寶館",
+          "position": {
+            "x": 5754.0,
+            "y": 4715.0
+          },
+          "bounds": [
+            5691.0,
+            4669.0,
+            5817.0,
+            4761.0
+          ],
+          "labelBounds": [
+            5747.0,
+            4685.0,
+            5767.0,
+            4743.0
+          ],
+          "labelIds": [
+            "psd-75"
+          ],
+          "shapeIds": [
+            "psd-66"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-75",
+          "psd-66"
+        ],
+        "sourceTexts": [
+          "珍寶館"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-009",
+      "ordinal": 9,
+      "number": "1.1.7",
+      "name": "总司令部",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 9,
+      "position": {
+        "x": 5534.5,
+        "y": 4949.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5499.0,
+        4927.0,
+        5570.0,
+        4971.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-56",
+          "name": "總司令部",
+          "position": {
+            "x": 5534.5,
+            "y": 4949.0
+          },
+          "bounds": [
+            5499.0,
+            4927.0,
+            5570.0,
+            4971.0
+          ],
+          "labelBounds": [
+            5513.0,
+            4930.0,
+            5556.0,
+            4970.0
+          ],
+          "labelIds": [
+            "psd-56"
+          ],
+          "shapeIds": [
+            "psd-61"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-56",
+          "psd-61"
+        ],
+        "sourceTexts": [
+          "總司\r令部"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-010",
+      "ordinal": 10,
+      "number": "1.1.8",
+      "name": "中央档案馆",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 10,
+      "position": {
+        "x": 5753.5,
+        "y": 4971.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5718.0,
+        4942.0,
+        5789.0,
+        5001.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-8",
+          "name": "中央檔案館",
+          "position": {
+            "x": 5753.5,
+            "y": 4971.5
+          },
+          "bounds": [
+            5718.0,
+            4942.0,
+            5789.0,
+            5001.0
+          ],
+          "labelBounds": [
+            5740.0,
+            4943.0,
+            5783.0,
+            5001.0
+          ],
+          "labelIds": [
+            "psd-8"
+          ],
+          "shapeIds": [
+            "psd-6"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-8",
+          "psd-6"
+        ],
+        "sourceTexts": [
+          "中央\r檔案館"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-011",
+      "ordinal": 11,
+      "number": "1.2",
+      "name": "神都大学",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 11,
+      "position": {
+        "x": 5606.0,
+        "y": 4367.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5451.0,
+        4220.0,
+        5761.0,
+        4515.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-39",
+          "name": "神都大學",
+          "position": {
+            "x": 5606.0,
+            "y": 4367.5
+          },
+          "bounds": [
+            5451.0,
+            4220.0,
+            5761.0,
+            4515.0
+          ],
+          "labelBounds": [
+            5604.0,
+            4323.0,
+            5624.0,
+            4401.0
+          ],
+          "labelIds": [
+            "psd-39"
+          ],
+          "shapeIds": [
+            "psd-42"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-39",
+          "psd-42"
+        ],
+        "sourceTexts": [
+          "神都大學"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-012",
+      "ordinal": 12,
+      "number": "1.3",
+      "name": "华育宾馆",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 12,
+      "position": {
+        "x": 5837.5,
+        "y": 4360.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5777.0,
+        4333.0,
+        5898.0,
+        4388.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-87",
+          "name": "華育賓館",
+          "position": {
+            "x": 5837.5,
+            "y": 4360.5
+          },
+          "bounds": [
+            5777.0,
+            4333.0,
+            5898.0,
+            4388.0
+          ],
+          "labelBounds": [
+            5795.0,
+            4357.0,
+            5886.0,
+            4377.0
+          ],
+          "labelIds": [
+            "psd-87"
+          ],
+          "shapeIds": [
+            "psd-85"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-87",
+          "psd-85"
+        ],
+        "sourceTexts": [
+          "華\r育\r賓\r館"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-013",
+      "ordinal": 13,
+      "number": "1.4",
+      "name": "淄川中学",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 13,
+      "position": {
+        "x": 5964.0,
+        "y": 4394.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5903.0,
+        4332.0,
+        6025.0,
+        4457.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-12",
+          "name": "淄川中學",
+          "position": {
+            "x": 5964.0,
+            "y": 4394.5
+          },
+          "bounds": [
+            5903.0,
+            4332.0,
+            6025.0,
+            4457.0
+          ],
+          "labelBounds": [
+            5955.0,
+            4353.0,
+            5975.0,
+            4432.0
+          ],
+          "labelIds": [
+            "psd-12"
+          ],
+          "shapeIds": [
+            "psd-67"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-12",
+          "psd-67"
+        ],
+        "sourceTexts": [
+          "淄川中學"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-014",
+      "ordinal": 14,
+      "number": "1.5",
+      "name": "徵羽出版社",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 14,
+      "position": {
+        "x": 6021.5,
+        "y": 4301.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5954.0,
+        4280.0,
+        6089.0,
+        4322.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-5",
+          "name": "徵羽出版社",
+          "position": {
+            "x": 6021.5,
+            "y": 4301.0
+          },
+          "bounds": [
+            5954.0,
+            4280.0,
+            6089.0,
+            4322.0
+          ],
+          "labelBounds": [
+            5965.0,
+            4292.0,
+            6081.0,
+            4310.0
+          ],
+          "labelIds": [
+            "psd-5"
+          ],
+          "shapeIds": [
+            "psd-3"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-5",
+          "psd-3"
+        ],
+        "sourceTexts": [
+          "徵\r羽\r出\r版\r社"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-015",
+      "ordinal": 15,
+      "number": "1.6",
+      "name": "卫东寺",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 15,
+      "position": {
+        "x": 5927.5,
+        "y": 4228.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5888.0,
+        4186.0,
+        5967.0,
+        4270.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-15",
+          "name": "衛東寺",
+          "position": {
+            "x": 5927.5,
+            "y": 4228.0
+          },
+          "bounds": [
+            5888.0,
+            4186.0,
+            5967.0,
+            4270.0
+          ],
+          "labelBounds": [
+            5921.0,
+            4199.0,
+            5940.0,
+            4258.0
+          ],
+          "labelIds": [
+            "psd-15"
+          ],
+          "shapeIds": [
+            "psd-13"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-15",
+          "psd-13"
+        ],
+        "sourceTexts": [
+          "衛東寺"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-016",
+      "ordinal": 16,
+      "number": "1.7",
+      "name": "神都大学医学研究院",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 16,
+      "position": {
+        "x": 5948.0,
+        "y": 4593.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5863.0,
+        4475.0,
+        6033.0,
+        4711.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-35",
+          "name": "神都大學醫學研究院",
+          "position": {
+            "x": 5948.0,
+            "y": 4593.0
+          },
+          "bounds": [
+            5863.0,
+            4475.0,
+            6033.0,
+            4711.0
+          ],
+          "labelBounds": [
+            5942.0,
+            4504.0,
+            5962.0,
+            4682.0
+          ],
+          "labelIds": [
+            "psd-35"
+          ],
+          "shapeIds": [
+            "psd-25"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-35",
+          "psd-25"
+        ],
+        "sourceTexts": [
+          "神都大學醫學研究院"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-017",
+      "ordinal": 17,
+      "number": "1.8",
+      "name": "中央警署",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 17,
+      "position": {
+        "x": 5978.0,
+        "y": 4846.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5920.0,
+        4757.0,
+        6036.0,
+        4936.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-107",
+          "name": "中央警署",
+          "position": {
+            "x": 5978.0,
+            "y": 4846.5
+          },
+          "bounds": [
+            5920.0,
+            4757.0,
+            6036.0,
+            4936.0
+          ],
+          "labelBounds": [
+            5969.0,
+            4807.0,
+            5988.0,
+            4886.0
+          ],
+          "labelIds": [
+            "psd-107"
+          ],
+          "shapeIds": [
+            "psd-105"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-107",
+          "psd-105"
+        ],
+        "sourceTexts": [
+          "中央警署"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-018",
+      "ordinal": 18,
+      "number": "1.9",
+      "name": "华亭寺",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 18,
+      "position": {
+        "x": 5948.0,
+        "y": 5051.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5915.0,
+        4985.0,
+        5981.0,
+        5118.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-101",
+          "name": "華亭寺",
+          "position": {
+            "x": 5948.0,
+            "y": 5051.5
+          },
+          "bounds": [
+            5915.0,
+            4985.0,
+            5981.0,
+            5118.0
+          ],
+          "labelBounds": [
+            5937.0,
+            5021.0,
+            5957.0,
+            5081.0
+          ],
+          "labelIds": [
+            "psd-101"
+          ],
+          "shapeIds": [
+            "psd-99"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-101",
+          "psd-99"
+        ],
+        "sourceTexts": [
+          "華亭寺"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-019",
+      "ordinal": 19,
+      "number": "1.10",
+      "name": "满庭芳酒店",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 19,
+      "position": {
+        "x": 5958.5,
+        "y": 5188.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5879.0,
+        5145.0,
+        6038.0,
+        5232.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-104",
+          "name": "滿庭芳酒店",
+          "position": {
+            "x": 5958.5,
+            "y": 5188.5
+          },
+          "bounds": [
+            5879.0,
+            5145.0,
+            6038.0,
+            5232.0
+          ],
+          "labelBounds": [
+            5940.0,
+            5162.0,
+            5983.0,
+            5220.0
+          ],
+          "labelIds": [
+            "psd-104"
+          ],
+          "shapeIds": [
+            "psd-102"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-104",
+          "psd-102"
+        ],
+        "sourceTexts": [
+          "滿庭芳\r酒店"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-020",
+      "ordinal": 20,
+      "number": "1.11",
+      "name": "丰台名酒销售处",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 20,
+      "position": {
+        "x": 5944.5,
+        "y": 5329.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5896.0,
+        5308.0,
+        5993.0,
+        5351.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-81",
+          "name": "豐臺名酒銷售處",
+          "position": {
+            "x": 5944.5,
+            "y": 5329.5
+          },
+          "bounds": [
+            5896.0,
+            5308.0,
+            5993.0,
+            5351.0
+          ],
+          "labelBounds": [
+            5994.0,
+            5268.0,
+            6037.0,
+            5347.0
+          ],
+          "labelIds": [
+            "psd-81"
+          ],
+          "shapeIds": [
+            "psd-79"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-81",
+          "psd-79"
+        ],
+        "sourceTexts": [
+          "豐臺名酒\r銷售處"
+        ],
+        "notes": "PSD「豐臺名酒 銷售處」文字排于矩形 40 右上方；热点使用酒销售处矩形中心，不使用旁置文字中心。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-021",
+      "ordinal": 21,
+      "number": "1.12",
+      "name": "内天门大街",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "area",
+      "sourceIndex": 21,
+      "position": {
+        "x": 5635.0,
+        "y": 5230.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5619.0,
+        5151.0,
+        5651.0,
+        5309.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-41",
+          "name": "內天門大街",
+          "position": {
+            "x": 5635.0,
+            "y": 5230.0
+          },
+          "bounds": [
+            5619.0,
+            5151.0,
+            5651.0,
+            5309.0
+          ],
+          "labelBounds": [
+            5619.0,
+            5151.0,
+            5651.0,
+            5309.0
+          ],
+          "labelIds": [
+            "psd-41"
+          ],
+          "shapeIds": [],
+          "coordinateBasis": "source-label-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-source-label",
+        "layerIds": [
+          "psd-41"
+        ],
+        "sourceTexts": [
+          "內天門大街"
+        ],
+        "notes": "线状街道，无独立形状层；以 PSD 原文字层在街道中段的中心作街道交互锚点，bbox 仅为文字范围。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-022",
+      "ordinal": 22,
+      "number": "1.13",
+      "name": "文艺联合会办公处",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 22,
+      "position": {
+        "x": 5750.0,
+        "y": 5311.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5685.0,
+        5267.0,
+        5815.0,
+        5355.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-78",
+          "name": "文藝聯合會辦公處",
+          "position": {
+            "x": 5750.0,
+            "y": 5311.0
+          },
+          "bounds": [
+            5685.0,
+            5267.0,
+            5815.0,
+            5355.0
+          ],
+          "labelBounds": [
+            5715.0,
+            5285.0,
+            5782.0,
+            5344.0
+          ],
+          "labelIds": [
+            "psd-78"
+          ],
+          "shapeIds": [
+            "psd-76"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-78",
+          "psd-76"
+        ],
+        "sourceTexts": [
+          "文藝聯\r合會\r辦公處"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-023",
+      "ordinal": 23,
+      "number": "1.14",
+      "name": "金仪所",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 23,
+      "position": {
+        "x": 5747.5,
+        "y": 5155.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5694.0,
+        5078.0,
+        5801.0,
+        5233.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-147",
+          "name": "金儀所",
+          "position": {
+            "x": 5747.5,
+            "y": 5155.5
+          },
+          "bounds": [
+            5694.0,
+            5078.0,
+            5801.0,
+            5233.0
+          ],
+          "labelBounds": [
+            5741.0,
+            5126.0,
+            5760.0,
+            5184.0
+          ],
+          "labelIds": [
+            "psd-147"
+          ],
+          "shapeIds": [
+            "psd-146"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-147",
+          "psd-146"
+        ],
+        "sourceTexts": [
+          "金儀所"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-024",
+      "ordinal": 24,
+      "number": "1.15",
+      "name": "鑫投资控股公司总部",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 24,
+      "position": {
+        "x": 5503.5,
+        "y": 5241.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5418.0,
+        5114.0,
+        5589.0,
+        5369.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-71",
+          "name": "鑫投資控股公司總部",
+          "position": {
+            "x": 5503.5,
+            "y": 5241.5
+          },
+          "bounds": [
+            5418.0,
+            5114.0,
+            5589.0,
+            5369.0
+          ],
+          "labelBounds": [
+            5493.0,
+            5140.0,
+            5513.0,
+            5319.0
+          ],
+          "labelIds": [
+            "psd-71"
+          ],
+          "shapeIds": [
+            "psd-29"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-71",
+          "psd-29"
+        ],
+        "sourceTexts": [
+          "鑫投資控股公司總部"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-025",
+      "ordinal": 25,
+      "number": "1.16",
+      "name": "内城官署（天地仁义长安万年区政府）",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 25,
+      "position": {
+        "x": 5334.0,
+        "y": 5134.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5295.0,
+        5078.0,
+        5373.0,
+        5191.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-800",
+          "name": "內城官屬",
+          "position": {
+            "x": 5334.0,
+            "y": 5134.5
+          },
+          "bounds": [
+            5295.0,
+            5078.0,
+            5373.0,
+            5191.0
+          ],
+          "labelBounds": [
+            5324.0,
+            5094.0,
+            5344.0,
+            5174.0
+          ],
+          "labelIds": [
+            "psd-800"
+          ],
+          "shapeIds": [
+            "psd-799"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-800",
+          "psd-799"
+        ],
+        "sourceTexts": [
+          "內城官屬"
+        ],
+        "notes": "Notion 内城官署；PSD 用「內城官屬」；唯一对应的内城政府建筑。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-026",
+      "ordinal": 26,
+      "number": "1.17",
+      "name": "天汉小学",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 26,
+      "position": {
+        "x": 5328.5,
+        "y": 4939.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5296.0,
+        4878.0,
+        5361.0,
+        5000.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-73",
+          "name": "天漢小學",
+          "position": {
+            "x": 5328.5,
+            "y": 4939.0
+          },
+          "bounds": [
+            5296.0,
+            4878.0,
+            5361.0,
+            5000.0
+          ],
+          "labelBounds": [
+            5315.0,
+            4899.0,
+            5349.0,
+            4976.0
+          ],
+          "labelIds": [
+            "psd-73"
+          ],
+          "shapeIds": [
+            "psd-65"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-73",
+          "psd-65"
+        ],
+        "sourceTexts": [
+          "天漢小學"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-027",
+      "ordinal": 27,
+      "number": "1.18",
+      "name": "中央公园",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "area",
+      "sourceIndex": 27,
+      "position": {
+        "x": 5407.5,
+        "y": 3991.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        4980.0,
+        3912.0,
+        5456.0,
+        5416.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-50",
+          "name": "中央公园",
+          "position": {
+            "x": 5407.5,
+            "y": 3991.5
+          },
+          "bounds": [
+            4980.0,
+            3912.0,
+            5456.0,
+            5416.0
+          ],
+          "labelBounds": [
+            5392.0,
+            3929.0,
+            5423.0,
+            4054.0
+          ],
+          "labelIds": [
+            "psd-50"
+          ],
+          "shapeIds": [
+            "psd-32"
+          ],
+          "coordinateBasis": "source-label-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-50",
+          "psd-32"
+        ],
+        "sourceTexts": [
+          "中央公园"
+        ],
+        "notes": "范围地点：PSD 路径 003 像素层为中央公园的长条水域与园区轮廓；锚点取原「中央公园」文字位置，避免将巨大包围盒中心当作建筑。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-028",
+      "ordinal": 28,
+      "number": "1.18.1",
+      "name": "临川楼",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 28,
+      "position": {
+        "x": 5276.0,
+        "y": 4421.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5248.0,
+        4399.0,
+        5304.0,
+        4443.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-60",
+          "name": "臨川樓",
+          "position": {
+            "x": 5276.0,
+            "y": 4421.0
+          },
+          "bounds": [
+            5248.0,
+            4399.0,
+            5304.0,
+            4443.0
+          ],
+          "labelBounds": [
+            5307.0,
+            4392.0,
+            5326.0,
+            4450.0
+          ],
+          "labelIds": [
+            "psd-60"
+          ],
+          "shapeIds": [
+            "psd-328"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-60",
+          "psd-328"
+        ],
+        "sourceTexts": [
+          "臨川樓"
+        ],
+        "notes": "临川楼标签位于小岛酒店形状的右侧；矩形 81 对应湖中岛上酒店，热点取矩形中心。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-029",
+      "ordinal": 29,
+      "number": "1.18.2",
+      "name": "红楼语岸",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 29,
+      "position": {
+        "x": 5273.0,
+        "y": 4757.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5244.0,
+        4717.0,
+        5302.0,
+        4797.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-84",
+          "name": "紅樓語岸",
+          "position": {
+            "x": 5273.0,
+            "y": 4757.0
+          },
+          "bounds": [
+            5244.0,
+            4717.0,
+            5302.0,
+            4797.0
+          ],
+          "labelBounds": [
+            5263.0,
+            4718.0,
+            5282.0,
+            4796.0
+          ],
+          "labelIds": [
+            "psd-84"
+          ],
+          "shapeIds": [
+            "psd-82"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-84",
+          "psd-82"
+        ],
+        "sourceTexts": [
+          "紅樓語岸"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-030",
+      "ordinal": 30,
+      "number": "1.19",
+      "name": "魔法少女教会",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 30,
+      "position": {
+        "x": 5013.5,
+        "y": 4039.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        4991.0,
+        3966.0,
+        5036.0,
+        4113.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-117",
+          "name": "魔法少女教會",
+          "position": {
+            "x": 5013.5,
+            "y": 4039.5
+          },
+          "bounds": [
+            4991.0,
+            3966.0,
+            5036.0,
+            4113.0
+          ],
+          "labelBounds": [
+            5004.0,
+            3981.0,
+            5023.0,
+            4100.0
+          ],
+          "labelIds": [
+            "psd-117"
+          ],
+          "shapeIds": [
+            "psd-116"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-117",
+          "psd-116"
+        ],
+        "sourceTexts": [
+          "魔法少女教會"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-031",
+      "ordinal": 31,
+      "number": "1.20",
+      "name": "文亚书院",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 31,
+      "position": {
+        "x": 5046.5,
+        "y": 4300.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5006.0,
+        4247.0,
+        5087.0,
+        4354.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-120",
+          "name": "文亞書院",
+          "position": {
+            "x": 5046.5,
+            "y": 4300.5
+          },
+          "bounds": [
+            5006.0,
+            4247.0,
+            5087.0,
+            4354.0
+          ],
+          "labelBounds": [
+            5029.0,
+            4258.0,
+            5060.0,
+            4337.0
+          ],
+          "labelIds": [
+            "psd-120"
+          ],
+          "shapeIds": [
+            "psd-118"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-120",
+          "psd-118"
+        ],
+        "sourceTexts": [
+          "文亞書院"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-032",
+      "ordinal": 32,
+      "number": "1.21",
+      "name": "鑫格医院",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "building",
+      "sourceIndex": 32,
+      "position": {
+        "x": 5025.0,
+        "y": 4446.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        4977.0,
+        4360.0,
+        5073.0,
+        4533.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-69",
+          "name": "鑫格醫院",
+          "position": {
+            "x": 5025.0,
+            "y": 4446.5
+          },
+          "bounds": [
+            4977.0,
+            4360.0,
+            5073.0,
+            4533.0
+          ],
+          "labelBounds": [
+            5015.0,
+            4410.0,
+            5035.0,
+            4489.0
+          ],
+          "labelIds": [
+            "psd-69"
+          ],
+          "shapeIds": [
+            "psd-64"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-69",
+          "psd-64"
+        ],
+        "sourceTexts": [
+          "鑫格醫院"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-033",
+      "ordinal": 33,
+      "number": "1.22",
+      "name": "集中安置区",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "area",
+      "sourceIndex": 33,
+      "position": {
+        "x": 5777.0,
+        "y": 4039.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4975.0,
+        3908.0,
+        6082.0,
+        4907.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-110",
+          "name": "北集中安置區",
+          "position": {
+            "x": 5777.0,
+            "y": 4039.0
+          },
+          "bounds": [
+            5472.0,
+            3908.0,
+            6082.0,
+            4170.0
+          ],
+          "labelBounds": [
+            5779.0,
+            3980.0,
+            5799.0,
+            4098.0
+          ],
+          "labelIds": [
+            "psd-110"
+          ],
+          "shapeIds": [
+            "psd-108"
+          ],
+          "coordinateBasis": "graphic-center"
+        },
+        {
+          "key": "psd-123",
+          "name": "西集中安置區",
+          "position": {
+            "x": 5050.0,
+            "y": 4730.5
+          },
+          "bounds": [
+            4975.0,
+            4554.0,
+            5125.0,
+            4907.0
+          ],
+          "labelBounds": [
+            5039.0,
+            4670.0,
+            5068.0,
+            4786.0
+          ],
+          "labelIds": [
+            "psd-123"
+          ],
+          "shapeIds": [
+            "psd-121"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-110",
+          "psd-123",
+          "psd-108",
+          "psd-121"
+        ],
+        "sourceTexts": [
+          "北集中安置區",
+          "西集中安置區"
+        ],
+        "notes": "一条介绍对应北集中安置区与西集中安置区两片园区；分别设置两个锚点，不把两区之间的中点误作建筑。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-034",
+      "ordinal": 34,
+      "number": "1.23",
+      "name": "天地仁义四门",
+      "section": "内城（天地仁义长安万年区）",
+      "kind": "area",
+      "sourceIndex": 34,
+      "position": {
+        "x": 5635.0,
+        "y": 3881.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4925.0,
+        3858.0,
+        6137.0,
+        5466.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-92",
+          "name": "地之門",
+          "position": {
+            "x": 5635.0,
+            "y": 3881.0
+          },
+          "bounds": [
+            5598.0,
+            3858.0,
+            5672.0,
+            3904.0
+          ],
+          "labelBounds": [
+            5624.0,
+            3794.0,
+            5644.0,
+            3852.0
+          ],
+          "labelIds": [
+            "psd-92"
+          ],
+          "shapeIds": [
+            "psd-93"
+          ],
+          "coordinateBasis": "graphic-center"
+        },
+        {
+          "key": "psd-89",
+          "name": "天之門",
+          "position": {
+            "x": 5631.0,
+            "y": 5443.5
+          },
+          "bounds": [
+            5594.0,
+            5421.0,
+            5668.0,
+            5466.0
+          ],
+          "labelBounds": [
+            5621.0,
+            5358.0,
+            5641.0,
+            5416.0
+          ],
+          "labelIds": [
+            "psd-89"
+          ],
+          "shapeIds": [
+            "psd-90"
+          ],
+          "coordinateBasis": "graphic-center"
+        },
+        {
+          "key": "psd-113",
+          "name": "仁之門",
+          "position": {
+            "x": 6114.5,
+            "y": 4662.0
+          },
+          "bounds": [
+            6092.0,
+            4625.0,
+            6137.0,
+            4699.0
+          ],
+          "labelBounds": [
+            6145.0,
+            4632.0,
+            6164.0,
+            4691.0
+          ],
+          "labelIds": [
+            "psd-113"
+          ],
+          "shapeIds": [
+            "psd-112"
+          ],
+          "coordinateBasis": "graphic-center"
+        },
+        {
+          "key": "psd-115",
+          "name": "義之門",
+          "position": {
+            "x": 4952.0,
+            "y": 4662.0
+          },
+          "bounds": [
+            4925.0,
+            4618.0,
+            4979.0,
+            4706.0
+          ],
+          "labelBounds": [
+            4898.0,
+            4633.0,
+            4917.0,
+            4692.0
+          ],
+          "labelIds": [
+            "psd-115"
+          ],
+          "shapeIds": [
+            "psd-114"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-92",
+          "psd-89",
+          "psd-113",
+          "psd-115",
+          "psd-93",
+          "psd-90",
+          "psd-112",
+          "psd-114"
+        ],
+        "sourceTexts": [
+          "地之門",
+          "天之門",
+          "仁之門",
+          "義之門"
+        ],
+        "notes": "非单体建筑：分别对应地之门、天之门、仁之门、义之门四个 PSD 城门矩形；四处均指向同一 Notion 介绍。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-035",
+      "ordinal": 35,
+      "number": "2",
+      "name": "中城",
+      "section": "中城",
+      "kind": "region",
+      "sourceIndex": 35,
+      "position": null,
+      "labelMode": "none",
+      "focusBounds": [
+        3402,
+        2855,
+        7837,
+        7528
+      ],
+      "evidence": {
+        "method": "region-overview-no-single-site",
+        "layerIds": [
+          "psd-316"
+        ],
+        "notes": "中城总述，不是单体建筑。focusBounds 是 PSD 中城组内实际地点图层的包围盒（仅排除 psd-96 出版信息、psd-98 图名、空文本层），用于总览，不声称为精确行政边界。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-036",
+      "ordinal": 36,
+      "number": "2.1",
+      "name": "朱雀区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 36,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-841",
+          "name": "朱雀區官屬",
+          "position": {
+            "x": 6225.0,
+            "y": 5671.5
+          }
+        },
+        {
+          "layerId": "psd-794",
+          "name": "朱雀門",
+          "position": {
+            "x": 5637.0,
+            "y": 7408.5
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-841",
+          "psd-794"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-037",
+      "ordinal": 37,
+      "number": "2.1.1",
+      "name": "外天门商圈&外天门大街",
+      "section": "朱雀区",
+      "kind": "area",
+      "sourceIndex": 37,
+      "position": {
+        "x": 5687.0,
+        "y": 5849.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5056.0,
+        5516.0,
+        6318.0,
+        6182.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-145",
+          "name": "外天門商圈",
+          "position": {
+            "x": 5687.0,
+            "y": 5849.0
+          },
+          "bounds": [
+            5056.0,
+            5516.0,
+            6318.0,
+            6182.0
+          ],
+          "labelBounds": [
+            6132.0,
+            5485.0,
+            6316.0,
+            5515.0
+          ],
+          "labelIds": [
+            "psd-145"
+          ],
+          "shapeIds": [
+            "psd-338"
+          ],
+          "coordinateBasis": "graphic-center"
+        },
+        {
+          "key": "psd-141",
+          "name": "外天門大街",
+          "position": {
+            "x": 5635.0,
+            "y": 5657.0
+          },
+          "bounds": [
+            5619.0,
+            5578.0,
+            5651.0,
+            5736.0
+          ],
+          "labelBounds": [
+            5619.0,
+            5578.0,
+            5651.0,
+            5736.0
+          ],
+          "labelIds": [
+            "psd-141"
+          ],
+          "shapeIds": [],
+          "coordinateBasis": "source-label-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-145",
+          "psd-141",
+          "psd-338"
+        ],
+        "sourceTexts": [
+          "外\r天\r門\r商\r圈",
+          "外天門大街"
+        ],
+        "notes": "一条介绍包含外天门商圈及外天门大街；商圈矩形和街道文字锚点分别保留。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-038",
+      "ordinal": 38,
+      "number": "2.1.1.1",
+      "name": "朱雀区官署",
+      "section": "朱雀区",
+      "kind": "building",
+      "sourceIndex": 38,
+      "position": {
+        "x": 6221.5,
+        "y": 5670.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6150.0,
+        5564.0,
+        6293.0,
+        5776.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-841",
+          "name": "朱雀區官屬",
+          "position": {
+            "x": 6221.5,
+            "y": 5670.0
+          },
+          "bounds": [
+            6150.0,
+            5564.0,
+            6293.0,
+            5776.0
+          ],
+          "labelBounds": [
+            6215.0,
+            5622.0,
+            6235.0,
+            5721.0
+          ],
+          "labelIds": [
+            "psd-841"
+          ],
+          "shapeIds": [
+            "psd-840"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-841",
+          "psd-840"
+        ],
+        "sourceTexts": [
+          "朱雀區官屬"
+        ],
+        "notes": "Notion 官署；PSD「朱雀區官屬」，由原标签与紧邻矩形 173 对应。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-039",
+      "ordinal": 39,
+      "number": "2.1.1.2",
+      "name": "天康博物馆",
+      "section": "朱雀区",
+      "kind": "building",
+      "sourceIndex": 39,
+      "position": {
+        "x": 5888.5,
+        "y": 5662.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5806.0,
+        5541.0,
+        5971.0,
+        5783.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-125",
+          "name": "天康博物館",
+          "position": {
+            "x": 5888.5,
+            "y": 5662.0
+          },
+          "bounds": [
+            5806.0,
+            5541.0,
+            5971.0,
+            5783.0
+          ],
+          "labelBounds": [
+            5876.0,
+            5617.0,
+            5895.0,
+            5716.0
+          ],
+          "labelIds": [
+            "psd-125"
+          ],
+          "shapeIds": [
+            "psd-124"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-125",
+          "psd-124"
+        ],
+        "sourceTexts": [
+          "天康博物館"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-040",
+      "ordinal": 40,
+      "number": "2.1.1.3",
+      "name": "萱菲赛马场",
+      "section": "朱雀区",
+      "kind": "building",
+      "sourceIndex": 40,
+      "position": {
+        "x": 6037.0,
+        "y": 6012.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5819.0,
+        5895.0,
+        6255.0,
+        6130.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-389",
+          "name": "萱菲賽馬場",
+          "position": {
+            "x": 6037.0,
+            "y": 6012.5
+          },
+          "bounds": [
+            5819.0,
+            5895.0,
+            6255.0,
+            6130.0
+          ],
+          "labelBounds": [
+            6037.0,
+            5963.0,
+            6056.0,
+            6061.0
+          ],
+          "labelIds": [
+            "psd-389"
+          ],
+          "shapeIds": [
+            "psd-388"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-389",
+          "psd-388"
+        ],
+        "sourceTexts": [
+          "萱菲賽馬場"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-041",
+      "ordinal": 41,
+      "number": "2.1.1.4",
+      "name": "印钞局",
+      "section": "朱雀区",
+      "kind": "building",
+      "sourceIndex": 41,
+      "position": {
+        "x": 5382.5,
+        "y": 6019.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5281.0,
+        5901.0,
+        5484.0,
+        6138.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-777",
+          "name": "印鈔局",
+          "position": {
+            "x": 5382.5,
+            "y": 6019.5
+          },
+          "bounds": [
+            5281.0,
+            5901.0,
+            5484.0,
+            6138.0
+          ],
+          "labelBounds": [
+            5374.0,
+            5990.0,
+            5393.0,
+            6048.0
+          ],
+          "labelIds": [
+            "psd-777"
+          ],
+          "shapeIds": [
+            "psd-776"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-777",
+          "psd-776"
+        ],
+        "sourceTexts": [
+          "印鈔局"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-042",
+      "ordinal": 42,
+      "number": "2.1.1.5",
+      "name": "徵羽大剧院",
+      "section": "朱雀区",
+      "kind": "building",
+      "sourceIndex": 42,
+      "position": {
+        "x": 5304.5,
+        "y": 5563.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5188.0,
+        5472.0,
+        5421.0,
+        5655.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-54",
+          "name": "徵羽大劇院",
+          "position": {
+            "x": 5304.5,
+            "y": 5563.5
+          },
+          "bounds": [
+            5188.0,
+            5472.0,
+            5421.0,
+            5655.0
+          ],
+          "labelBounds": [
+            5253.0,
+            5560.0,
+            5368.0,
+            5578.0
+          ],
+          "labelIds": [
+            "psd-54"
+          ],
+          "shapeIds": [
+            "psd-28"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-54",
+          "psd-28"
+        ],
+        "sourceTexts": [
+          "徵\r羽\r大\r劇\r院"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-043",
+      "ordinal": 43,
+      "number": "2.1.1.6",
+      "name": "陈记卤煮小肠",
+      "section": "朱雀区",
+      "kind": "building",
+      "sourceIndex": 43,
+      "position": {
+        "x": 5167.5,
+        "y": 5953.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5143.0,
+        5912.0,
+        5192.0,
+        5994.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-566",
+          "name": "陳記滷煮小腸",
+          "position": {
+            "x": 5167.5,
+            "y": 5953.0
+          },
+          "bounds": [
+            5143.0,
+            5912.0,
+            5192.0,
+            5994.0
+          ],
+          "labelBounds": [
+            5199.0,
+            5901.0,
+            5218.0,
+            6019.0
+          ],
+          "labelIds": [
+            "psd-566"
+          ],
+          "shapeIds": [
+            "psd-565"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-566",
+          "psd-565"
+        ],
+        "sourceTexts": [
+          "陳記滷煮小腸"
+        ],
+        "notes": "陈记卤煮小肠文字位于小矩形 148 右方；热点使用小店形状中心，避免旁置文字造成错位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-044",
+      "ordinal": 44,
+      "number": "2.1.2",
+      "name": "玻璃生产厂",
+      "section": "朱雀区",
+      "kind": "building",
+      "sourceIndex": 44,
+      "position": {
+        "x": 5177.0,
+        "y": 6246.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5014.0,
+        6191.0,
+        5340.0,
+        6301.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-140",
+          "name": "玻璃生產廠",
+          "position": {
+            "x": 5177.0,
+            "y": 6246.0
+          },
+          "bounds": [
+            5014.0,
+            6191.0,
+            5340.0,
+            6301.0
+          ],
+          "labelBounds": [
+            5109.0,
+            6236.0,
+            5226.0,
+            6254.0
+          ],
+          "labelIds": [
+            "psd-140"
+          ],
+          "shapeIds": [
+            "psd-139"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-140",
+          "psd-139"
+        ],
+        "sourceTexts": [
+          "玻\r璃\r生\r產\r廠"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-045",
+      "ordinal": 45,
+      "number": "2.1.3",
+      "name": "南河发电站",
+      "section": "朱雀区",
+      "kind": "building",
+      "sourceIndex": 45,
+      "position": {
+        "x": 4854.0,
+        "y": 5748.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4697.0,
+        5498.0,
+        5011.0,
+        5998.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-155",
+          "name": "南河發電站",
+          "position": {
+            "x": 4854.0,
+            "y": 5748.0
+          },
+          "bounds": [
+            4697.0,
+            5498.0,
+            5011.0,
+            5998.0
+          ],
+          "labelBounds": [
+            4844.0,
+            5692.0,
+            4864.0,
+            5790.0
+          ],
+          "labelIds": [
+            "psd-155"
+          ],
+          "shapeIds": [
+            "psd-154"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-155",
+          "psd-154"
+        ],
+        "sourceTexts": [
+          "南河發電站"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-046",
+      "ordinal": 46,
+      "number": "2.1.4",
+      "name": "丰通邮政",
+      "section": "朱雀区",
+      "kind": "building",
+      "sourceIndex": 46,
+      "position": {
+        "x": 5287.5,
+        "y": 6622.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5201.0,
+        6497.0,
+        5374.0,
+        6748.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-160",
+          "name": "豐通郵政",
+          "position": {
+            "x": 5287.5,
+            "y": 6622.5
+          },
+          "bounds": [
+            5201.0,
+            6497.0,
+            5374.0,
+            6748.0
+          ],
+          "labelBounds": [
+            5285.0,
+            6583.0,
+            5305.0,
+            6661.0
+          ],
+          "labelIds": [
+            "psd-160"
+          ],
+          "shapeIds": [
+            "psd-159"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-160",
+          "psd-159"
+        ],
+        "sourceTexts": [
+          "豐通郵政"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-047",
+      "ordinal": 47,
+      "number": "2.1.5",
+      "name": "秋月私人灭火公司",
+      "section": "朱雀区",
+      "kind": "building",
+      "sourceIndex": 47,
+      "position": {
+        "x": 6119.5,
+        "y": 6689.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5994.0,
+        6598.0,
+        6245.0,
+        6780.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-829",
+          "name": "秋月私人消防服務",
+          "position": {
+            "x": 6119.5,
+            "y": 6689.0
+          },
+          "bounds": [
+            5994.0,
+            6598.0,
+            6245.0,
+            6780.0
+          ],
+          "labelBounds": [
+            6114.0,
+            6610.0,
+            6134.0,
+            6768.0
+          ],
+          "labelIds": [
+            "psd-829"
+          ],
+          "shapeIds": [
+            "psd-827"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-829",
+          "psd-827"
+        ],
+        "sourceTexts": [
+          "秋月私人消防服務"
+        ],
+        "notes": "Notion「秋月私人灭火公司」；PSD 旧标签为「秋月私人消防服務」；同区唯一秋月消防企业，保留差异。",
+        "confidence": 0.93
+      }
+    },
+    {
+      "id": "tk-048",
+      "ordinal": 48,
+      "number": "2.2",
+      "name": "春云区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 48,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-816",
+          "name": "春雲區官屬",
+          "position": {
+            "x": 6507.5,
+            "y": 7370.0
+          }
+        },
+        {
+          "layerId": "psd-790",
+          "name": "春雲門",
+          "position": {
+            "x": 6820.5,
+            "y": 7408.5
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-816",
+          "psd-790"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-049",
+      "ordinal": 49,
+      "number": "2.2.1",
+      "name": "落梅军工",
+      "section": "春云区",
+      "kind": "building",
+      "sourceIndex": 49,
+      "position": {
+        "x": 6247.0,
+        "y": 7241.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        5903.0,
+        7042.0,
+        6591.0,
+        7440.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-163",
+          "name": "落梅軍工",
+          "position": {
+            "x": 6247.0,
+            "y": 7241.0
+          },
+          "bounds": [
+            5903.0,
+            7042.0,
+            6591.0,
+            7440.0
+          ],
+          "labelBounds": [
+            6446.0,
+            7011.0,
+            6590.0,
+            7042.0
+          ],
+          "labelIds": [
+            "psd-163"
+          ],
+          "shapeIds": [
+            "psd-165"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-163",
+          "psd-165"
+        ],
+        "sourceTexts": [
+          "落\r梅\r軍\r工"
+        ],
+        "notes": "落梅军工文字排于矩形 69 的东北边；热点使用军工园区形状的内部中心。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-050",
+      "ordinal": 50,
+      "number": "2.2.2",
+      "name": "樱文公园",
+      "section": "春云区",
+      "kind": "area",
+      "sourceIndex": 50,
+      "position": {
+        "x": 7634.5,
+        "y": 6906.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6897.0,
+        6897.0,
+        7754.0,
+        7453.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-375",
+          "name": "櫻文公園",
+          "position": {
+            "x": 7634.5,
+            "y": 6906.0
+          },
+          "bounds": [
+            6897.0,
+            6897.0,
+            7754.0,
+            7453.0
+          ],
+          "labelBounds": [
+            7589.0,
+            6897.0,
+            7680.0,
+            6915.0
+          ],
+          "labelIds": [
+            "psd-375"
+          ],
+          "shapeIds": [
+            "psd-376"
+          ],
+          "coordinateBasis": "source-label-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-375",
+          "psd-376"
+        ],
+        "sourceTexts": [
+          "櫻\r文\r公\r園"
+        ],
+        "notes": "范围地点：樱文公园为含湖泊的不规则园区。bounds 为 PSD 形状 1 包围盒，不声称为精确多边形边界；锚点采用图中原标签。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-051",
+      "ordinal": 51,
+      "number": "2.3",
+      "name": "白泽区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 51,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-786",
+          "name": "白澤區官屬",
+          "position": {
+            "x": 7050.5,
+            "y": 6120.0
+          }
+        },
+        {
+          "layerId": "psd-785",
+          "name": "白澤門",
+          "position": {
+            "x": 7818.5,
+            "y": 6485.5
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-786",
+          "psd-785"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-052",
+      "ordinal": 52,
+      "number": "2.3.1",
+      "name": "神都大学奶龙研究院",
+      "section": "白泽区",
+      "kind": "building",
+      "sourceIndex": 52,
+      "position": {
+        "x": 7626.0,
+        "y": 5263.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        7543.0,
+        5111.0,
+        7709.0,
+        5416.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-340",
+          "name": "神都大學奶龍與殭屍研究院",
+          "position": {
+            "x": 7626.0,
+            "y": 5263.5
+          },
+          "bounds": [
+            7543.0,
+            5111.0,
+            7709.0,
+            5416.0
+          ],
+          "labelBounds": [
+            7601.0,
+            5152.0,
+            7670.0,
+            5372.0
+          ],
+          "labelIds": [
+            "psd-340"
+          ],
+          "shapeIds": [
+            "psd-339"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-340",
+          "psd-339"
+        ],
+        "sourceTexts": [
+          "神都大學奶\r龍與殭屍研究院"
+        ],
+        "notes": "Notion「神都大学奶龙研究院」；PSD 原标签为「神都大學奶龍與殭屍研究院」。同为靠紫薇门的唯一神都大学研究园区；保留名称差异。",
+        "confidence": 0.93
+      }
+    },
+    {
+      "id": "tk-053",
+      "ordinal": 53,
+      "number": "2.3.2",
+      "name": "天康驿站",
+      "section": "白泽区",
+      "kind": "building",
+      "sourceIndex": 53,
+      "position": {
+        "x": 7035.5,
+        "y": 5712.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6730.0,
+        5651.0,
+        7341.0,
+        5773.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-136",
+          "name": "天康驛站",
+          "position": {
+            "x": 7035.5,
+            "y": 5712.0
+          },
+          "bounds": [
+            6730.0,
+            5651.0,
+            7341.0,
+            5773.0
+          ],
+          "labelBounds": [
+            6954.0,
+            5702.0,
+            7117.0,
+            5720.0
+          ],
+          "labelIds": [
+            "psd-136"
+          ],
+          "shapeIds": [
+            "psd-158"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-136",
+          "psd-158"
+        ],
+        "sourceTexts": [
+          "天\r\r康\r\r驛\r\r站"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-054",
+      "ordinal": 54,
+      "number": "2.3.3",
+      "name": "百合女校",
+      "section": "白泽区",
+      "kind": "building",
+      "sourceIndex": 54,
+      "position": {
+        "x": 6531.0,
+        "y": 5973.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        6398.0,
+        5912.0,
+        6664.0,
+        6035.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-175",
+          "name": "百合女校",
+          "position": {
+            "x": 6531.0,
+            "y": 5973.5
+          },
+          "bounds": [
+            6398.0,
+            5912.0,
+            6664.0,
+            6035.0
+          ],
+          "labelBounds": [
+            6512.0,
+            5934.0,
+            6531.0,
+            6013.0
+          ],
+          "labelIds": [
+            "psd-175"
+          ],
+          "shapeIds": [
+            "psd-174"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-175",
+          "psd-174"
+        ],
+        "sourceTexts": [
+          "百合女校"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-055",
+      "ordinal": 55,
+      "number": "2.4",
+      "name": "紫薇区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 55,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-818",
+          "name": "紫薇區官署",
+          "position": {
+            "x": 6904.0,
+            "y": 5013.5
+          }
+        },
+        {
+          "layerId": "psd-781",
+          "name": "紫薇門",
+          "position": {
+            "x": 7827.5,
+            "y": 4661.5
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-818",
+          "psd-781"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-056",
+      "ordinal": 56,
+      "number": "2.4.1",
+      "name": "东楼商圈",
+      "section": "紫薇区",
+      "kind": "area",
+      "sourceIndex": 56,
+      "position": {
+        "x": 6504.0,
+        "y": 4793.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6221.0,
+        4409.0,
+        6787.0,
+        5177.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-127",
+          "name": "東樓商圈",
+          "position": {
+            "x": 6504.0,
+            "y": 4793.0
+          },
+          "bounds": [
+            6221.0,
+            4409.0,
+            6787.0,
+            5177.0
+          ],
+          "labelBounds": [
+            6645.0,
+            4379.0,
+            6790.0,
+            4409.0
+          ],
+          "labelIds": [
+            "psd-127"
+          ],
+          "shapeIds": [
+            "psd-126"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-127",
+          "psd-126"
+        ],
+        "sourceTexts": [
+          "東\r樓\r商\r圈"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-057",
+      "ordinal": 57,
+      "number": "2.4.1.1",
+      "name": "赚赚旧货市场",
+      "section": "紫薇区",
+      "kind": "building",
+      "sourceIndex": 57,
+      "position": {
+        "x": 6517.0,
+        "y": 4549.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        6274.0,
+        4457.0,
+        6760.0,
+        4642.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-344",
+          "name": "賺賺舊貨市場",
+          "position": {
+            "x": 6517.0,
+            "y": 4549.5
+          },
+          "bounds": [
+            6274.0,
+            4457.0,
+            6760.0,
+            4642.0
+          ],
+          "labelBounds": [
+            6522.0,
+            4493.0,
+            6541.0,
+            4611.0
+          ],
+          "labelIds": [
+            "psd-344"
+          ],
+          "shapeIds": [
+            "psd-343"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-344",
+          "psd-343"
+        ],
+        "sourceTexts": [
+          "賺賺舊貨市場"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-058",
+      "ordinal": 58,
+      "number": "2.4.1.2",
+      "name": "花鸟鱼虫市场",
+      "section": "紫薇区",
+      "kind": "building",
+      "sourceIndex": 58,
+      "position": {
+        "x": 6364.0,
+        "y": 4938.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        6255.0,
+        4736.0,
+        6473.0,
+        5141.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-346",
+          "name": "花鳥魚蟲市場",
+          "position": {
+            "x": 6364.0,
+            "y": 4938.5
+          },
+          "bounds": [
+            6255.0,
+            4736.0,
+            6473.0,
+            5141.0
+          ],
+          "labelBounds": [
+            6355.0,
+            4884.0,
+            6374.0,
+            5002.0
+          ],
+          "labelIds": [
+            "psd-346"
+          ],
+          "shapeIds": [
+            "psd-345"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-346",
+          "psd-345"
+        ],
+        "sourceTexts": [
+          "花鳥魚蟲市場"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-059",
+      "ordinal": 59,
+      "number": "2.4.1.3",
+      "name": "武德武馆",
+      "section": "紫薇区",
+      "kind": "building",
+      "sourceIndex": 59,
+      "position": {
+        "x": 6554.0,
+        "y": 4896.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6494.0,
+        4795.0,
+        6614.0,
+        4997.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-382",
+          "name": "武德武館",
+          "position": {
+            "x": 6554.0,
+            "y": 4896.0
+          },
+          "bounds": [
+            6494.0,
+            4795.0,
+            6614.0,
+            4997.0
+          ],
+          "labelBounds": [
+            6545.0,
+            4851.0,
+            6563.0,
+            4929.0
+          ],
+          "labelIds": [
+            "psd-382"
+          ],
+          "shapeIds": [
+            "psd-381"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-382",
+          "psd-381"
+        ],
+        "sourceTexts": [
+          "武德武館"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-060",
+      "ordinal": 60,
+      "number": "2.4.1.4",
+      "name": "Infosphere律师与侦探事务所",
+      "section": "紫薇区",
+      "kind": "building",
+      "sourceIndex": 60,
+      "position": {
+        "x": 6700.5,
+        "y": 4854.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6641.0,
+        4796.0,
+        6760.0,
+        4912.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-150",
+          "name": "Infosphere律師與偵探事務所",
+          "position": {
+            "x": 6700.5,
+            "y": 4854.0
+          },
+          "bounds": [
+            6641.0,
+            4796.0,
+            6760.0,
+            4912.0
+          ],
+          "labelBounds": [
+            6651.0,
+            4828.0,
+            6750.0,
+            4894.0
+          ],
+          "labelIds": [
+            "psd-150"
+          ],
+          "shapeIds": [
+            "psd-148"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-150",
+          "psd-148"
+        ],
+        "sourceTexts": [
+          "Infosphere\r律師與偵探\r事務所"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-061",
+      "ordinal": 61,
+      "number": "2.4.1.5",
+      "name": "老张事务所",
+      "section": "紫薇区",
+      "kind": "building",
+      "sourceIndex": 61,
+      "position": {
+        "x": 6630.5,
+        "y": 5085.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        6492.0,
+        5012.0,
+        6769.0,
+        5159.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-826",
+          "name": "老張事務所",
+          "position": {
+            "x": 6630.5,
+            "y": 5085.5
+          },
+          "bounds": [
+            6492.0,
+            5012.0,
+            6769.0,
+            5159.0
+          ],
+          "labelBounds": [
+            6620.0,
+            5036.0,
+            6640.0,
+            5134.0
+          ],
+          "labelIds": [
+            "psd-826"
+          ],
+          "shapeIds": [
+            "psd-825"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-826",
+          "psd-825"
+        ],
+        "sourceTexts": [
+          "老張事務所"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-062",
+      "ordinal": 62,
+      "number": "2.4.2",
+      "name": "神都大学生态环境研究院",
+      "section": "紫薇区",
+      "kind": "building",
+      "sourceIndex": 62,
+      "position": {
+        "x": 6283.0,
+        "y": 5270.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6223.0,
+        5225.0,
+        6343.0,
+        5315.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-129",
+          "name": "神都大學生態環境研究院",
+          "position": {
+            "x": 6283.0,
+            "y": 5270.0
+          },
+          "bounds": [
+            6223.0,
+            5225.0,
+            6343.0,
+            5315.0
+          ],
+          "labelBounds": [
+            6250.0,
+            5231.0,
+            6318.0,
+            5310.0
+          ],
+          "labelIds": [
+            "psd-129"
+          ],
+          "shapeIds": [
+            "psd-128"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-129",
+          "psd-128"
+        ],
+        "sourceTexts": [
+          "神都大學\r生態環境\r研究院"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-063",
+      "ordinal": 63,
+      "number": "2.5",
+      "name": "扶桑区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 63,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-820",
+          "name": "扶桑區官屬",
+          "position": {
+            "x": 7372.5,
+            "y": 4256.0
+          }
+        },
+        {
+          "layerId": "psd-783",
+          "name": "扶桑門",
+          "position": {
+            "x": 7827.0,
+            "y": 3870.0
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-820",
+          "psd-783"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-064",
+      "ordinal": 64,
+      "number": "2.5.1",
+      "name": "红梅街",
+      "section": "扶桑区",
+      "kind": "area",
+      "sourceIndex": 64,
+      "position": {
+        "x": 7063.0,
+        "y": 3853.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6495.0,
+        3140.0,
+        7648.0,
+        4080.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-527",
+          "name": "紅梅街",
+          "position": {
+            "x": 7063.0,
+            "y": 3853.0
+          },
+          "bounds": [
+            6495.0,
+            3140.0,
+            7648.0,
+            4080.0
+          ],
+          "labelBounds": [
+            7009.0,
+            3838.0,
+            7117.0,
+            3868.0
+          ],
+          "labelIds": [
+            "psd-527"
+          ],
+          "shapeIds": [
+            "psd-564"
+          ],
+          "coordinateBasis": "source-label-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-527",
+          "psd-564"
+        ],
+        "sourceTexts": [
+          "紅\r梅\r街"
+        ],
+        "notes": "范围地点：红梅街由 PSD 矩形 147 的复合街区图形及「紅梅街」标签对应；锚点采用原街道标签，bbox 为图形包围盒，不作精确街道走向。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-065",
+      "ordinal": 65,
+      "number": "2.5.2",
+      "name": "扶桑劳务市场",
+      "section": "扶桑区",
+      "kind": "building",
+      "sourceIndex": 65,
+      "position": {
+        "x": 7597.0,
+        "y": 4171.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        7477.0,
+        4092.0,
+        7717.0,
+        4250.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-577",
+          "name": "扶桑勞務市場",
+          "position": {
+            "x": 7597.0,
+            "y": 4171.0
+          },
+          "bounds": [
+            7477.0,
+            4092.0,
+            7717.0,
+            4250.0
+          ],
+          "labelBounds": [
+            7589.0,
+            4112.0,
+            7608.0,
+            4230.0
+          ],
+          "labelIds": [
+            "psd-577"
+          ],
+          "shapeIds": [
+            "psd-576"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-577",
+          "psd-576"
+        ],
+        "sourceTexts": [
+          "扶桑勞務市場"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-066",
+      "ordinal": 66,
+      "number": "2.5.3",
+      "name": "神都大学美术学院",
+      "section": "扶桑区",
+      "kind": "building",
+      "sourceIndex": 66,
+      "position": {
+        "x": 6412.0,
+        "y": 4137.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6341.0,
+        4052.0,
+        6483.0,
+        4222.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-305",
+          "name": "神都大學美術學院",
+          "position": {
+            "x": 6412.0,
+            "y": 4137.0
+          },
+          "bounds": [
+            6341.0,
+            4052.0,
+            6483.0,
+            4222.0
+          ],
+          "labelBounds": [
+            6400.0,
+            4061.0,
+            6420.0,
+            4218.0
+          ],
+          "labelIds": [
+            "psd-305"
+          ],
+          "shapeIds": [
+            "psd-304"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-305",
+          "psd-304"
+        ],
+        "sourceTexts": [
+          "神都大學美術學院"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-067",
+      "ordinal": 67,
+      "number": "2.5.4",
+      "name": "杨梅美术馆",
+      "section": "扶桑区",
+      "kind": "building",
+      "sourceIndex": 67,
+      "position": {
+        "x": 6266.5,
+        "y": 4288.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        6213.0,
+        4212.0,
+        6320.0,
+        4365.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-131",
+          "name": "楊梅美術館",
+          "position": {
+            "x": 6266.5,
+            "y": 4288.5
+          },
+          "bounds": [
+            6213.0,
+            4212.0,
+            6320.0,
+            4365.0
+          ],
+          "labelBounds": [
+            6257.0,
+            4237.0,
+            6276.0,
+            4336.0
+          ],
+          "labelIds": [
+            "psd-131"
+          ],
+          "shapeIds": [
+            "psd-130"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-131",
+          "psd-130"
+        ],
+        "sourceTexts": [
+          "楊梅美術館"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-068",
+      "ordinal": 68,
+      "number": "2.5.5",
+      "name": "老中医医馆",
+      "section": "扶桑区",
+      "kind": "building",
+      "sourceIndex": 68,
+      "position": {
+        "x": 6229.0,
+        "y": 3966.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6191.0,
+        3876.0,
+        6267.0,
+        4056.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-134",
+          "name": "老中醫醫館",
+          "position": {
+            "x": 6229.0,
+            "y": 3966.0
+          },
+          "bounds": [
+            6191.0,
+            3876.0,
+            6267.0,
+            4056.0
+          ],
+          "labelBounds": [
+            6224.0,
+            3911.0,
+            6243.0,
+            4009.0
+          ],
+          "labelIds": [
+            "psd-134"
+          ],
+          "shapeIds": [
+            "psd-133"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-134",
+          "psd-133"
+        ],
+        "sourceTexts": [
+          "老中醫醫館"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-069",
+      "ordinal": 69,
+      "number": "2.6",
+      "name": "言和区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 69,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-822",
+          "name": "言和區官屬",
+          "position": {
+            "x": 6448.0,
+            "y": 3745.5
+          }
+        },
+        {
+          "layerId": "psd-792",
+          "name": "言和門",
+          "position": {
+            "x": 6820.5,
+            "y": 2890.0
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-822",
+          "psd-792"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-070",
+      "ordinal": 70,
+      "number": "2.6.1",
+      "name": "后海中心",
+      "section": "言和区",
+      "kind": "building",
+      "sourceIndex": 70,
+      "position": {
+        "x": 7553.5,
+        "y": 3040.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6659.0,
+        3056.0,
+        7629.0,
+        3538.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-353",
+          "name": "後海中心",
+          "position": {
+            "x": 7553.5,
+            "y": 3040.0
+          },
+          "bounds": [
+            6659.0,
+            3056.0,
+            7629.0,
+            3538.0
+          ],
+          "labelBounds": [
+            7481.0,
+            3025.0,
+            7626.0,
+            3055.0
+          ],
+          "labelIds": [
+            "psd-353"
+          ],
+          "shapeIds": [
+            "psd-352"
+          ],
+          "coordinateBasis": "source-label-center"
+        },
+        {
+          "key": "psd-373",
+          "name": "後海中心售樓處",
+          "position": {
+            "x": 7505.5,
+            "y": 3372.0
+          },
+          "bounds": [
+            7407.0,
+            3251.0,
+            7603.0,
+            3520.0
+          ],
+          "labelBounds": [
+            7496.0,
+            3302.0,
+            7515.0,
+            3442.0
+          ],
+          "labelIds": [
+            "psd-373"
+          ],
+          "shapeIds": [
+            "psd-372"
+          ],
+          "coordinateBasis": "source-label-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-353",
+          "psd-373",
+          "psd-352",
+          "psd-372"
+        ],
+        "sourceTexts": [
+          "後\r海\r中\r心",
+          "後海中心售樓處"
+        ],
+        "notes": "后海中心园区及唯一已成的售楼处均在 PSD 标出；主锚点取园区原标签，附加售楼处锚点不新增虚构建筑介绍。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-071",
+      "ordinal": 71,
+      "number": "2.6.2",
+      "name": "言和区官署",
+      "section": "言和区",
+      "kind": "building",
+      "sourceIndex": 71,
+      "position": {
+        "x": 6399.5,
+        "y": 3762.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        6366.0,
+        3728.0,
+        6433.0,
+        3796.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-822",
+          "name": "言和區官屬",
+          "position": {
+            "x": 6399.5,
+            "y": 3762.0
+          },
+          "bounds": [
+            6366.0,
+            3728.0,
+            6433.0,
+            3796.0
+          ],
+          "labelBounds": [
+            6438.0,
+            3696.0,
+            6458.0,
+            3795.0
+          ],
+          "labelIds": [
+            "psd-822"
+          ],
+          "shapeIds": [
+            "psd-821"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-822",
+          "psd-821"
+        ],
+        "sourceTexts": [
+          "言和區官屬"
+        ],
+        "notes": "Notion 官署；PSD「言和區官屬」文字略在官署矩形右上方；热点取矩形 164 中心。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-072",
+      "ordinal": 72,
+      "number": "2.7",
+      "name": "天依区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 72,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-824",
+          "name": "天依區官屬",
+          "position": {
+            "x": 5573.0,
+            "y": 3602.0
+          }
+        },
+        {
+          "layerId": "psd-788",
+          "name": "天依門",
+          "position": {
+            "x": 5633.0,
+            "y": 2884.0
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-824",
+          "psd-788"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-073",
+      "ordinal": 73,
+      "number": "2.7.1",
+      "name": "磊土木承包公司总部",
+      "section": "天依区",
+      "kind": "building",
+      "sourceIndex": 73,
+      "position": {
+        "x": 6062.5,
+        "y": 3539.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5819.0,
+        3312.0,
+        6306.0,
+        3767.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-135",
+          "name": "磊土木承包公司總部",
+          "position": {
+            "x": 6062.5,
+            "y": 3539.5
+          },
+          "bounds": [
+            5819.0,
+            3312.0,
+            6306.0,
+            3767.0
+          ],
+          "labelBounds": [
+            6036.0,
+            3474.0,
+            6079.0,
+            3572.0
+          ],
+          "labelIds": [
+            "psd-135"
+          ],
+          "shapeIds": [
+            "psd-132"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-135",
+          "psd-132"
+        ],
+        "sourceTexts": [
+          "磊土木承包\r公司總部"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-074",
+      "ordinal": 74,
+      "number": "2.7.2",
+      "name": "神都大学政治与经济学院",
+      "section": "天依区",
+      "kind": "building",
+      "sourceIndex": 74,
+      "position": {
+        "x": 6005.0,
+        "y": 3139.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5844.0,
+        3023.0,
+        6166.0,
+        3256.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-173",
+          "name": "神都政治與經濟學院",
+          "position": {
+            "x": 6005.0,
+            "y": 3139.5
+          },
+          "bounds": [
+            5844.0,
+            3023.0,
+            6166.0,
+            3256.0
+          ],
+          "labelBounds": [
+            5993.0,
+            3074.0,
+            6037.0,
+            3211.0
+          ],
+          "labelIds": [
+            "psd-173"
+          ],
+          "shapeIds": [
+            "psd-172"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-173",
+          "psd-172"
+        ],
+        "sourceTexts": [
+          "神都\r政治與經濟學院"
+        ],
+        "notes": "PSD 标签省略「大学」为「神都 政治與經濟學院」；Notion 为「神都大学政治与经济学院」。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-075",
+      "ordinal": 75,
+      "number": "2.7.3",
+      "name": "天依高尔夫球场",
+      "section": "天依区",
+      "kind": "area",
+      "sourceIndex": 75,
+      "position": {
+        "x": 5257.0,
+        "y": 3276.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4916.0,
+        2982.0,
+        5598.0,
+        3570.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-387",
+          "name": "天依高爾夫球場",
+          "position": {
+            "x": 5257.0,
+            "y": 3276.0
+          },
+          "bounds": [
+            4916.0,
+            2982.0,
+            5598.0,
+            3570.0
+          ],
+          "labelBounds": [
+            5258.0,
+            3194.0,
+            5277.0,
+            3332.0
+          ],
+          "labelIds": [
+            "psd-387"
+          ],
+          "shapeIds": [
+            "psd-385"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-387",
+          "psd-385"
+        ],
+        "sourceTexts": [
+          "天依高爾夫球場"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-076",
+      "ordinal": 76,
+      "number": "2.8",
+      "name": "乐正区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 76,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-831",
+          "name": "樂正區官屬",
+          "position": {
+            "x": 3937.0,
+            "y": 3517.0
+          }
+        },
+        {
+          "layerId": "psd-796",
+          "name": "樂正門",
+          "position": {
+            "x": 4268.5,
+            "y": 2893.0
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-831",
+          "psd-796"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-077",
+      "ordinal": 77,
+      "number": "2.8.1",
+      "name": "峨嵋食品公司",
+      "section": "乐正区",
+      "kind": "building",
+      "sourceIndex": 77,
+      "position": {
+        "x": 4836.5,
+        "y": 3499.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4410.0,
+        3140.0,
+        5263.0,
+        3858.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-138",
+          "name": "峨眉食品公司",
+          "position": {
+            "x": 4836.5,
+            "y": 3499.0
+          },
+          "bounds": [
+            4410.0,
+            3140.0,
+            5263.0,
+            3858.0
+          ],
+          "labelBounds": [
+            4827.0,
+            3440.0,
+            4847.0,
+            3558.0
+          ],
+          "labelIds": [
+            "psd-138"
+          ],
+          "shapeIds": [
+            "psd-137"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-138",
+          "psd-137"
+        ],
+        "sourceTexts": [
+          "峨眉食品公司"
+        ],
+        "notes": "Notion 峨嵋食品公司；PSD 写作「峨眉食品公司」，同一食品产业园。",
+        "confidence": 0.93
+      }
+    },
+    {
+      "id": "tk-078",
+      "ordinal": 78,
+      "number": "2.8.2",
+      "name": "鹿港炼钢厂",
+      "section": "乐正区",
+      "kind": "building",
+      "sourceIndex": 78,
+      "position": {
+        "x": 4471.0,
+        "y": 3787.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4280.0,
+        3652.0,
+        4662.0,
+        3922.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-571",
+          "name": "鹿港煉鋼廠",
+          "position": {
+            "x": 4471.0,
+            "y": 3787.0
+          },
+          "bounds": [
+            4280.0,
+            3652.0,
+            4662.0,
+            3922.0
+          ],
+          "labelBounds": [
+            4467.0,
+            3738.0,
+            4487.0,
+            3836.0
+          ],
+          "labelIds": [
+            "psd-571"
+          ],
+          "shapeIds": [
+            "psd-569"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-571",
+          "psd-569"
+        ],
+        "sourceTexts": [
+          "鹿港煉鋼廠"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-079",
+      "ordinal": 79,
+      "number": "2.9",
+      "name": "徵羽区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 79,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-833",
+          "name": "徵羽區官屬",
+          "position": {
+            "x": 3758.5,
+            "y": 3803.0
+          }
+        },
+        {
+          "layerId": "psd-798",
+          "name": "徵羽門",
+          "position": {
+            "x": 3415.0,
+            "y": 3866.5
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-833",
+          "psd-798"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-080",
+      "ordinal": 80,
+      "number": "2.9.1",
+      "name": "珠江孤儿院",
+      "section": "徵羽区",
+      "kind": "building",
+      "sourceIndex": 80,
+      "position": {
+        "x": 3968.0,
+        "y": 3787.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        3847.0,
+        3721.0,
+        4089.0,
+        3854.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-177",
+          "name": "朱江孤兒院",
+          "position": {
+            "x": 3968.0,
+            "y": 3787.5
+          },
+          "bounds": [
+            3847.0,
+            3721.0,
+            4089.0,
+            3854.0
+          ],
+          "labelBounds": [
+            3959.0,
+            3738.0,
+            3978.0,
+            3836.0
+          ],
+          "labelIds": [
+            "psd-177"
+          ],
+          "shapeIds": [
+            "psd-176"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-177",
+          "psd-176"
+        ],
+        "sourceTexts": [
+          "朱江孤兒院"
+        ],
+        "notes": "Notion 标题写「珠江孤儿院」，正文又写「朱江孤儿院」；PSD 写「朱江孤兒院」。以正文及唯一河畔孤儿院对应，保留原文。",
+        "confidence": 0.93
+      }
+    },
+    {
+      "id": "tk-081",
+      "ordinal": 81,
+      "number": "2.9.2",
+      "name": "神都大学商业教育学院",
+      "section": "徵羽区",
+      "kind": "building",
+      "sourceIndex": 81,
+      "position": {
+        "x": 4026.5,
+        "y": 4148.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        3885.0,
+        4052.0,
+        4168.0,
+        4244.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-171",
+          "name": "神都商業教育學院",
+          "position": {
+            "x": 4026.5,
+            "y": 4148.0
+          },
+          "bounds": [
+            3885.0,
+            4052.0,
+            4168.0,
+            4244.0
+          ],
+          "labelBounds": [
+            4005.0,
+            4081.0,
+            4049.0,
+            4199.0
+          ],
+          "labelIds": [
+            "psd-171"
+          ],
+          "shapeIds": [
+            "psd-170"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-171",
+          "psd-170"
+        ],
+        "sourceTexts": [
+          "神都\r商業教育學院"
+        ],
+        "notes": "PSD 标签省略「大学」为「神都 商業教育學院」；Notion 为「神都大学商业教育学院」。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-082",
+      "ordinal": 82,
+      "number": "2.9.2",
+      "name": "窜汽车制造厂",
+      "section": "徵羽区",
+      "kind": "building",
+      "sourceIndex": 82,
+      "position": {
+        "x": 4557.0,
+        "y": 4155.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4277.0,
+        4032.0,
+        4837.0,
+        4278.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-572",
+          "name": "窜汽車製造廠",
+          "position": {
+            "x": 4557.0,
+            "y": 4155.0
+          },
+          "bounds": [
+            4277.0,
+            4032.0,
+            4837.0,
+            4278.0
+          ],
+          "labelBounds": [
+            4543.0,
+            4081.0,
+            4562.0,
+            4199.0
+          ],
+          "labelIds": [
+            "psd-572"
+          ],
+          "shapeIds": [
+            "psd-570"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-572",
+          "psd-570"
+        ],
+        "sourceTexts": [
+          "窜汽車製造廠"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-083",
+      "ordinal": 83,
+      "number": "2.10",
+      "name": "千岁区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 83,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-835",
+          "name": "千歲區官屬",
+          "position": {
+            "x": 4365.0,
+            "y": 4506.0
+          }
+        },
+        {
+          "layerId": "psd-804",
+          "name": "千歲門",
+          "position": {
+            "x": 3412.0,
+            "y": 4661.5
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-835",
+          "psd-804"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-084",
+      "ordinal": 84,
+      "number": "2.10.1",
+      "name": "西楼商圈",
+      "section": "千岁区",
+      "kind": "area",
+      "sourceIndex": 84,
+      "position": {
+        "x": 4463.0,
+        "y": 4680.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4032.0,
+        4397.0,
+        4894.0,
+        4963.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-337",
+          "name": "西樓商圈",
+          "position": {
+            "x": 4463.0,
+            "y": 4680.0
+          },
+          "bounds": [
+            4032.0,
+            4397.0,
+            4894.0,
+            4963.0
+          ],
+          "labelBounds": [
+            4747.0,
+            4362.0,
+            4890.0,
+            4392.0
+          ],
+          "labelIds": [
+            "psd-337"
+          ],
+          "shapeIds": [
+            "psd-336"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-337",
+          "psd-336"
+        ],
+        "sourceTexts": [
+          "西\r樓\r商\r圈"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-085",
+      "ordinal": 85,
+      "number": "2.10.1.1",
+      "name": "义门外大街",
+      "section": "千岁区",
+      "kind": "area",
+      "sourceIndex": 85,
+      "position": {
+        "x": 4767.5,
+        "y": 4669.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4676.0,
+        4654.0,
+        4859.0,
+        4684.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-335",
+          "name": "義門外大街",
+          "position": {
+            "x": 4767.5,
+            "y": 4669.0
+          },
+          "bounds": [
+            4676.0,
+            4654.0,
+            4859.0,
+            4684.0
+          ],
+          "labelBounds": [
+            4676.0,
+            4654.0,
+            4859.0,
+            4684.0
+          ],
+          "labelIds": [
+            "psd-335"
+          ],
+          "shapeIds": [],
+          "coordinateBasis": "source-label-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-source-label",
+        "layerIds": [
+          "psd-335"
+        ],
+        "sourceTexts": [
+          "義\r門\r外\r大\r街"
+        ],
+        "notes": "线状街道，无独立形状层；以 PSD 原文字层在西楼商圈中部的中心作街道交互锚点，bbox 仅为文字范围。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-086",
+      "ordinal": 86,
+      "number": "2.10.1.2",
+      "name": "义仪式酒馆",
+      "section": "千岁区",
+      "kind": "building",
+      "sourceIndex": 86,
+      "position": {
+        "x": 4793.5,
+        "y": 4600.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4748.0,
+        4578.0,
+        4839.0,
+        4622.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-311",
+          "name": "義儀式酒館",
+          "position": {
+            "x": 4793.5,
+            "y": 4600.0
+          },
+          "bounds": [
+            4748.0,
+            4578.0,
+            4839.0,
+            4622.0
+          ],
+          "labelBounds": [
+            4845.0,
+            4522.0,
+            4864.0,
+            4620.0
+          ],
+          "labelIds": [
+            "psd-311"
+          ],
+          "shapeIds": [
+            "psd-310"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-311",
+          "psd-310"
+        ],
+        "sourceTexts": [
+          "義儀式酒館"
+        ],
+        "notes": "义仪式酒馆文字在小矩形 79 右上方；热点使用酒馆形状中心。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-087",
+      "ordinal": 87,
+      "number": "2.10.3",
+      "name": "武仪式餐厅",
+      "section": "千岁区",
+      "kind": "building",
+      "sourceIndex": 87,
+      "position": {
+        "x": 4793.5,
+        "y": 4730.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4748.0,
+        4708.0,
+        4839.0,
+        4752.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-313",
+          "name": "武儀式餐廳",
+          "position": {
+            "x": 4793.5,
+            "y": 4730.0
+          },
+          "bounds": [
+            4748.0,
+            4708.0,
+            4839.0,
+            4752.0
+          ],
+          "labelBounds": [
+            4842.0,
+            4708.0,
+            4861.0,
+            4806.0
+          ],
+          "labelIds": [
+            "psd-313"
+          ],
+          "shapeIds": [
+            "psd-312"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-313",
+          "psd-312"
+        ],
+        "sourceTexts": [
+          "武儀式餐廳"
+        ],
+        "notes": "武仪式餐厅文字在另一小矩形 79 右下方；热点使用餐厅形状中心，与酒馆分别对应。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-088",
+      "ordinal": 88,
+      "number": "2.10.1.4",
+      "name": "AveGojica演艺公司",
+      "section": "千岁区",
+      "kind": "building",
+      "sourceIndex": 88,
+      "position": {
+        "x": 4610.0,
+        "y": 4536.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4516.0,
+        4447.0,
+        4704.0,
+        4625.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-575",
+          "name": "AveGojica司公藝演",
+          "position": {
+            "x": 4610.0,
+            "y": 4536.0
+          },
+          "bounds": [
+            4516.0,
+            4447.0,
+            4704.0,
+            4625.0
+          ],
+          "labelBounds": [
+            4569.0,
+            4515.0,
+            4659.0,
+            4556.0
+          ],
+          "labelIds": [
+            "psd-575"
+          ],
+          "shapeIds": [
+            "psd-573"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-575",
+          "psd-573"
+        ],
+        "sourceTexts": [
+          "AveGojica\r司公藝演"
+        ],
+        "notes": "PSD 两行文字为「AveGojica / 司公藝演」，中文排版视觉次序反向；Latin 名称及园区一致。",
+        "confidence": 0.93
+      }
+    },
+    {
+      "id": "tk-089",
+      "ordinal": 89,
+      "number": "2.10.1.5",
+      "name": "爱慕老书店",
+      "section": "千岁区",
+      "kind": "building",
+      "sourceIndex": 89,
+      "position": {
+        "x": 4614.0,
+        "y": 4757.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4527.0,
+        4708.0,
+        4701.0,
+        4806.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-342",
+          "name": "愛慕老書店",
+          "position": {
+            "x": 4614.0,
+            "y": 4757.0
+          },
+          "bounds": [
+            4527.0,
+            4708.0,
+            4701.0,
+            4806.0
+          ],
+          "labelBounds": [
+            4594.0,
+            4725.0,
+            4638.0,
+            4783.0
+          ],
+          "labelIds": [
+            "psd-342"
+          ],
+          "shapeIds": [
+            "psd-341"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-342",
+          "psd-341"
+        ],
+        "sourceTexts": [
+          "愛慕\r老書店"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-090",
+      "ordinal": 90,
+      "number": "2.10.1.6",
+      "name": "窜汽车销售中心",
+      "section": "千岁区",
+      "kind": "building",
+      "sourceIndex": 90,
+      "position": {
+        "x": 4295.0,
+        "y": 4817.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        4102.0,
+        4708.0,
+        4488.0,
+        4927.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-568",
+          "name": "窜汽車銷售中心",
+          "position": {
+            "x": 4295.0,
+            "y": 4817.5
+          },
+          "bounds": [
+            4102.0,
+            4708.0,
+            4488.0,
+            4927.0
+          ],
+          "labelBounds": [
+            4286.0,
+            4748.0,
+            4305.0,
+            4885.0
+          ],
+          "labelIds": [
+            "psd-568"
+          ],
+          "shapeIds": [
+            "psd-567"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-568",
+          "psd-567"
+        ],
+        "sourceTexts": [
+          "窜汽車銷售中心"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-091",
+      "ordinal": 91,
+      "number": "2.10.1.7",
+      "name": "基米猫咖",
+      "section": "千岁区",
+      "kind": "building",
+      "sourceIndex": 91,
+      "position": {
+        "x": 4194.5,
+        "y": 4569.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4160.0,
+        4515.0,
+        4229.0,
+        4623.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-384",
+          "name": "基米貓咖",
+          "position": {
+            "x": 4194.5,
+            "y": 4569.0
+          },
+          "bounds": [
+            4160.0,
+            4515.0,
+            4229.0,
+            4623.0
+          ],
+          "labelBounds": [
+            4185.0,
+            4527.0,
+            4204.0,
+            4605.0
+          ],
+          "labelIds": [
+            "psd-384"
+          ],
+          "shapeIds": [
+            "psd-383"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-384",
+          "psd-383"
+        ],
+        "sourceTexts": [
+          "基米貓咖"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-092",
+      "ordinal": 92,
+      "number": "2.10.2",
+      "name": "投资金融中心",
+      "section": "千岁区",
+      "kind": "building",
+      "sourceIndex": 92,
+      "position": {
+        "x": 3753.0,
+        "y": 4528.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        3567.0,
+        4256.0,
+        3939.0,
+        4800.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-167",
+          "name": "投資金融中心",
+          "position": {
+            "x": 3753.0,
+            "y": 4528.0
+          },
+          "bounds": [
+            3567.0,
+            4256.0,
+            3939.0,
+            4800.0
+          ],
+          "labelBounds": [
+            3744.0,
+            4470.0,
+            3763.0,
+            4587.0
+          ],
+          "labelIds": [
+            "psd-167"
+          ],
+          "shapeIds": [
+            "psd-166"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-167",
+          "psd-166"
+        ],
+        "sourceTexts": [
+          "投資金融中心"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-093",
+      "ordinal": 93,
+      "number": "2.10.3",
+      "name": "瓦尔帕莱索电影制片厂",
+      "section": "千岁区",
+      "kind": "building",
+      "sourceIndex": 93,
+      "position": {
+        "x": 3774.0,
+        "y": 5164.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        3673.0,
+        4910.0,
+        3875.0,
+        5419.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-348",
+          "name": "瓦爾帕萊索電影製片廠",
+          "position": {
+            "x": 3774.0,
+            "y": 5164.5
+          },
+          "bounds": [
+            3673.0,
+            4910.0,
+            3875.0,
+            5419.0
+          ],
+          "labelBounds": [
+            3765.0,
+            5077.0,
+            3784.0,
+            5275.0
+          ],
+          "labelIds": [
+            "psd-348"
+          ],
+          "shapeIds": [
+            "psd-347"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-348",
+          "psd-347"
+        ],
+        "sourceTexts": [
+          "瓦爾帕萊索電影製片廠"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-094",
+      "ordinal": 94,
+      "number": "2.10.4",
+      "name": "超级战舰瓦尔帕莱索遗址",
+      "section": "千岁区",
+      "kind": "building",
+      "sourceIndex": 94,
+      "position": {
+        "x": 4080.5,
+        "y": 5454.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        3801.0,
+        5054.0,
+        4360.0,
+        5855.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-351",
+          "name": "超級戰艦遺址瓦爾帕萊索",
+          "position": {
+            "x": 4080.5,
+            "y": 5454.5
+          },
+          "bounds": [
+            3801.0,
+            5054.0,
+            4360.0,
+            5855.0
+          ],
+          "labelBounds": [
+            4065.0,
+            5385.0,
+            4108.0,
+            5503.0
+          ],
+          "labelIds": [
+            "psd-351"
+          ],
+          "shapeIds": [
+            "psd-349"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-351",
+          "psd-349"
+        ],
+        "sourceTexts": [
+          "超級戰艦遺址\r瓦爾帕萊索"
+        ],
+        "notes": "PSD 标签分两列为「超級戰艦遺址 / 瓦爾帕萊索」；对应长条旋转战舰图形。bounds 为旋转形状的轴对齐包围盒，非可点击边界。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-095",
+      "ordinal": 95,
+      "number": "2.10.5",
+      "name": "鑫乐银行总部",
+      "section": "千岁区",
+      "kind": "building",
+      "sourceIndex": 95,
+      "position": {
+        "x": 4458.5,
+        "y": 5510.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4299.0,
+        5458.0,
+        4618.0,
+        5562.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-157",
+          "name": "鑫樂銀行總部",
+          "position": {
+            "x": 4458.5,
+            "y": 5510.0
+          },
+          "bounds": [
+            4299.0,
+            5458.0,
+            4618.0,
+            5562.0
+          ],
+          "labelBounds": [
+            4389.0,
+            5499.0,
+            4528.0,
+            5519.0
+          ],
+          "labelIds": [
+            "psd-157"
+          ],
+          "shapeIds": [
+            "psd-156"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-157",
+          "psd-156"
+        ],
+        "sourceTexts": [
+          "鑫\r樂\r銀\r行\r總\r部"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-096",
+      "ordinal": 96,
+      "number": "2.11",
+      "name": "凤鸾区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 96,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-837",
+          "name": "鸞鳳區官屬",
+          "position": {
+            "x": 4595.0,
+            "y": 6022.5
+          }
+        },
+        {
+          "layerId": "psd-806",
+          "name": "鸞鳳門",
+          "position": {
+            "x": 3411.5,
+            "y": 6484.5
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-837",
+          "psd-806"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-097",
+      "ordinal": 97,
+      "number": "2.11.1",
+      "name": "七海纺织公司",
+      "section": "凤鸾区",
+      "kind": "building",
+      "sourceIndex": 97,
+      "position": {
+        "x": 3781.5,
+        "y": 6386.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        3621.0,
+        6149.0,
+        3942.0,
+        6623.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-334",
+          "name": "七海纺织公司",
+          "position": {
+            "x": 3781.5,
+            "y": 6386.0
+          },
+          "bounds": [
+            3621.0,
+            6149.0,
+            3942.0,
+            6623.0
+          ],
+          "labelBounds": [
+            3771.0,
+            6326.0,
+            3791.0,
+            6444.0
+          ],
+          "labelIds": [
+            "psd-334"
+          ],
+          "shapeIds": [
+            "psd-333"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-334",
+          "psd-333"
+        ],
+        "sourceTexts": [
+          "七海纺织公司"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-098",
+      "ordinal": 98,
+      "number": "2.11.2",
+      "name": "废弃码头",
+      "section": "凤鸾区",
+      "kind": "building",
+      "sourceIndex": 98,
+      "position": {
+        "x": 3678.5,
+        "y": 5901.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        3577.0,
+        5865.0,
+        3780.0,
+        5938.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-378",
+          "name": "废弃码头",
+          "position": {
+            "x": 3678.5,
+            "y": 5901.5
+          },
+          "bounds": [
+            3577.0,
+            5865.0,
+            3780.0,
+            5938.0
+          ],
+          "labelBounds": [
+            3678.0,
+            5901.0,
+            3769.0,
+            5919.0
+          ],
+          "labelIds": [
+            "psd-378"
+          ],
+          "shapeIds": [
+            "psd-377"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-378",
+          "psd-377"
+        ],
+        "sourceTexts": [
+          "废\r弃\r码\r头"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-099",
+      "ordinal": 99,
+      "number": "2.11.3",
+      "name": "玉春楼",
+      "section": "凤鸾区",
+      "kind": "building",
+      "sourceIndex": 99,
+      "position": {
+        "x": 4400.0,
+        "y": 6430.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4152.0,
+        6295.0,
+        4648.0,
+        6565.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-397",
+          "name": "玉春樓",
+          "position": {
+            "x": 4400.0,
+            "y": 6430.0
+          },
+          "bounds": [
+            4152.0,
+            6295.0,
+            4648.0,
+            6565.0
+          ],
+          "labelBounds": [
+            4366.0,
+            6426.0,
+            4433.0,
+            6444.0
+          ],
+          "labelIds": [
+            "psd-397"
+          ],
+          "shapeIds": [
+            "psd-396"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-397",
+          "psd-396"
+        ],
+        "sourceTexts": [
+          "玉\r春\r樓"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-100",
+      "ordinal": 100,
+      "number": "2.12",
+      "name": "瑞鹤区",
+      "section": "中城",
+      "kind": "district",
+      "sourceIndex": 100,
+      "position": null,
+      "labelMode": "none",
+      "referenceLandmarks": [
+        {
+          "layerId": "psd-839",
+          "name": "瑞鶴區官屬",
+          "position": {
+            "x": 4805.0,
+            "y": 6813.0
+          }
+        },
+        {
+          "layerId": "psd-802",
+          "name": "瑞鶴門",
+          "position": {
+            "x": 4268.5,
+            "y": 7427.5
+          }
+        }
+      ],
+      "evidence": {
+        "method": "district-without-explicit-boundary",
+        "layerIds": [
+          "psd-813",
+          "psd-839",
+          "psd-802"
+        ],
+        "notes": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-101",
+      "ordinal": 101,
+      "number": "2.12.1",
+      "name": "瑞鹤北岸",
+      "section": "瑞鹤区",
+      "kind": "area",
+      "sourceIndex": 101,
+      "position": {
+        "x": 4150.5,
+        "y": 7046.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        3622.0,
+        6697.0,
+        4679.0,
+        7395.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-395",
+          "name": "瑞鶴北岸",
+          "position": {
+            "x": 4150.5,
+            "y": 7046.0
+          },
+          "bounds": [
+            3622.0,
+            6697.0,
+            4679.0,
+            7395.0
+          ],
+          "labelBounds": [
+            4532.0,
+            6660.0,
+            4677.0,
+            6690.0
+          ],
+          "labelIds": [
+            "psd-395"
+          ],
+          "shapeIds": [
+            "psd-394"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-395",
+          "psd-394"
+        ],
+        "sourceTexts": [
+          "瑞\r鶴\r北\r岸"
+        ],
+        "notes": "范围地点：瑞鹤北岸原标签在居民小区北侧；热点使用整个社区外框，内部多个小框是同一社区，不新增 Notion 未有条目。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-102",
+      "ordinal": 102,
+      "number": "2.12.2",
+      "name": "淼自来水公司",
+      "section": "瑞鹤区",
+      "kind": "building",
+      "sourceIndex": 102,
+      "position": {
+        "x": 4997.5,
+        "y": 7301.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4727.0,
+        7135.0,
+        5268.0,
+        7467.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-330",
+          "name": "淼供水公司",
+          "position": {
+            "x": 4997.5,
+            "y": 7301.0
+          },
+          "bounds": [
+            4727.0,
+            7135.0,
+            5268.0,
+            7467.0
+          ],
+          "labelBounds": [
+            5240.0,
+            7153.0,
+            5260.0,
+            7251.0
+          ],
+          "labelIds": [
+            "psd-330"
+          ],
+          "shapeIds": [
+            "psd-329"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-330",
+          "psd-329"
+        ],
+        "sourceTexts": [
+          "淼供水公司"
+        ],
+        "notes": "Notion「淼自来水公司」；PSD 原标签为「淼供水公司」；同一自来水供应园区。",
+        "confidence": 0.93
+      }
+    },
+    {
+      "id": "tk-103",
+      "ordinal": 103,
+      "number": "3",
+      "name": "外城",
+      "section": "外城",
+      "kind": "region",
+      "sourceIndex": 103,
+      "position": null,
+      "labelMode": "none",
+      "focusBounds": [
+        1815,
+        1815,
+        8425,
+        8425
+      ],
+      "evidence": {
+        "method": "region-overview-no-single-site",
+        "layerIds": [
+          "psd-9",
+          "psd-318"
+        ],
+        "notes": "外城总述，不是单体建筑。focusBounds 严格取 PSD 城墙像素层包围盒 [1815,1815,8425,8425]，显示最外围城墙以内的全城外观，不表示外城环带的精确多边形边界。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-104",
+      "ordinal": 104,
+      "number": "3.1",
+      "name": "怪鸽游泳协会",
+      "section": "外城",
+      "kind": "building",
+      "sourceIndex": 104,
+      "position": {
+        "x": 7444.0,
+        "y": 2715.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        7301.0,
+        2670.0,
+        7587.0,
+        2760.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-380",
+          "name": "怪鴿游泳協會",
+          "position": {
+            "x": 7444.0,
+            "y": 2715.0
+          },
+          "bounds": [
+            7301.0,
+            2670.0,
+            7587.0,
+            2760.0
+          ],
+          "labelBounds": [
+            7374.0,
+            2706.0,
+            7513.0,
+            2725.0
+          ],
+          "labelIds": [
+            "psd-380"
+          ],
+          "shapeIds": [
+            "psd-379"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-380",
+          "psd-379"
+        ],
+        "sourceTexts": [
+          "怪\r鴿\r游\r泳\r協\r會"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-105",
+      "ordinal": 105,
+      "number": "3.2",
+      "name": "墙外调查兵团驻地",
+      "section": "外城",
+      "kind": "building",
+      "sourceIndex": 105,
+      "position": {
+        "x": 8017.0,
+        "y": 4730.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        7877.0,
+        4537.0,
+        8157.0,
+        4923.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-152",
+          "name": "牆外調查兵團駐地",
+          "position": {
+            "x": 8017.0,
+            "y": 4730.0
+          },
+          "bounds": [
+            7877.0,
+            4537.0,
+            8157.0,
+            4923.0
+          ],
+          "labelBounds": [
+            8053.0,
+            4647.0,
+            8072.0,
+            4805.0
+          ],
+          "labelIds": [
+            "psd-152"
+          ],
+          "shapeIds": [
+            "psd-151"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-152",
+          "psd-151"
+        ],
+        "sourceTexts": [
+          "牆外調查兵團駐地"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-106",
+      "ordinal": 106,
+      "number": "3.3",
+      "name": "乾哥养鸡场",
+      "section": "外城",
+      "kind": "building",
+      "sourceIndex": 106,
+      "position": {
+        "x": 7987.5,
+        "y": 6148.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        7864.0,
+        5926.0,
+        8111.0,
+        6371.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-391",
+          "name": "乾哥養雞場",
+          "position": {
+            "x": 7987.5,
+            "y": 6148.5
+          },
+          "bounds": [
+            7864.0,
+            5926.0,
+            8111.0,
+            6371.0
+          ],
+          "labelBounds": [
+            7978.0,
+            6102.0,
+            7997.0,
+            6200.0
+          ],
+          "labelIds": [
+            "psd-391"
+          ],
+          "shapeIds": [
+            "psd-390"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-391",
+          "psd-390"
+        ],
+        "sourceTexts": [
+          "乾哥養雞場"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-107",
+      "ordinal": 107,
+      "number": "3.4",
+      "name": "火云会总部",
+      "section": "外城",
+      "kind": "building",
+      "sourceIndex": 107,
+      "position": {
+        "x": 4743.5,
+        "y": 7863.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        4568.0,
+        7751.0,
+        4919.0,
+        7975.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-843",
+          "name": "火雲會總部",
+          "position": {
+            "x": 4743.5,
+            "y": 7863.0
+          },
+          "bounds": [
+            4568.0,
+            7751.0,
+            4919.0,
+            7975.0
+          ],
+          "labelBounds": [
+            4729.0,
+            7814.0,
+            4748.0,
+            7912.0
+          ],
+          "labelIds": [
+            "psd-843"
+          ],
+          "shapeIds": [
+            "psd-842"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-843",
+          "psd-842"
+        ],
+        "sourceTexts": [
+          "火雲會總部"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-108",
+      "ordinal": 108,
+      "number": "3.5",
+      "name": "牛来农场",
+      "section": "外城",
+      "kind": "building",
+      "sourceIndex": 108,
+      "position": {
+        "x": 2577.0,
+        "y": 6317.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        2203.0,
+        5801.0,
+        2951.0,
+        6833.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-393",
+          "name": "牛來農場",
+          "position": {
+            "x": 2577.0,
+            "y": 6317.0
+          },
+          "bounds": [
+            2203.0,
+            5801.0,
+            2951.0,
+            6833.0
+          ],
+          "labelBounds": [
+            2577.0,
+            6288.0,
+            2597.0,
+            6366.0
+          ],
+          "labelIds": [
+            "psd-393"
+          ],
+          "shapeIds": [
+            "psd-392"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-393",
+          "psd-392"
+        ],
+        "sourceTexts": [
+          "牛來農場"
+        ],
+        "notes": "Notion 名称与 PSD 原有文字层一致（仅繁简、空格或换行差异）；热点按配对建筑/园区图形中心定位。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-109",
+      "ordinal": 109,
+      "number": "3.6",
+      "name": "永乐神殿",
+      "section": "外城",
+      "kind": "building",
+      "sourceIndex": 109,
+      "position": {
+        "x": 2297.0,
+        "y": 3342.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        1938.0,
+        3057.0,
+        2656.0,
+        3627.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-162",
+          "name": "永樂神殿",
+          "position": {
+            "x": 2297.0,
+            "y": 3342.0
+          },
+          "bounds": [
+            1938.0,
+            3057.0,
+            2656.0,
+            3627.0
+          ],
+          "labelBounds": [
+            2297.0,
+            3263.0,
+            2317.0,
+            3342.0
+          ],
+          "labelIds": [
+            "psd-162"
+          ],
+          "shapeIds": [
+            "psd-164"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-162",
+          "psd-164"
+        ],
+        "sourceTexts": [
+          "永樂神殿"
+        ],
+        "notes": "Notion 明确永乐神殿为建筑群而非单体；匹配 PSD 矩形 68 的整个沼泽神殿园区，保留群组性质。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-110",
+      "ordinal": 110,
+      "number": "3.8",
+      "name": "永乐小学/中学",
+      "section": "外城",
+      "kind": "building",
+      "sourceIndex": 110,
+      "position": {
+        "x": 2949.0,
+        "y": 3056.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        2850.0,
+        3002.0,
+        3020.0,
+        3267.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-307",
+          "name": "永樂中學",
+          "position": {
+            "x": 2949.0,
+            "y": 3056.0
+          },
+          "bounds": [
+            2878.0,
+            3002.0,
+            3020.0,
+            3110.0
+          ],
+          "labelBounds": [
+            2940.0,
+            3017.0,
+            2960.0,
+            3096.0
+          ],
+          "labelIds": [
+            "psd-307"
+          ],
+          "shapeIds": [
+            "psd-306"
+          ],
+          "coordinateBasis": "graphic-center"
+        },
+        {
+          "key": "psd-309",
+          "name": "永樂小學",
+          "position": {
+            "x": 2914.0,
+            "y": 3223.5
+          },
+          "bounds": [
+            2850.0,
+            3180.0,
+            2978.0,
+            3267.0
+          ],
+          "labelBounds": [
+            2904.0,
+            3185.0,
+            2924.0,
+            3265.0
+          ],
+          "labelIds": [
+            "psd-309"
+          ],
+          "shapeIds": [
+            "psd-308"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-307",
+          "psd-309",
+          "psd-306",
+          "psd-308"
+        ],
+        "sourceTexts": [
+          "永樂中學",
+          "永樂小學"
+        ],
+        "notes": "Notion 将永乐小学/中学写为一个条目；PSD 分「永樂中學」「永樂小學」两处，两个真实校址分别保留。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-111",
+      "ordinal": 111,
+      "number": "4",
+      "name": "域外",
+      "section": "域外",
+      "kind": "region",
+      "sourceIndex": 111,
+      "position": null,
+      "labelMode": "none",
+      "focusBounds": [
+        0,
+        0,
+        10240,
+        10240
+      ],
+      "evidence": {
+        "method": "region-overview-no-single-site",
+        "layerIds": [
+          "psd-320"
+        ],
+        "notes": "域外总述，不是单体建筑。focusBounds 取原 PSD 画布 [0,0,10240,10240] 用于全图浏览，不表示域外地理边界。",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "tk-112",
+      "ordinal": 112,
+      "number": "4.1",
+      "name": "奶龙活动区",
+      "section": "域外",
+      "kind": "area",
+      "sourceIndex": 112,
+      "position": {
+        "x": 7214.0,
+        "y": 9046.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        5512.0,
+        8101.0,
+        9660.0,
+        10240
+      ],
+      "anchors": [
+        {
+          "key": "psd-850",
+          "name": "奶龍巡行區",
+          "position": {
+            "x": 7214.0,
+            "y": 9046.5
+          },
+          "bounds": [
+            5512.0,
+            8101.0,
+            9660.0,
+            10240
+          ],
+          "labelBounds": [
+            7198.0,
+            8968.0,
+            7230.0,
+            9125.0
+          ],
+          "labelIds": [
+            "psd-850"
+          ],
+          "shapeIds": [
+            "psd-853"
+          ],
+          "coordinateBasis": "source-label-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-850",
+          "psd-853"
+        ],
+        "sourceTexts": [
+          "奶龍巡行區"
+        ],
+        "notes": "范围地点：Notion「奶龙活动区」与 PSD「奶龍巡行區」对应南部域外大范围；交互锚点在原标签，bounds 为形状 3 包围盒（超出画布部分截至边界），不声称为精确边界。",
+        "confidence": 0.93
+      }
+    },
+    {
+      "id": "tk-113",
+      "ordinal": 113,
+      "number": "4.1.2",
+      "name": "红骷髅遗址",
+      "section": "域外",
+      "kind": "building",
+      "sourceIndex": 113,
+      "position": {
+        "x": 7554.0,
+        "y": 10109.0
+      },
+      "labelMode": "base",
+      "bounds": [
+        7212.0,
+        9983.0,
+        7896.0,
+        10235.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-852",
+          "name": "红骷髅遗址",
+          "position": {
+            "x": 7554.0,
+            "y": 10109.0
+          },
+          "bounds": [
+            7212.0,
+            9983.0,
+            7896.0,
+            10235.0
+          ],
+          "labelBounds": [
+            7923.0,
+            10061.0,
+            7942.0,
+            10158.0
+          ],
+          "labelIds": [
+            "psd-852"
+          ],
+          "shapeIds": [
+            "psd-851"
+          ],
+          "coordinateBasis": "graphic-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-852",
+          "psd-851"
+        ],
+        "sourceTexts": [
+          "红骷髅遗址"
+        ],
+        "notes": "红骷髅遗址原标签位于矩形 175 右侧；矩形内的24个圆塘与 Notion 描述对应，热点取遗址形状中心。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-114",
+      "ordinal": 114,
+      "number": "4.2",
+      "name": "奶蛙活动区",
+      "section": "域外",
+      "kind": "area",
+      "sourceIndex": 114,
+      "position": {
+        "x": 8943.5,
+        "y": 2879.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        8619.0,
+        2133.0,
+        10240,
+        4857.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-848",
+          "name": "奶蛙活動區",
+          "position": {
+            "x": 8943.5,
+            "y": 2879.5
+          },
+          "bounds": [
+            8619.0,
+            2133.0,
+            10240,
+            4857.0
+          ],
+          "labelBounds": [
+            8928.0,
+            2801.0,
+            8959.0,
+            2958.0
+          ],
+          "labelIds": [
+            "psd-848"
+          ],
+          "shapeIds": [
+            "psd-844"
+          ],
+          "coordinateBasis": "source-label-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-label-and-graphic",
+        "layerIds": [
+          "psd-848",
+          "psd-844"
+        ],
+        "sourceTexts": [
+          "奶蛙活動區"
+        ],
+        "notes": "范围地点：奶蛙活动区对应东北域外形状 2 的沼泽区；锚点采用原标签，bounds 为轮廓包围盒（超出画布部分截至边界）。",
+        "confidence": 0.99
+      }
+    },
+    {
+      "id": "tk-115",
+      "ordinal": 115,
+      "number": "4.3",
+      "name": "白色图书馆",
+      "section": "域外",
+      "kind": "building",
+      "sourceIndex": 115,
+      "position": {
+        "x": 1230.5,
+        "y": 390.5
+      },
+      "labelMode": "base",
+      "bounds": [
+        0,
+        0,
+        2313.0,
+        1753.0
+      ],
+      "anchors": [
+        {
+          "key": "psd-153",
+          "name": "白色圖書館區域",
+          "position": {
+            "x": 1230.5,
+            "y": 390.5
+          },
+          "bounds": [
+            0,
+            0,
+            2313.0,
+            1753.0
+          ],
+          "labelBounds": [
+            1215.0,
+            280.0,
+            1246.0,
+            501.0
+          ],
+          "labelIds": [
+            "psd-153"
+          ],
+          "shapeIds": [
+            "psd-62"
+          ],
+          "coordinateBasis": "source-label-center"
+        }
+      ],
+      "evidence": {
+        "method": "psd-area-label",
+        "layerIds": [
+          "psd-153",
+          "psd-62"
+        ],
+        "sourceTexts": [
+          "白色圖書館區域"
+        ],
+        "notes": "PSD 只画「白色圖書館區域」及水系区域，没有图书馆单体建筑的精确轮廓。以原区域标签作交互锚点；这是区域级定位，不虚构楼址。",
+        "confidence": 0.83
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "id": "tk-001",
+      "name": "内城（天地仁义长安万年区）",
+      "kind": "region",
+      "reason": "内城总述，不是单体建筑。focusBounds 严格取 PSD 內城组的内容包围盒 [4898,3794,6164,5466]，用于浏览，不作行政边界。"
+    },
+    {
+      "id": "tk-035",
+      "name": "中城",
+      "kind": "region",
+      "reason": "中城总述，不是单体建筑。focusBounds 是 PSD 中城组内实际地点图层的包围盒（仅排除 psd-96 出版信息、psd-98 图名、空文本层），用于总览，不声称为精确行政边界。"
+    },
+    {
+      "id": "tk-036",
+      "name": "朱雀区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-048",
+      "name": "春云区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-051",
+      "name": "白泽区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-055",
+      "name": "紫薇区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-063",
+      "name": "扶桑区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-069",
+      "name": "言和区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-072",
+      "name": "天依区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-076",
+      "name": "乐正区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-079",
+      "name": "徵羽区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-083",
+      "name": "千岁区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-096",
+      "name": "凤鸾区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-100",
+      "name": "瑞鹤区",
+      "kind": "district",
+      "reason": "行政区资料，不是单体建筑。PSD 区划为隐藏像素层，没有可独立核实的命名矢量行政边界；同名官署/城门仅作证据参考，不把它们的位置冒充整个行政区坐标。"
+    },
+    {
+      "id": "tk-103",
+      "name": "外城",
+      "kind": "region",
+      "reason": "外城总述，不是单体建筑。focusBounds 严格取 PSD 城墙像素层包围盒 [1815,1815,8425,8425]，显示最外围城墙以内的全城外观，不表示外城环带的精确多边形边界。"
+    },
+    {
+      "id": "tk-111",
+      "name": "域外",
+      "kind": "region",
+      "reason": "域外总述，不是单体建筑。focusBounds 取原 PSD 画布 [0,0,10240,10240] 用于全图浏览，不表示域外地理边界。"
+    }
+  ],
+  "statistics": {
+    "notionEntries": 115,
+    "locatedEntries": 99,
+    "locatedBuildingEntries": 84,
+    "unlocatedBuildingEntries": 0,
+    "anchors": 106,
+    "unlocatedRegionEntries": 16
+  },
+  "notes": [
+    "unmatched 仅表示没有应设置的单一地点热点：16条均为城市/行政区资料，84条建筑类目录均有原图位置证据。",
+    "bounds 为图层轴对齐包围盒，可能包含旋转图形外的空白；除矩形建筑外不可将其当作精确形状命中区。",
+    "所有名称已在 PSD 底图出现，因此采用 labelMode=base；线上可变名称需要叠加层或替换底图文字层，不应重复叠字。",
+    "PSD 白色图书馆只给出区域级定位，无单体楼址；源文与PSD不同名称、空格、繁简差异逐项记录。"
+  ]
+}
